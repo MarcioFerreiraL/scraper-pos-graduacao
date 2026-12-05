@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pós-Graduação UPE</title>
+<style>
+:root{color-scheme:light;--bg:#ffffff;--surface:#ffffff;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3df;--line:#d6d5d0;
+--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;margin:0 0 4px}h2{font-size:1.2rem;margin:40px 0 12px}h3{font-size:1rem;margin:0}
+p{margin:6px 0}.sub{color:var(--ink2)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--surface)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.kpi b{display:block;font-size:1.7rem;line-height:1.2}.kpi span{color:var(--ink2);font-size:.85rem}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px;align-items:start}
+.selo{display:inline-block;border:1px solid var(--line);border-radius:4px;font-size:.75rem;padding:1px 6px;margin-left:8px;color:var(--ink2);vertical-align:middle;white-space:nowrap}
+.legenda{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 0;font-size:.85rem;color:var(--ink2)}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--ink2);font-size:12px}svg text.v{fill:var(--ink)}
+.meta{border-top:1px solid var(--grid);margin-top:10px;padding-top:8px;font-size:.82rem;color:var(--ink2)}
+details{margin-top:6px;font-size:.82rem}summary{cursor:pointer;color:var(--ink2)}
+.rolagem{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.85rem}
+th,td{border-bottom:1px solid var(--grid);padding:5px 8px;text-align:left;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+#dica{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface);padding:5px 9px;border-radius:6px;font-size:.82rem;display:none;max-width:260px;z-index:9}
+.fluxo{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center}
+.fluxo .col{display:grid;gap:8px}.fluxo .no{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:.88rem}
+.fluxo .no small{display:block;color:var(--ink2)}.fluxo .seta{color:var(--ink2);font-size:1.5rem;text-align:center}
+@media (max-width:720px){.fluxo{grid-template-columns:1fr}.fluxo .seta{transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Pós-Graduação da UPE</h1>
+<p class="sub">Dados da CAPES e da Sucupira reunidos em 30/11/2026 e sugestões de gráficos para o Observatório. Só totais, sem nomes.</p>
+<nav id="nav"></nav>
+<div class="kpis" id="kpis"></div>
+
+<h2 id="fluxo">De onde vêm os dados</h2>
+<div class="fluxo">
+  <div class="col">
+    <div class="no">CAPES, dados abertos<small>Discentes e docentes até 2024; bolsas e custeio até 2025. Atualização anual.</small></div>
+    <div class="no">API da Sucupira<small>Programas, notas e produção. Consulta automática.</small></div>
+  </div>
+  <div class="seta">→</div>
+  <div class="col">
+    <div class="no">Filtro UPE<small>Sigla UPE ou FESP/UPE e programas em rede.</small></div>
+    <div class="no">Limpeza<small>Duplicatas, codificação e formatos de número.</small></div>
+    <div class="no">Totais<small>Nomes e documentos ficam fora do painel.</small></div>
+  </div>
+  <div class="seta">→</div>
+  <div class="col">
+    <div class="no">API do Observatório<small>Guarda os totais e a data de cada fonte.</small></div>
+    <div class="no">Painel de Pós-Graduação<small>Páginas por pergunta, em Recharts.</small></div>
+  </div>
+</div>
+
+<div id="secoes"></div>
+
+<h2 id="sugestoes">Sugestões para o painel</h2>
+<p>Seguem a lógica de páginas por pergunta já usada no setor de Desenvolvimento Tecnológico. Prioridade 1 entra primeiro.</p>
+<div class="card rolagem"><table id="tabela"><thead><tr><th>Prioridade</th><th>Página</th><th>Gráfico</th><th>Pergunta que responde</th><th>Componente</th></tr></thead><tbody></tbody></table></div>
+
+<h2>Antes de publicar no painel</h2>
+<div class="card">
+<p>• Mostrar a <b>data de cada fonte</b> junto do gráfico: alunos vão até 2024, bolsas até 2025.</p>
+<p>• Os dados são só de <b>stricto sensu</b> (mestrado e doutorado). <b>Gênero</b> não existe nas bases da CAPES.</p>
+<p>• Decidir se programas <b>em rede</b> entram nos totais.</p>
+<p>• Confirmar com a Coordenação de Pós-Graduação antes de exibir desligamentos por programa, que é um dado sensível para os coordenadores.</p>
+<p>• No painel, usar os tokens de cor do Design System GovPE. As cores deste arquivo servem só à visualização.</p>
+</div>
+</main>
+<div id="dica" role="status"></div>
+<script>
+const D = /*DADOS*/null;
+const $ = (t, a = {}, ...f) => { const e = document.createElement(t); for (const k in a) k === 'html' ? e.innerHTML = a[k] : e.setAttribute(k, a[k]); e.append(...f); return e; };
+const S = (t, a = {}, txt) => { const e = document.createElementNS('http://www.w3.org/2000/svg', t); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; return e; };
+const num = v => v == null ? '–' : v.toLocaleString('pt-BR');
+const cor = i => `var(--s${i + 1})`;
+const dica = document.getElementById('dica');
+function comDica(el, texto) {
+  const mostrar = (x, y) => { dica.textContent = texto; dica.style.display = 'block'; dica.style.left = Math.min(x + 12, innerWidth - 270) + 'px'; dica.style.top = (y + 12) + 'px'; };
+  el.addEventListener('mousemove', e => mostrar(e.clientX, e.clientY));
+  el.addEventListener('mouseleave', () => dica.style.display = 'none');
+  el.setAttribute('tabindex', '0'); el.setAttribute('aria-label', texto);
+  el.addEventListener('focus', () => { const r = el.getBoundingClientRect(); mostrar(r.right, r.top); });
+  el.addEventListener('blur', () => dica.style.display = 'none');
+}
+const teto = m => { if (m <= 0) return 1; const p = 10 ** Math.floor(Math.log10(m)); for (const f of [1, 1.2, 1.6, 2, 2.4, 3.2, 4, 5, 6, 8, 10]) if (m <= f * p) return f * p; };
+// barra com ponta arredondada só no fim dos dados
+function barra(x, y, w, h, horizontal, arredonda) {
+  const r = arredonda ? Math.min(4, w / 2, h / 2) : 0;
+  return horizontal
+    ? `M${x},${y}h${w - r}q${r},0 ${r},${r}v${h - 2 * r}q0,${r} ${-r},${r}h${-(w - r)}z`
+    : `M${x},${y + h}v${-(h - r)}q0,${-r} ${r},${-r}h${w - 2 * r}q${r},0 ${r},${r}v${h - r}z`;
+}
+function horizontal(g) {
+  const W = 520, esq = 210, linha = 24, H = g.dados.length * linha + 4;
+  const max = Math.max(...g.dados.map(d => d.valores[0]));
+  const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': g.titulo });
+  g.dados.forEach((d, i) => {
+    const y = i * linha + 4, v = d.valores[0], w = Math.max(2, v / max * (W - esq - 50));
+    const rot = d.rotulo.length > 32 ? d.rotulo.slice(0, 31) + '…' : d.rotulo;
+    svg.append(S('text', { x: esq - 8, y: y + 12, 'text-anchor': 'end' }, rot));
+    const p = S('path', { d: barra(esq, y + 1, w, 15, true, true), fill: cor(0) }); comDica(p, `${d.rotulo}: ${num(v)}`);
+    svg.append(p, S('text', { x: esq + w + 6, y: y + 13, class: 'v' }, num(v)));
+  });
+  return svg;
+}
+function eixos(svg, max, W, H, esq, base) {
+  for (let i = 0; i <= 4; i++) {
+    const y = base - (base - 18) * i / 4;
+    svg.append(S('line', { x1: esq, x2: W - 6, y1: y, y2: y, stroke: 'var(--grid)' }), S('text', { x: esq - 6, y: y + 4, 'text-anchor': 'end' }, num(max * i / 4)));
+  }
+}
+function colunas(g) {
+  const W = 520, H = 260, esq = 46, base = H - 24, n = g.dados.length;
+  const totais = g.dados.map(d => d.valores.reduce((a, b) => a + (b || 0), 0));
+  const max = teto(Math.max(...totais) * 1.05), passo = (W - esq - 6) / n, w = Math.min(46, passo * .65);
+  const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': g.titulo });
+  eixos(svg, max, W, H, esq, base);
+  g.dados.forEach((d, i) => {
+    const x = esq + passo * i + (passo - w) / 2; let y = base;
+    const ultimo = d.valores.reduce((u, v, j) => v ? j : u, -1);
+    d.valores.forEach((v, j) => {
+      if (!v) return;
+      const h = v / max * (base - 18); y -= h;
+      const p = S('path', { d: barra(x, y, w, Math.max(1, h - (j === ultimo ? 0 : 2)) , false, j === ultimo), fill: cor(j), transform: j === ultimo ? '' : 'translate(0,2)' });
+      comDica(p, `${d.rotulo} · ${g.series[j]}: ${num(v)}` + (g.series.length > 1 ? ` (total ${num(totais[i])})` : ''));
+      svg.append(p);
+    });
+    svg.append(S('text', { x: x + w / 2, y: base + 16, 'text-anchor': 'middle' }, d.rotulo));
+    if (n <= 8) svg.append(S('text', { x: x + w / 2, y: y - 5, 'text-anchor': 'middle', class: 'v' }, num(totais[i])));
+  });
+  return svg;
+}
+function linhas(g) {
+  const W = 520, H = 260, esq = 40, base = H - 24, n = g.dados.length;
+  const max = teto(Math.max(...g.dados.flatMap(d => d.valores.filter(v => v != null))) * 1.1);
+  const X = i => esq + 24 + i * (W - esq - 70) / (n - 1), Y = v => base - v / max * (base - 18);
+  const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': g.titulo });
+  eixos(svg, max, W, H, esq, base);
+  const finais = [];
+  g.series.forEach((s, j) => {
+    const pts = g.dados.map((d, i) => d.valores[j] == null ? null : [X(i), Y(d.valores[j]), d]).filter(Boolean);
+    svg.append(S('polyline', { points: pts.map(p => p[0] + ',' + p[1]).join(' '), fill: 'none', stroke: cor(j), 'stroke-width': 2 }));
+    pts.forEach(([x, y, d]) => { const c = S('circle', { cx: x, cy: y, r: 5, fill: cor(j), stroke: 'var(--surface)', 'stroke-width': 2 }); comDica(c, `${d.rotulo} · ${s}: ${num(d.valores[j])} meses`); svg.append(c); });
+    const u = pts[pts.length - 1];
+    finais.push({ x: u[0] + 9, y: u[1] + 4, t: num(u[2].valores[j]) });
+  });
+  // afasta rótulos finais que cairiam um sobre o outro
+  finais.sort((a, b) => a.y - b.y).forEach((f, i) => { if (i && f.y - finais[i - 1].y < 14) f.y = finais[i - 1].y + 14; svg.append(S('text', { x: f.x, y: f.y, class: 'v' }, f.t)); });
+  g.dados.forEach((d, i) => svg.append(S('text', { x: X(i), y: base + 16, 'text-anchor': 'middle' }, d.rotulo)));
+  return svg;
+}
+function tabela(g) {
+  const t = $('table');
+  t.append($('tr', {}, $('th', {}, ''), ...g.series.map(s => $('th', { class: 'n' }, s))));
+  g.dados.forEach(d => t.append($('tr', {}, $('td', {}, d.rotulo), ...d.valores.map(v => $('td', { class: 'n' }, num(v))))));
+  return $('details', {}, $('summary', {}, 'Ver tabela'), $('div', { class: 'rolagem' }, t));
+}
+D.kpis.forEach(([t, v, s]) => document.getElementById('kpis').append($('div', { class: 'card kpi' }, $('span', {}, t), $('b', {}, v), $('span', {}, s))));
+const paginas = [...new Set(D.graficos.map(g => g.pagina))];
+const ancora = p => 'p-' + p.normalize('NFD').replace(/[^\w]+/g, '-').toLowerCase();
+const nav = document.getElementById('nav');
+nav.append($('a', { href: '#fluxo' }, 'Fontes'), ...paginas.map(p => $('a', { href: '#' + ancora(p) }, p)), $('a', { href: '#sugestoes' }, 'Sugestões'));
+paginas.forEach(p => {
+  const grade = $('div', { class: 'grade' });
+  D.graficos.filter(g => g.pagina === p).forEach(g => {
+    const card = $('section', { class: 'card' }, $('h3', {}, g.titulo, $('span', { class: 'selo' }, 'Prioridade ' + g.prioridade)));
+    if (g.series.length > 1) card.append($('div', { class: 'legenda' }, ...g.series.map((s, i) => $('span', {}, $('i', { style: 'background:' + cor(i) }), s))));
+    card.append(g.tipo === 'horizontal' ? horizontal(g) : g.tipo === 'linha' ? linhas(g) : colunas(g));
+    card.append($('div', { class: 'meta' }, $('div', {}, g.pergunta + ' Fonte: ' + g.fonte + '.' + (g.nota ? ' ' + g.nota : '')), tabela(g)));
+    grade.append(card);
+  });
+  document.getElementById('secoes').append($('h2', { id: ancora(p) }, p), grade);
+});
+const corpo = document.querySelector('#tabela tbody');
+[...D.graficos].sort((a, b) => a.prioridade - b.prioridade).forEach(g =>
+  corpo.append($('tr', {}, $('td', {}, String(g.prioridade)), $('td', {}, g.pagina), $('td', {}, g.titulo), $('td', {}, g.pergunta), $('td', {}, g.recharts))));
+</script>
+</body>
+</html>

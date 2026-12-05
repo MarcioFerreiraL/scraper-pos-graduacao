@@ -1,0 +1,6 @@
+# Dados do dataset têm nomes de pessoas (Lattes, ORCID): nunca versionar
+dados/
+saida/
+*.log
+__pycache__/
+.venv/

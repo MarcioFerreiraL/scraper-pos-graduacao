@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pós-Graduação UPE - Observatório</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16202c;--mut:#5b6877;--line:#dfe3e8;--brand:#0b5cad;--c1:#0b5cad;--c2:#e07a1f;--c3:#2a9d6f;--c4:#a64ca6;--c5:#c9a227;--c6:#d6455d;--c7:#5b6877}
+@media (prefers-color-scheme:dark){:root:not([data-tema="claro"]){--bg:#11161d;--card:#1a212b;--ink:#e8edf3;--mut:#9aa7b6;--line:#2b3542;--brand:#5aa6f0;--c1:#5aa6f0;--c2:#f0a050;--c3:#4cc79a;--c4:#d58ad5;--c5:#e0c250;--c6:#f27186;--c7:#9aa7b6}}
+:root[data-tema="escuro"]{--bg:#11161d;--card:#1a212b;--ink:#e8edf3;--mut:#9aa7b6;--line:#2b3542;--brand:#5aa6f0;--c1:#5aa6f0;--c2:#f0a050;--c3:#4cc79a;--c4:#d58ad5;--c5:#e0c250;--c6:#f27186;--c7:#9aa7b6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 16px 12px;max-width:1100px;margin:0 auto}
+h1{margin:0 0 4px;font-size:clamp(1.5rem,4vw,2.2rem);letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav div{max-width:1100px;margin:0 auto;padding:8px 16px;display:flex;gap:6px;overflow-x:auto;align-items:center}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:999px;color:var(--mut);text-decoration:none;font-size:.9rem}
+nav a:hover,nav a.on{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+nav button{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer}
+main{max-width:1100px;margin:0 auto;padding:0 16px 64px}
+section{padding-top:36px}
+h2{font-size:1.4rem;margin:0 0 4px}
+.lead{color:var(--mut);margin:0 0 16px;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi b{display:block;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--mut);font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px;margin-top:14px}
+.card h3{margin:0 0 2px;font-size:1rem}
+.card p.n{margin:0 0 10px;color:var(--mut);font-size:.85rem}
+svg{width:100%;height:auto;display:block;overflow:visible}
+svg text{fill:var(--mut);font-size:11px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:.82rem;color:var(--mut)}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mut);font-weight:600;cursor:default}
+tr.cl{cursor:pointer}tr.cl:hover{background:color-mix(in srgb,var(--brand) 8%,transparent)}
+.scroll{overflow-x:auto}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:.88rem}
+.bar span.l{flex:0 0 38%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar span.b{flex:1;background:var(--line);border-radius:4px;height:14px;position:relative}
+.bar span.b i{display:block;height:100%;background:var(--c1);border-radius:4px}
+.bar span.v{flex:0 0 52px;text-align:right;font-variant-numeric:tabular-nums}
+.warn{border-left:4px solid var(--c2)}
+.ok{color:var(--c3)}.bad{color:var(--c6)}
+ul.r{margin:6px 0 0;padding-left:20px;color:var(--mut)}
+select{padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:.85rem}
+@media print{nav{display:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<h1>Pós-Graduação da UPE</h1>
+<p class="sub">Observatório da Pós-Graduação (Sucupira) e CAPES, 2013 a 2025. Dados agregados, sem nomes. Coleta local em <span id="gerado"></span>.</p>
+</header>
+<nav><div>
+<a href="#geral">Visão geral</a><a href="#alunos">Discentes</a><a href="#docentes">Docentes</a><a href="#programas">Programas</a><a href="#producao">Produção</a><a href="#pessoas">Pessoas</a><a href="#bolsas">Bolsas</a><a href="#qualidade">Qualidade</a>
+<button id="tema" title="Alternar tema">Tema</button></div></nav>
+<main>
+<section id="geral"><h2>Visão geral</h2><p class="lead" id="lead"></p><div class="kpis" id="kpis"></div>
+<div class="grid"><div class="card"><h3>Pessoas com vínculo por tipo</h3><p class="n">Pessoas distintas por ano de coleta. Participantes externos são bancas e coorientadores de outras instituições.</p><div id="g-vinc"></div></div>
+<div class="card"><h3>Discentes, titulados e docentes</h3><p class="n">Observatório. 2025 está em aberto (linha tracejada).</p><div id="g-linhas"></div></div></div></section>
+
+<section id="alunos"><h2>Discentes</h2><p class="lead">Situação de cada aluno no ano da coleta e curso em que está.</p>
+<div class="grid"><div class="card"><h3>Situação dos discentes</h3><p class="n">Pessoas distintas por situação.</p><div id="g-sit"></div></div>
+<div class="card"><h3>Matriculados por grau</h3><p class="n">Mestrado, doutorado e suas versões profissionais.</p><div id="g-grau"></div></div>
+<div class="card"><h3>Ingressantes e titulados</h3><p class="n">Ingressantes = com data de matrícula no ano. Titulados = situação TITULADO.</p><div id="g-ing"></div></div>
+<div class="card"><h3>Egressos registrados</h3><p class="n">Por ano de coleta (a partir de 2017 o site traz egressos).</p><div id="g-egr"></div></div></div></section>
+
+<section id="docentes"><h2>Docentes</h2><p class="lead">Docentes com vínculo no programa, por categoria e regime de trabalho.</p>
+<div class="grid"><div class="card"><h3>Categoria</h3><p class="n">Permanente, colaborador e visitante (pessoas distintas).</p><div id="g-cat"></div></div>
+<div class="card"><h3>Regime de trabalho</h3><p class="n">Último ano fechado.</p><div id="g-reg"></div></div></div></section>
+
+<section id="programas"><h2>Programas</h2><p class="lead">Clique em um programa para ver a evolução. Produção, projetos e teses casam pelo nome do programa.</p>
+<div class="card scroll"><table id="t-prog"></table></div>
+<div class="card" style="margin-top:14px"><h3 id="p-tit">Programa</h3><p class="n" id="p-sub"></p><div class="grid" id="p-graf"></div></div></section>
+
+<section id="producao"><h2>Produção, projetos e teses</h2><p class="lead">Itens cadastrados pela UPE, sem repetição. Teses e dissertações vêm do Catálogo da CAPES.</p>
+<div class="grid"><div class="card"><h3>Produções por ano</h3><p class="n">Por tipo de produção.</p><div id="g-prod"></div></div>
+<div class="card"><h3>Projetos de pesquisa e teses/dissertações</h3><p class="n">Total por ano.</p><div id="g-pt"></div></div></div></section>
+
+<section id="pessoas"><h2>Pessoas</h2><p class="lead">Distribuição dos vínculos com a UPE por programa, e área e grau de titulação. Sem nomes.</p>
+<div class="grid"><div class="card"><h3>Discentes matriculados por programa</h3><p class="n">Programas da UPE, <span id="n-ies"></span> (último ano fechado).</p><div id="g-ies"></div></div>
+<div class="card"><h3>Área de titulação</h3><p class="n">Áreas mais comuns.</p><div id="g-area"></div></div>
+<div class="card"><h3>Grau de titulação</h3><p class="n"></p><div id="g-grt"></div></div>
+<div class="card"><h3>Docentes por programa</h3><p class="n">Programas da UPE, <span id="n-orig"></span>.</p><div id="g-orig"></div></div></div></section>
+
+<section id="bolsas"><h2>Bolsas e custeio</h2><p class="lead">Dados abertos da CAPES, a partir de 2022.</p>
+<div class="grid"><div class="card"><h3>Bolsas concedidas</h3><p class="n">Por nível.</p><div id="g-bol"></div></div>
+<div class="card"><h3>Custeio concedido (R$)</h3><p class="n">Por fomento.</p><div id="g-cus"></div></div></div></section>
+
+<section id="qualidade"><h2>Qualidade e fontes</h2><p class="lead">Comparação com a CAPES e o que pode divergir.</p>
+<div class="card scroll"><table id="t-qual"></table></div>
+<div class="card warn" style="margin-top:14px"><h3>Ressalvas</h3><ul class="r" id="ress"></ul></div>
+<div class="card" style="margin-top:14px"><h3>Fontes</h3><ul class="r" id="fontes"></ul></div></section>
+</main>
+<footer>Gerado por <code>scripts/gerar_apresentacao.py</code> a partir de <code>painel/*.json</code>.</footer>
+<script>
+try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(_){}
+const D=/*DADOS*/null;
+const $=s=>document.querySelector(s), fmt=n=>n==null?'-':Number(n).toLocaleString('pt-BR');
+const A=D.anual.series, ANOS=D.anual.ano_base, ULT=2024;
+const COR=['--c1','--c2','--c3','--c4','--c5','--c6','--c7'];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function legenda(nomes){return '<div class="leg">'+nomes.map((n,i)=>`<span><i style="background:${css(COR[i%7])}"></i>${n}</span>`).join('')+'</div>'}
+function eixo(max){const p=Math.pow(10,Math.floor(Math.log10(max||1)));let s=[1,2,2.5,5,10].map(m=>m*p).find(v=>max/v<=5)||p*10;return [s,Math.ceil(max/s)*s]}
+function linhas(el,labels,series,opt={}){ // series:[{nome,dados,tracejarUltimo}]
+ const W=640,H=250,m={l:44,r:12,t:10,b:26};const max=Math.max(1,...series.flatMap(s=>s.dados.filter(v=>v!=null)));const [st,top]=eixo(max);
+ const x=i=>m.l+i*(W-m.l-m.r)/Math.max(1,labels.length-1), y=v=>H-m.b-v*(H-m.t-m.b)/top;let g='';
+ for(let v=0;v<=top;v+=st)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${css('--line')}"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+ labels.forEach((l,i)=>{if(labels.length<9||i%2==0)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${l}</text>`});
+ series.forEach((s,k)=>{const c=css(COR[k%7]);let pts=s.dados.map((v,i)=>v==null?null:[x(i),y(v)]);
+  const seg=(a)=>{const f=a.filter(Boolean);return f.length?'M'+f.map(p=>p.join(',')).join('L'):''};
+  const lastOk=pts.length-1; const dash=opt.abertoUltimo&&pts[lastOk];
+  g+=`<path d="${seg(dash?pts.slice(0,lastOk):pts)}" fill="none" stroke="${c}" stroke-width="2.2"/>`;
+  if(dash&&pts[lastOk-1])g+=`<path d="M${pts[lastOk-1].join(',')}L${pts[lastOk].join(',')}" fill="none" stroke="${c}" stroke-width="2.2" stroke-dasharray="4 4"/>`;
+  pts.forEach((p,i)=>{if(p)g+=`<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="${c}"><title>${s.nome} ${labels[i]}: ${fmt(s.dados[i])}</title></circle>`})});
+ $(el).innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`+legenda(series.map(s=>s.nome))}
+function barras(el,labels,series,opt={}){ // empilhadas
+ const W=640,H=250,m={l:44,r:12,t:10,b:26};const tot=labels.map((_,i)=>series.reduce((a,s)=>a+(s.dados[i]||0),0));const [st,top]=eixo(Math.max(1,...tot));
+ const bw=(W-m.l-m.r)/labels.length, y=v=>H-m.b-v*(H-m.t-m.b)/top;let g='';
+ for(let v=0;v<=top;v+=st)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${css('--line')}"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+ labels.forEach((l,i)=>{let acc=0;const x0=m.l+i*bw+bw*.12;
+  series.forEach((s,k)=>{const v=s.dados[i]||0;if(!v)return;const h=v*(H-m.t-m.b)/top;g+=`<rect x="${x0}" y="${y(acc+v)}" width="${bw*.76}" height="${h}" fill="${css(COR[k%7])}" ${opt.abertoUltimo&&i==labels.length-1?'opacity=".55"':''}><title>${l} - ${s.nome}: ${fmt(v)}</title></rect>`;acc+=v});
+  if(labels.length<9||i%2==0)g+=`<text x="${m.l+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${l}</text>`});
+ $(el).innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`+legenda(series.map(s=>s.nome))}
+function ranking(el,itens,max){const m=max||Math.max(1,...itens.map(i=>i.total));$(el).innerHTML=itens.map(i=>`<div class="bar"><span class="l" title="${i.nome}">${i.nome}</span><span class="b"><i style="width:${100*i.total/m}%"></i></span><span class="v">${fmt(i.total)}</span></div>`).join('')}
+const get=(a,f)=>ANOS.map(y=>f(A[y]));
+
+// ---------- visão geral ----------
+$('#gerado').textContent=D.qualidade.gerado_em;
+const u=A[ULT];
+$('#lead').textContent=`${fmt(D.pessoas.pessoas_distintas)} pessoas distintas tiveram vínculo com a UPE em algum ano entre 2013 e 2025. Últimos números fechados (${ULT}):`;
+$('#kpis').innerHTML=[[u.pessoas_distintas,`pessoas com vínculo em ${ULT}`],[u.discentes.por_situacao.MATRICULADO,'discentes matriculados'],[u.discentes.por_situacao.TITULADO,'titulados'],[u.vinculos.docentes,'docentes'],[u.programas,'programas'],[u.producao.total,'produções'],[u.projetos_pesquisa.total,'projetos de pesquisa']].map(([n,t])=>`<div class="card kpi"><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
+barras('#g-vinc',ANOS,[['docentes','Docentes'],['discentes','Discentes'],['egressos','Egressos'],['posdoc','Pós-doc'],['participantes_externos','Participantes externos']].map(([k,n])=>({nome:n,dados:get(0,a=>a.vinculos[k])})),{abertoUltimo:true});
+linhas('#g-linhas',ANOS,[{nome:'Matriculados',dados:get(0,a=>a.discentes.por_situacao.MATRICULADO||null)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)},{nome:'Docentes',dados:get(0,a=>a.vinculos.docentes)}],{abertoUltimo:true});
+
+// ---------- discentes ----------
+const sits=['MATRICULADO','TITULADO','DESLIGADO','ABANDONOU','MUDANCA DE NÍVEL COM DEFESA'];
+barras('#g-sit',ANOS,sits.map(s=>({nome:s[0]+s.slice(1).toLowerCase(),dados:get(0,a=>a.discentes.por_situacao[s]||0)})),{abertoUltimo:true});
+const graus=[...new Set(ANOS.flatMap(y=>Object.keys(A[y].discentes.matriculados_por_grau)))];
+barras('#g-grau',ANOS,graus.map(g=>({nome:g,dados:get(0,a=>a.discentes.matriculados_por_grau[g]||0)})),{abertoUltimo:true});
+linhas('#g-ing',ANOS,[{nome:'Ingressantes (perfil)',dados:get(0,a=>a.discentes.ingressantes_perfil)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)}],{abertoUltimo:true});
+barras('#g-egr',ANOS,[{nome:'Egressos',dados:get(0,a=>a.vinculos.egressos)}],{abertoUltimo:true});
+
+// ---------- docentes ----------
+const cats=[...new Set(ANOS.flatMap(y=>Object.keys(A[y].docentes.por_categoria)))];
+barras('#g-cat',ANOS,cats.map(c=>({nome:c[0]+c.slice(1).toLowerCase(),dados:get(0,a=>a.docentes.por_categoria[c]||0)})),{abertoUltimo:true});
+ranking('#g-reg',Object.entries(A[ULT].docentes.por_regime).map(([k,v])=>({nome:k==='null'?'(sem informação)':k,total:v})).sort((a,b)=>b.total-a.total));
+
+// ---------- programas ----------
+const P=D.programas.programas, tp=$('#t-prog');
+const ult=p=>p.anos[String(ULT)]||{};
+tp.innerHTML='<tr><th>Programa</th><th>Grau</th><th>Conceito</th><th>Matric.</th><th>Docentes</th><th>Titulados</th><th>Produções</th><th>Anos</th></tr>'+P.map((p,i)=>{const a=ult(p),ks=Object.keys(p.anos);return `<tr class="cl" data-i="${i}"><td>${p.nome}</td><td>${p.grau||''}</td><td>${(p.anos['2025']||a).conceito||''}</td><td>${fmt(a.matriculados)}</td><td>${fmt(a.docentes)}</td><td>${fmt(a.titulados)}</td><td>${fmt(a.producoes)}</td><td>${ks[0]}-${ks[ks.length-1]}</td></tr>`}).join('');
+function mostra(i){const p=P[i];$('#p-tit').textContent=p.nome;$('#p-sub').textContent=[p.grau,p.modalidade,p.grande_area,p.area_avaliacao,p.em_rede?'em rede':''].filter(Boolean).join(' · ');
+ const ys=ANOS.map(String),g=(f)=>ys.map(y=>p.anos[y]&&p.anos[y][f]!=null?p.anos[y][f]:null);
+ $('#p-graf').innerHTML='<div><div id="pg1"></div></div><div><div id="pg2"></div></div>';
+ linhas('#pg1',ANOS,[{nome:'Matriculados',dados:g('matriculados')},{nome:'Titulados',dados:g('titulados')},{nome:'Docentes',dados:g('docentes')}],{abertoUltimo:true});
+ linhas('#pg2',ANOS,[{nome:'Produções',dados:g('producoes')},{nome:'Projetos',dados:g('projetos')},{nome:'Teses/diss.',dados:g('teses')}],{abertoUltimo:true})}
+tp.addEventListener('click',e=>{const r=e.target.closest('tr.cl');if(r)mostra(+r.dataset.i)});
+mostra(P.findIndex(p=>p.anos[String(ULT)])>=0?P.findIndex(p=>p.anos[String(ULT)]):0);
+
+// ---------- produção ----------
+const tipos=Object.entries(ANOS.reduce((c,y)=>{for(const [k,v] of Object.entries(A[y].producao.por_tipo))c[k]=(c[k]||0)+v;return c},{})).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+const t6=tipos.slice(0,6);
+barras('#g-prod',ANOS,[...t6.map(t=>({nome:(t||'(sem tipo)').toLowerCase(),dados:get(0,a=>a.producao.por_tipo[t]||0)})),{nome:'outros',dados:get(0,a=>a.producao.total-t6.reduce((s,t)=>s+(a.producao.por_tipo[t]||0),0))}],{abertoUltimo:true});
+linhas('#g-pt',ANOS,[{nome:'Projetos de pesquisa',dados:get(0,a=>a.projetos_pesquisa.total||null)},{nome:'Teses e dissertações',dados:get(0,a=>a.teses_dissertacoes.total||null)}],{abertoUltimo:true});
+
+// ---------- pessoas ----------
+
+const pg=(c)=>D.programas.programas.map(q=>({nome:q.nome,total:(q.anos[String(ULT)]||{})[c]||0})).filter(i=>i.total).sort((a,b)=>b.total-a.total);ranking('#g-ies',pg('matriculados'));$('#n-ies').textContent=ULT;ranking('#g-area',D.pessoas.area_titulacao.slice(0,15));ranking('#g-grt',D.pessoas.grau_titulacao);
+ranking('#g-orig',pg('docentes'));$('#n-orig').textContent=ULT;
+
+// ---------- bolsas ----------
+const anosB=ANOS.filter(y=>A[y].bolsas_por_nivel),nivs=[...new Set(anosB.flatMap(y=>Object.keys(A[y].bolsas_por_nivel)))];
+barras('#g-bol',anosB,nivs.map(n=>({nome:n,dados:anosB.map(y=>A[y].bolsas_por_nivel[n]||0)})));
+const anosC=ANOS.filter(y=>A[y].custeio_por_fomento_reais),fom=[...new Set(anosC.flatMap(y=>Object.keys(A[y].custeio_por_fomento_reais)))];
+barras('#g-cus',anosC,fom.map(n=>({nome:n,dados:anosC.map(y=>A[y].custeio_por_fomento_reais[n]||0)})));
+
+// ---------- qualidade ----------
+const nomeInd={matriculados:'Discentes matriculados',titulados:'Titulados',docentes:'Docentes','teses_dissertacoes_x_titulados':'Teses/diss. x titulados'};
+$('#t-qual').innerHTML='<tr><th>Indicador</th><th>Ano</th><th>Observatório</th><th>CAPES</th><th>Diferença</th></tr>'+D.qualidade.comparacoes_com_capes.map(c=>`<tr><td>${nomeInd[c.indicador]||c.indicador}</td><td>${c.ano}</td><td>${fmt(c.observatorio)}</td><td>${fmt(c.capes)}</td><td class="${c.diferenca==0?'ok':Math.abs(c.diferenca)<=7?'':'bad'}">${c.diferenca>0?'+':''}${c.diferenca}</td></tr>`).join('');
+$('#ress').innerHTML=D.qualidade.ressalvas.map(r=>`<li>${r}</li>`).join('');$('#fontes').innerHTML=D.qualidade.fontes.map(r=>`<li>${r}</li>`).join('');
+
+// ---------- tema e navegação ----------
+$('#tema').onclick=()=>{const e=document.documentElement.dataset.tema==='escuro'||(!document.documentElement.dataset.tema&&matchMedia('(prefers-color-scheme:dark)').matches);try{localStorage.setItem('tema',e?'claro':'escuro')}catch(_){}location.reload()};
+const links=[...document.querySelectorAll('nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)k=i});links.forEach((a,i)=>a.classList.toggle('on',i==k))},{passive:true});
+</script>
+</body>
+</html>

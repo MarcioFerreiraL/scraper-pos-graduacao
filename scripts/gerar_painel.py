@@ -1,0 +1,156 @@
+"""Reúne os dados da pós-graduação da UPE em poucos JSONs estruturados para o dashboard, SÓ AGREGADOS (sem nomes).
+Entrada: 06-perfis-upe (perfis, listas da UPE por ano), 05-upe-totais (CAPES), 03-geocapes.
+Saída:   painel/anual.json, painel/programas.json, painel/pessoas.json, painel/qualidade.json
+Uso: python3 scripts/gerar_painel.py   (usa só a biblioteca padrão)"""
+import os, csv, json, glob, time, unicodedata, collections as C, pathlib
+RAIZ = pathlib.Path(os.environ.get('DADOS_POS') or pathlib.Path.cwd() / 'dados').resolve()  # pasta do dataset: variável DADOS_POS (padrão ./dados)
+P6 = RAIZ / '06-perfis-upe'; OUT = RAIZ / 'painel'; OUT.mkdir(exist_ok=True)
+ANOS = list(range(2013, 2026))
+TIPOS = {'Docente': 'docentes', 'Discente': 'discentes', 'Egresso': 'egressos', 'Pós-doc': 'posdoc', 'Participante externo': 'participantes_externos'}
+
+def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').upper()) if unicodedata.category(c) != 'Mn').strip()
+def top(c, n=15): return [{'nome': k if k is not None else '(sem informação)', 'total': v} for k, v in c.most_common(n)]
+def ano_de(s):
+    try: return int(str(s)[:4])
+    except Exception: return None
+def ler_csv(nome):
+    p = RAIZ / '05-upe-totais' / nome
+    return list(csv.DictReader(open(p, encoding='utf-8'))) if p.exists() else []
+
+# ---------- 1. perfis ----------
+pessoas_ano = C.defaultdict(lambda: C.defaultdict(set))          # ano -> tipo -> ids
+disc_sit = C.defaultdict(lambda: C.defaultdict(set))             # ano -> situação -> ids
+disc_grau = C.defaultdict(lambda: C.defaultdict(set))            # ano -> grau (matriculados) -> ids
+ingress = C.defaultdict(set)                                     # ano -> discentes com matrícula no ano
+doc_cat = C.defaultdict(lambda: C.defaultdict(set)); doc_reg = C.defaultdict(lambda: C.defaultdict(set)); doc_vinc = C.defaultdict(lambda: C.defaultdict(set))
+egr_ano = C.defaultdict(set)                                     # ano de egresso -> ids
+prog_pessoas = C.defaultdict(lambda: C.defaultdict(lambda: C.defaultdict(set)))   # idPrograma -> ano -> chave -> ids
+prog_nome = {}
+origem_ext = C.defaultdict(C.Counter); origem_pd = C.Counter()
+todas = set(); nacion = C.Counter(); grau_tit = C.Counter(); ies_tit = C.Counter(); area_tit = C.Counter(); ano_tit = C.Counter(); tit_upe = 0
+n_perfis = 0; n_vinc = 0
+prod_pessoa = C.Counter(); proj_pessoa = C.Counter()
+for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
+    d = json.load(open(f, encoding='utf-8')); n_perfis += 1; pid = d['idPessoa']; todas.add(pid)
+    nacion[d.get('nomePaisPessoa')] += 1; grau_tit[d.get('grauAcademico')] += 1
+    sig = d.get('siglaIesTitulacao') or d.get('nomeIesTitulacao'); ies_tit[sig] += 1
+    area_tit[d.get('nomeAreaTitulacao')] += 1; ano_tit[d.get('anoTitulacao')] += 1
+    if 'UPE' in (d.get('siglaIesTitulacao') or '') or 'UNIVERSIDADE DE PERNAMBUCO' in (d.get('nomeIesTitulacao') or '').upper(): tit_upe += 1
+    prod_pessoa[min(len(d['producoes']), 100)] += 1
+    for a, vs in d['vinculos_por_ano'].items():
+        a = int(a)
+        for x in vs or []:
+            if x.get('idIes') != 5133: continue
+            n_vinc += 1; t = x['tipoVinculo']; pessoas_ano[a][t].add(pid)
+            idp = x.get('idPrograma'); prog_nome.setdefault(idp, x.get('nomePrograma')); pp = prog_pessoas[idp][a]
+            pp[t].add(pid)
+            if t == 'Discente':
+                sit = x.get('situacaoDiscente'); disc_sit[a][sit].add(pid); pp['sit:' + str(sit)].add(pid)
+                if sit == 'MATRICULADO': disc_grau[a][x.get('grauAcademico')].add(pid)
+                if ano_de(x.get('dataMatricula')) == a: ingress[a].add(pid); pp['ingressante'].add(pid)
+            elif t == 'Docente':
+                cats = x.get('categorias') or []; cat = (cats[0].get('tipoCategoria') if cats else None) or 'SEM CATEGORIA'
+                doc_cat[a][cat].add(pid); doc_reg[a][x.get('tipoRegimeTrabalho')].add(pid); doc_vinc[a][x.get('tipoVinculoIes')].add(pid); pp['cat:' + cat].add(pid)
+            elif t == 'Egresso': egr_ano[x.get('anoEgresso')].add(pid)
+            elif t == 'Participante externo': origem_ext[a][x.get('siglaIesOrigem') or x.get('sigleIesOrigem') or x.get('nomeIesOrigem')] += 1
+            elif t == 'Pós-doc': origem_pd[x.get('nomePaisIesOrigem')] += 1
+
+# ---------- 2. listas da UPE por ano ----------
+listas = {a: json.load(open(P6 / 'instituicao' / f'listas_{a}.json', encoding='utf-8')) for a in ANOS if (P6 / 'instituicao' / f'listas_{a}.json').exists()}
+inst = {}
+for a in ANOS:
+    p = P6 / 'instituicao' / f'{a}.json'
+    if p.exists():
+        for u, v in json.load(open(p, encoding='utf-8'))['respostas'].items():
+            if u.rstrip('/').endswith(f'/ies/5133?ano={a}') and isinstance(v, dict): inst[a] = v
+cap_disc = C.defaultdict(C.Counter); cap_ing = C.Counter()
+for r in ler_csv('discentes_por_programa.csv'):
+    cap_disc[int(r['ano'])][r['situacao']] += int(r['discentes']); cap_ing[int(r['ano'])] += int(r['ingressantes'] or 0)
+cap_doc = {int(r['ano']): int(r['pessoas_unicas']) for r in ler_csv('docentes_pessoas_por_ano.csv')}
+bolsas = C.defaultdict(C.Counter)
+for r in ler_csv('bolsas_por_programa.csv'): bolsas[int(r['ano'])][r['nivel']] += int(r['bolsas'])
+custeio = C.defaultdict(C.Counter)
+for r in ler_csv('custeio_por_programa.csv'): custeio[int(r['ano'])][r['fomento']] += float(r['valor_concedido_reais'])
+geo = {}
+gp = RAIZ / '03-geocapes' / 'discentes_upe.json'
+if gp.exists(): geo = {g['Ano']: g for g in json.load(open(gp, encoding='utf-8'))}
+
+anual = {}
+for a in ANOS:
+    L = listas.get(a, {}); prod = L.get('producoes', []); proj = L.get('projetos_pesquisa', []); tes = [t for t in L.get('teses_dissertacoes', []) if '_erro_item' not in t]
+    g = geo.get(a); gm = sum(v for k, v in g.items() if k.endswith('Matriculado')) if g else None
+    gt = sum(v for k, v in g.items() if k.endswith('Titulado')) if g else None
+    anual[a] = {
+        'ano': a, 'fechado': a <= 2024,
+        'pessoas_distintas': len(set().union(*pessoas_ano[a].values())) if pessoas_ano[a] else 0,
+        'vinculos': {TIPOS[t]: len(pessoas_ano[a].get(t, ())) for t in TIPOS},
+        'discentes': {'por_situacao': {str(k): len(v) for k, v in sorted(disc_sit[a].items(), key=lambda kv: str(kv[0]))},
+                      'matriculados_por_grau': {str(k): len(v) for k, v in disc_grau[a].items()}, 'ingressantes_perfil': len(ingress[a])},
+        'docentes': {'por_categoria': {k: len(v) for k, v in doc_cat[a].items()}, 'por_regime': {str(k): len(v) for k, v in doc_reg[a].items()},
+                     'por_vinculo_ies': {str(k): len(v) for k, v in doc_vinc[a].items()}},
+        'egressos_no_ano': len(egr_ano.get(a, ())),
+        'programas': len(L.get('programas', [])),
+        'producao': {'total': len(prod), 'por_tipo': dict(C.Counter(r.get('nomeSubTipoProducao') for r in prod).most_common()),
+                     'por_grupo': dict(C.Counter(r.get('nomeTipoProducao') for r in prod).most_common())},
+        'projetos_pesquisa': {'total': len(proj), 'por_natureza': dict(C.Counter(r.get('nomeNaturezaProjeto') for r in proj).most_common())},
+        'teses_dissertacoes': {'total': len(tes), 'por_tipo': dict(C.Counter(t.get('nomeSubTipoProducao') for t in tes).most_common())},
+        'externo_capes': {'matriculados': cap_disc[a].get('MATRICULADO'), 'titulados': cap_disc[a].get('TITULADO'), 'ingressantes': cap_ing.get(a) or None,
+                          'docentes_unicos': cap_doc.get(a), 'geocapes_matriculados': gm, 'geocapes_titulados': gt},
+        'bolsas_por_nivel': dict(bolsas.get(a, {})) or None, 'custeio_por_fomento_reais': {k: round(v, 2) for k, v in custeio.get(a, {}).items()} or None,
+        'instituicao': ({k: inst[a].get('observatorio', {}).get(k) for k in ('contatoDirigente', 'dataHomologacao', 'endLogradouro', 'endBairro', 'municipio')} if a in inst else None)}
+(OUT / 'anual.json').write_text(json.dumps({'ano_base': ANOS, 'series': anual}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# ---------- 3. programas ----------
+progs = {}
+for a in ANOS:
+    for p in listas.get(a, {}).get('programas', []):
+        e = progs.setdefault(p['idPrograma'], {'idPrograma': p['idPrograma'], 'codigo': p.get('codigo'), 'nome': p['nome'], 'anos': {}})
+        e['grau'] = p.get('grau'); e['modalidade'] = p.get('modalidade'); e['grande_area'] = p.get('nomeGrandeAreaConhecimento'); e['area_avaliacao'] = p.get('nomeAreaAvaliacao')
+        e['em_rede'] = bool(p.get('programaEmRede')); e['situacao'] = p.get('situacao')
+        e['anos'][a] = {'conceito': p.get('conceito')}
+nome2id = {norm(e['nome']): i for i, e in progs.items()}
+for i, n in prog_nome.items():
+    if i in progs: nome2id.setdefault(norm(n), i)
+for a, L in listas.items():
+    for chave, lista in (('producoes', L.get('producoes', [])), ('projetos', L.get('projetos_pesquisa', [])), ('teses', [t for t in L.get('teses_dissertacoes', []) if '_erro_item' not in t])):
+        for r in lista:
+            i = nome2id.get(norm(r.get('nomePrograma')))
+            if i in progs: progs[i]['anos'].setdefault(a, {})[chave] = progs[i]['anos'].get(a, {}).get(chave, 0) + 1
+for i, e in progs.items():
+    for a, pp in prog_pessoas.get(i, {}).items():
+        d = e['anos'].setdefault(a, {})
+        d['docentes'] = len(pp.get('Docente', ())); d['discentes'] = len(pp.get('Discente', ())); d['egressos'] = len(pp.get('Egresso', ()))
+        d['matriculados'] = len(pp.get('sit:MATRICULADO', ())); d['titulados'] = len(pp.get('sit:TITULADO', ())); d['ingressantes'] = len(pp.get('ingressante', ()))
+        d['docentes_por_categoria'] = {k[4:]: len(v) for k, v in pp.items() if k.startswith('cat:')}
+    e['anos'] = {str(a): e['anos'][a] for a in sorted(e['anos'])}
+(OUT / 'programas.json').write_text(json.dumps({'programas': sorted(progs.values(), key=lambda e: e['nome'])}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# ---------- 4. pessoas (agregado) ----------
+(OUT / 'pessoas.json').write_text(json.dumps({
+    'pessoas_distintas': len(todas), 'perfis_coletados': n_perfis, 'vinculos_com_a_upe': n_vinc, 'com_titulacao_na_upe': tit_upe,
+    'nacionalidade': top(nacion, 12), 'grau_titulacao': top(grau_tit), 'ies_titulacao': top(ies_tit, 25), 'area_titulacao': top(area_tit, 25),
+    'ano_titulacao': {str(k): v for k, v in sorted(ano_tit.items(), key=lambda kv: str(kv[0]))},
+    'egressos_por_ano_de_egresso': {str(k): len(v) for k, v in sorted(egr_ano.items(), key=lambda kv: str(kv[0]))},
+    'posdoc_pais_de_origem': top(origem_pd, 10),
+    'participantes_externos_origem_por_ano': {str(a): top(c, 10) for a, c in sorted(origem_ext.items())},
+    'distribuicao_producoes_por_pessoa': {str(k): v for k, v in sorted(prod_pessoa.items())},
+    'nota': 'Sem nomes nem identificadores. Contagens de pessoas distintas por categoria.'}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# ---------- 5. qualidade ----------
+dif = []
+for a in ANOS:
+    A = anual[a]; ec = A['externo_capes']
+    for rot, meu, ref in (('matriculados', A['discentes']['por_situacao'].get('MATRICULADO'), ec['matriculados']), ('titulados', A['discentes']['por_situacao'].get('TITULADO'), ec['titulados']),
+                          ('docentes', A['vinculos']['docentes'], ec['docentes_unicos']), ('teses_dissertacoes_x_titulados', A['teses_dissertacoes']['total'], ec['titulados'])):
+        if ref: dif.append({'ano': a, 'indicador': rot, 'observatorio': meu, 'capes': ref, 'diferenca': (meu or 0) - ref})
+conf = P6 / 'conferencia.md'
+(OUT / 'qualidade.json').write_text(json.dumps({
+    'gerado_em': time.strftime('%Y-%m-%d %H:%M'), 'comparacoes_com_capes': dif,
+    'ressalvas': ['2025 é ano em aberto: só há vínculos (docentes, discentes, pós-doc). Sem produção, projeto, tese, egresso nem participante externo. A CAPES publica 2025 por volta de dezembro de 2026.',
+                  'Perfis: foram abertos só os anos em que a pessoa aparece na lista da UPE (filtro id-ies 5133); vínculos em outras instituições não entram.',
+                  'Produções e teses por programa casam pelo nome do programa (sem id); programas renomeados podem ficar de fora.',
+                  'Registros que a API não devolveu (erro 500) ficam de fora das listas; os totais de teses diferem de 1 a 3 registros da CAPES.',
+                  'Dados do Observatório são autodeclarados pelas IES na coleta CAPES e podem ser revistos.'],
+    'fontes': ['Observatório da Pós-Graduação (Sucupira): https://sucupira.capes.gov.br/observatorio (coleta local, 2026-12)', 'CAPES Dados Abertos (05-upe-totais)', 'Geocapes (03-geocapes)'],
+    'conferencia_detalhada': str(conf.relative_to(RAIZ)) if conf.exists() else None}, ensure_ascii=False, indent=1), encoding='utf-8')
+print('ok:', {p.name: p.stat().st_size for p in OUT.glob('*.json')})
