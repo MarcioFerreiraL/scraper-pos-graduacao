@@ -1,0 +1,1484 @@
+{
+ "ano_base": [
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "series": {
+  "2013": {
+   "ano": 2013,
+   "fechado": true,
+   "pessoas_distintas": 1670,
+   "vinculos": {
+    "docentes": 178,
+    "discentes": 630,
+    "egressos": 0,
+    "posdoc": 0,
+    "participantes_externos": 956
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 2,
+     "DESLIGADO": 23,
+     "MATRICULADO": 436,
+     "MUDANCA DE NÍVEL COM DEFESA": 3,
+     "TITULADO": 173
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 102,
+     "Mestrado": 280,
+     "Doutorado": 54
+    },
+    "ingressantes_perfil": 257
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 141,
+     "COLABORADOR": 42,
+     "VISITANTE": 1
+    },
+    "por_regime": {
+     "Integral": 146,
+     "Dedicação Exclusiva": 19,
+     "Parcial": 22
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 162,
+     "Aposentado": 3,
+     "Colaborador": 8,
+     "CLT": 7
+    }
+   },
+   "egressos_no_ano": 67,
+   "programas": 14,
+   "producao": {
+    "total": 1769,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 616,
+     "TRABALHO EM ANAIS": 465,
+     "APRESENTAÇÃO DE TRABALHO": 184,
+     "ORGANIZAÇÃO DE EVENTO": 120,
+     "LIVRO": 117,
+     "SERVIÇOS TÉCNICOS": 107,
+     "PROGRAMA DE RÁDIO OU TV": 45,
+     "OUTRO": 43,
+     "CURSO DE CURTA DURAÇÃO": 32,
+     "RELATÓRIO DE PESQUISA": 20,
+     "ARTIGO EM JORNAL OU REVISTA": 5,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 3,
+     "DESENVOLVIMENTO DE APLICATIVO": 3,
+     "OUTRA PRODUÇÃO CULTURAL": 3,
+     "EDITORIA": 2,
+     "DESENVOLVIMENTO DE TÉCNICA": 2,
+     "ARTES CÊNICAS": 1,
+     "ARTES VISUAIS": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1210,
+     "TÉCNICA": 554,
+     "ARTÍSTICO-CULTURAL": 5
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 779,
+    "por_natureza": {
+     "PESQUISA": 712,
+     "OUTRA": 42,
+     "EXTENSÃO": 19,
+     "INOVAÇÃO": 6
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 175,
+    "por_tipo": {
+     "DISSERTAÇÃO": 152,
+     "TESE": 23
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": null,
+    "geocapes_titulados": null
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "MARIA TEREZA CARTAXO MUNIZ",
+    "dataHomologacao": "2017-02-10T16:19:20.254000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2014": {
+   "ano": 2014,
+   "fechado": true,
+   "pessoas_distintas": 1923,
+   "vinculos": {
+    "docentes": 192,
+    "discentes": 716,
+    "egressos": 0,
+    "posdoc": 0,
+    "participantes_externos": 1130
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 2,
+     "DESLIGADO": 41,
+     "MATRICULADO": 517,
+     "MUDANCA DE NÍVEL COM DEFESA": 6,
+     "TITULADO": 160
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 150,
+     "Mestrado": 279,
+     "Doutorado": 88
+    },
+    "ingressantes_perfil": 289
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 150,
+     "COLABORADOR": 44,
+     "VISITANTE": 2
+    },
+    "por_regime": {
+     "Integral": 153,
+     "Dedicação Exclusiva": 21,
+     "Parcial": 29
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 171,
+     "Aposentado": 3,
+     "Colaborador": 12,
+     "Bolsa de Fixação": 2,
+     "CLT": 7
+    }
+   },
+   "egressos_no_ano": 76,
+   "programas": 16,
+   "producao": {
+    "total": 1702,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 598,
+     "TRABALHO EM ANAIS": 473,
+     "APRESENTAÇÃO DE TRABALHO": 215,
+     "ORGANIZAÇÃO DE EVENTO": 126,
+     "LIVRO": 82,
+     "SERVIÇOS TÉCNICOS": 76,
+     "CURSO DE CURTA DURAÇÃO": 40,
+     "PROGRAMA DE RÁDIO OU TV": 22,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 20,
+     "OUTRO": 17,
+     "RELATÓRIO DE PESQUISA": 15,
+     "ARTIGO EM JORNAL OU REVISTA": 6,
+     "DESENVOLVIMENTO DE APLICATIVO": 5,
+     "OUTRA PRODUÇÃO CULTURAL": 3,
+     "PATENTE": 1,
+     "DESENVOLVIMENTO DE TÉCNICA": 1,
+     "ARTES VISUAIS": 1,
+     "EDITORIA": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1165,
+     "TÉCNICA": 533,
+     "ARTÍSTICO-CULTURAL": 4
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 842,
+    "por_natureza": {
+     "PESQUISA": 763,
+     "OUTRA": 45,
+     "EXTENSÃO": 27,
+     "INOVAÇÃO": 7
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 166,
+    "por_tipo": {
+     "DISSERTAÇÃO": 165,
+     "TESE": 1
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": null,
+    "geocapes_titulados": null
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "MARIA TEREZA CARTAXO MUNIZ",
+    "dataHomologacao": "2017-02-10T16:59:44.184000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2015": {
+   "ano": 2015,
+   "fechado": true,
+   "pessoas_distintas": 2219,
+   "vinculos": {
+    "docentes": 236,
+    "discentes": 898,
+    "egressos": 0,
+    "posdoc": 0,
+    "participantes_externos": 1223
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 1,
+     "DESLIGADO": 47,
+     "MATRICULADO": 658,
+     "MUDANCA DE NÍVEL COM DEFESA": 1,
+     "TITULADO": 195
+    },
+    "matriculados_por_grau": {
+     "Mestrado": 328,
+     "Mestrado Profissional": 211,
+     "Doutorado": 119
+    },
+    "ingressantes_perfil": 386
+   },
+   "docentes": {
+    "por_categoria": {
+     "COLABORADOR": 51,
+     "PERMANENTE": 180,
+     "VISITANTE": 6
+    },
+    "por_regime": {
+     "Parcial": 45,
+     "Integral": 163,
+     "Dedicação Exclusiva": 43
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 205,
+     "Aposentado": 3,
+     "Colaborador": 23,
+     "Bolsa de Fixação": 4,
+     "CLT": 6
+    }
+   },
+   "egressos_no_ano": 81,
+   "programas": 18,
+   "producao": {
+    "total": 1770,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 582,
+     "TRABALHO EM ANAIS": 362,
+     "APRESENTAÇÃO DE TRABALHO": 274,
+     "LIVRO": 144,
+     "ORGANIZAÇÃO DE EVENTO": 127,
+     "SERVIÇOS TÉCNICOS": 74,
+     "OUTRO": 66,
+     "PROGRAMA DE RÁDIO OU TV": 44,
+     "CURSO DE CURTA DURAÇÃO": 35,
+     "ARTIGO EM JORNAL OU REVISTA": 21,
+     "DESENVOLVIMENTO DE APLICATIVO": 12,
+     "RELATÓRIO DE PESQUISA": 10,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 7,
+     "CARTAS, MAPAS OU SIMILARES": 3,
+     "PATENTE": 2,
+     "DESENVOLVIMENTO DE PRODUTO": 2,
+     "OUTRA PRODUÇÃO CULTURAL": 2,
+     "null": 1,
+     "MÚSICA": 1,
+     "EDITORIA": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1115,
+     "TÉCNICA": 651,
+     "ARTÍSTICO-CULTURAL": 3,
+     "null": 1
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 792,
+    "por_natureza": {
+     "PESQUISA": 715,
+     "OUTRA": 35,
+     "EXTENSÃO": 29,
+     "INOVAÇÃO": 13
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 196,
+    "por_tipo": {
+     "DISSERTAÇÃO": 178,
+     "TESE": 18
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": null,
+    "geocapes_titulados": null
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "MARIA TEREZA CARTAXO MUNIZ",
+    "dataHomologacao": "2016-04-15T17:05:33.891000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2016": {
+   "ano": 2016,
+   "fechado": true,
+   "pessoas_distintas": 2451,
+   "vinculos": {
+    "docentes": 243,
+    "discentes": 1038,
+    "egressos": 0,
+    "posdoc": 0,
+    "participantes_externos": 1296
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 1,
+     "DESLIGADO": 30,
+     "MATRICULADO": 805,
+     "MUDANCA DE NÍVEL COM DEFESA": 3,
+     "TITULADO": 213
+    },
+    "matriculados_por_grau": {
+     "Mestrado": 360,
+     "Mestrado Profissional": 289,
+     "Doutorado": 156
+    },
+    "ingressantes_perfil": 396
+   },
+   "docentes": {
+    "por_categoria": {
+     "COLABORADOR": 51,
+     "PERMANENTE": 191,
+     "VISITANTE": 5
+    },
+    "por_regime": {
+     "Parcial": 46,
+     "Integral": 158,
+     "Dedicação Exclusiva": 56
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 212,
+     "Aposentado": 3,
+     "Colaborador": 23,
+     "Bolsa de Fixação": 3,
+     "CLT": 6
+    }
+   },
+   "egressos_no_ano": 113,
+   "programas": 18,
+   "producao": {
+    "total": 1588,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 555,
+     "TRABALHO EM ANAIS": 433,
+     "APRESENTAÇÃO DE TRABALHO": 190,
+     "LIVRO": 149,
+     "ORGANIZAÇÃO DE EVENTO": 96,
+     "SERVIÇOS TÉCNICOS": 68,
+     "PROGRAMA DE RÁDIO OU TV": 28,
+     "CURSO DE CURTA DURAÇÃO": 22,
+     "ARTIGO EM JORNAL OU REVISTA": 14,
+     "OUTRO": 10,
+     "EDITORIA": 7,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 5,
+     "CARTAS, MAPAS OU SIMILARES": 3,
+     "PATENTE": 2,
+     "RELATÓRIO DE PESQUISA": 2,
+     "ARTES CÊNICAS": 1,
+     "OUTRA PRODUÇÃO CULTURAL": 1,
+     "DESENVOLVIMENTO DE APLICATIVO": 1,
+     "TRADUÇÃO": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1153,
+     "TÉCNICA": 433,
+     "ARTÍSTICO-CULTURAL": 2
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 814,
+    "por_natureza": {
+     "PESQUISA": 739,
+     "OUTRA": 30,
+     "EXTENSÃO": 30,
+     "INOVAÇÃO": 13,
+     "PROJETO INTERINSTITUCIONAL": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 216,
+    "por_tipo": {
+     "DISSERTAÇÃO": 206,
+     "TESE": 10
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": null,
+    "geocapes_titulados": null
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "MARIA TEREZA CARTAXO MUNIZ",
+    "dataHomologacao": "2017-03-10T18:49:47.289000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2017": {
+   "ano": 2017,
+   "fechado": true,
+   "pessoas_distintas": 3204,
+   "vinculos": {
+    "docentes": 269,
+    "discentes": 1191,
+    "egressos": 240,
+    "posdoc": 11,
+    "participantes_externos": 1820
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 11,
+     "DESLIGADO": 45,
+     "MATRICULADO": 881,
+     "MUDANCA DE NÍVEL COM DEFESA": 4,
+     "TITULADO": 269
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 349,
+     "Mestrado": 335,
+     "Doutorado": 197
+    },
+    "ingressantes_perfil": 415
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 214,
+     "COLABORADOR": 56,
+     "VISITANTE": 4
+    },
+    "por_regime": {
+     "Integral": 132,
+     "Dedicação Exclusiva": 106,
+     "Parcial": 47
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 234,
+     "Colaborador": 25,
+     "Aposentado": 5,
+     "Bolsa de Fixação": 4,
+     "CLT": 4
+    }
+   },
+   "egressos_no_ano": 180,
+   "programas": 20,
+   "producao": {
+    "total": 2581,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 778,
+     "TRABALHO EM ANAIS": 587,
+     "APRESENTAÇÃO DE TRABALHO": 452,
+     "LIVRO": 181,
+     "ORGANIZAÇÃO DE EVENTO": 153,
+     "SERVIÇOS TÉCNICOS": 143,
+     "CURSO DE CURTA DURAÇÃO": 67,
+     "OUTRO": 65,
+     "ARTIGO EM JORNAL OU REVISTA": 30,
+     "PROGRAMA DE RÁDIO OU TV": 29,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 29,
+     "RELATÓRIO DE PESQUISA": 20,
+     "PATENTE": 9,
+     "DESENVOLVIMENTO DE APLICATIVO": 9,
+     "EDITORIA": 8,
+     "DESENVOLVIMENTO DE TÉCNICA": 6,
+     "DESENVOLVIMENTO DE PRODUTO": 6,
+     "RELATÓRIO FINAL DE PESQUISA": 4,
+     "ARTES VISUAIS": 2,
+     "MÚSICA": 2,
+     "ARTES CÊNICAS": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1585,
+     "TÉCNICA": 987,
+     "ARTÍSTICO-CULTURAL": 5,
+     "TRABALHO DE CONCLUSÃO": 4
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 1026,
+    "por_natureza": {
+     "PESQUISA": 949,
+     "OUTRA": 26,
+     "EXTENSÃO": 26,
+     "INOVAÇÃO": 17,
+     "PROJETO INTERINSTITUCIONAL": 8
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 269,
+    "por_tipo": {
+     "DISSERTAÇÃO": 251,
+     "TESE": 18
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": 881,
+    "geocapes_titulados": 273
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "MARIA TEREZA CARTAXO MUNIZ",
+    "dataHomologacao": "2018-04-29T12:16:33.612000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2018": {
+   "ano": 2018,
+   "fechado": true,
+   "pessoas_distintas": 3379,
+   "vinculos": {
+    "docentes": 283,
+    "discentes": 1295,
+    "egressos": 300,
+    "posdoc": 15,
+    "participantes_externos": 1862
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 7,
+     "DESLIGADO": 51,
+     "MATRICULADO": 933,
+     "TITULADO": 312
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 346,
+     "Doutorado": 206,
+     "Mestrado": 381
+    },
+    "ingressantes_perfil": 425
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 228,
+     "COLABORADOR": 59,
+     "VISITANTE": 3
+    },
+    "por_regime": {
+     "Integral": 122,
+     "Dedicação Exclusiva": 129,
+     "Parcial": 52
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 245,
+     "Colaborador": 26,
+     "Bolsa de Fixação": 6,
+     "Aposentado": 5,
+     "CLT": 4
+    }
+   },
+   "egressos_no_ano": 201,
+   "programas": 22,
+   "producao": {
+    "total": 3031,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 764,
+     "TRABALHO EM ANAIS": 674,
+     "APRESENTAÇÃO DE TRABALHO": 570,
+     "LIVRO": 305,
+     "ORGANIZAÇÃO DE EVENTO": 186,
+     "SERVIÇOS TÉCNICOS": 148,
+     "OUTRO": 93,
+     "CURSO DE CURTA DURAÇÃO": 89,
+     "PROGRAMA DE RÁDIO OU TV": 74,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 27,
+     "ARTIGO EM JORNAL OU REVISTA": 27,
+     "RELATÓRIO DE PESQUISA": 17,
+     "PATENTE": 16,
+     "EDITORIA": 9,
+     "DESENVOLVIMENTO DE APLICATIVO": 9,
+     "DESENVOLVIMENTO DE PRODUTO": 7,
+     "RELATÓRIO FINAL DE PESQUISA": 4,
+     "ARTES VISUAIS": 4,
+     "DESENVOLVIMENTO DE TÉCNICA": 4,
+     "ARTES CÊNICAS": 2,
+     "CARTAS, MAPAS OU SIMILARES": 1,
+     "PRODUÇÃO DE PROGRAMAS DE MÍDIA": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1783,
+     "TÉCNICA": 1237,
+     "ARTÍSTICO-CULTURAL": 6,
+     "TRABALHO DE CONCLUSÃO": 5
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 1059,
+    "por_natureza": {
+     "PESQUISA": 971,
+     "EXTENSÃO": 32,
+     "OUTRA": 27,
+     "INOVAÇÃO": 19,
+     "PROJETO INTERINSTITUCIONAL": 8,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 306,
+    "por_tipo": {
+     "DISSERTAÇÃO": 273,
+     "TESE": 33
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": 933,
+    "geocapes_titulados": 312
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "SERGIO CAMPELLO OLIVEIRA",
+    "dataHomologacao": "2019-03-14T17:25:25.336000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2019": {
+   "ano": 2019,
+   "fechado": true,
+   "pessoas_distintas": 3653,
+   "vinculos": {
+    "docentes": 291,
+    "discentes": 1294,
+    "egressos": 489,
+    "posdoc": 20,
+    "participantes_externos": 1979
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 9,
+     "DESLIGADO": 39,
+     "MATRICULADO": 873,
+     "TITULADO": 385
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 267,
+     "Mestrado": 390,
+     "Doutorado": 216
+    },
+    "ingressantes_perfil": 386
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 239,
+     "COLABORADOR": 57,
+     "VISITANTE": 2
+    },
+    "por_regime": {
+     "Integral": 121,
+     "Dedicação Exclusiva": 139,
+     "Parcial": 52
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 253,
+     "Colaborador": 28,
+     "Bolsa de Fixação": 5,
+     "Aposentado": 5,
+     "CLT": 3
+    }
+   },
+   "egressos_no_ano": 258,
+   "programas": 22,
+   "producao": {
+    "total": 3115,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 769,
+     "TRABALHO EM ANAIS": 662,
+     "APRESENTAÇÃO DE TRABALHO": 544,
+     "LIVRO": 332,
+     "ORGANIZAÇÃO DE EVENTO": 209,
+     "SERVIÇOS TÉCNICOS": 192,
+     "OUTRO": 108,
+     "CURSO DE CURTA DURAÇÃO": 84,
+     "PROGRAMA DE RÁDIO OU TV": 69,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 39,
+     "DESENVOLVIMENTO DE PRODUTO": 20,
+     "ARTIGO EM JORNAL OU REVISTA": 19,
+     "RELATÓRIO DE PESQUISA": 15,
+     "ARTES VISUAIS": 11,
+     "EDITORIA": 10,
+     "DESENVOLVIMENTO DE TÉCNICA": 9,
+     "DESENVOLVIMENTO DE APLICATIVO": 8,
+     "PATENTE": 6,
+     "RELATÓRIO FINAL DE PESQUISA": 2,
+     "ARTES CÊNICAS": 2,
+     "CARTAS, MAPAS OU SIMILARES": 2,
+     "OUTRA PRODUÇÃO CULTURAL": 2,
+     "TRADUÇÃO": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1799,
+     "TÉCNICA": 1299,
+     "ARTÍSTICO-CULTURAL": 15,
+     "TRABALHO DE CONCLUSÃO": 2
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 1126,
+    "por_natureza": {
+     "PESQUISA": 1008,
+     "EXTENSÃO": 56,
+     "OUTRA": 27,
+     "INOVAÇÃO": 22,
+     "PROJETO INTERINSTITUCIONAL": 11,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 382,
+    "por_tipo": {
+     "DISSERTAÇÃO": 332,
+     "TESE": 50
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": 874,
+    "geocapes_titulados": 385
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "SERGIO CAMPELLO OLIVEIRA",
+    "dataHomologacao": "2020-06-10T14:55:59.869000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2020": {
+   "ano": 2020,
+   "fechado": true,
+   "pessoas_distintas": 4048,
+   "vinculos": {
+    "docentes": 287,
+    "discentes": 1226,
+    "egressos": 861,
+    "posdoc": 18,
+    "participantes_externos": 2089
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 13,
+     "DESLIGADO": 32,
+     "MATRICULADO": 875,
+     "TITULADO": 315
+    },
+    "matriculados_por_grau": {
+     "Mestrado": 382,
+     "Doutorado": 224,
+     "Mestrado Profissional": 269
+    },
+    "ingressantes_perfil": 375
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 237,
+     "COLABORADOR": 55,
+     "VISITANTE": 2
+    },
+    "por_regime": {
+     "Integral": 90,
+     "Dedicação Exclusiva": 160,
+     "Parcial": 55
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 248,
+     "Colaborador": 33,
+     "Bolsa de Fixação": 5,
+     "Aposentado": 2,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 212,
+   "programas": 22,
+   "producao": {
+    "total": 3281,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 1142,
+     "TRABALHO EM ANAIS": 463,
+     "SERVIÇOS TÉCNICOS": 325,
+     "LIVRO": 309,
+     "APRESENTAÇÃO DE TRABALHO": 292,
+     "OUTRO": 177,
+     "ORGANIZAÇÃO DE EVENTO": 153,
+     "PROGRAMA DE RÁDIO OU TV": 102,
+     "CURSO DE CURTA DURAÇÃO": 80,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 64,
+     "ARTIGO EM JORNAL OU REVISTA": 38,
+     "RELATÓRIO DE PESQUISA": 32,
+     "ARTES VISUAIS": 27,
+     "DESENVOLVIMENTO DE PRODUTO": 26,
+     "PATENTE": 13,
+     "DESENVOLVIMENTO DE TÉCNICA": 13,
+     "DESENVOLVIMENTO DE APLICATIVO": 11,
+     "EDITORIA": 7,
+     "TRADUÇÃO": 3,
+     "OUTRA PRODUÇÃO CULTURAL": 1,
+     "MÚSICA": 1,
+     "ARTIGO": 1,
+     "RELATÓRIO FINAL DE PESQUISA": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 1985,
+     "TÉCNICA": 1265,
+     "ARTÍSTICO-CULTURAL": 29,
+     "TRABALHO DE CONCLUSÃO": 2
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 1105,
+    "por_natureza": {
+     "PESQUISA": 991,
+     "EXTENSÃO": 54,
+     "INOVAÇÃO": 25,
+     "OUTRA": 19,
+     "PROJETO INTERINSTITUCIONAL": 14,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 313,
+    "por_tipo": {
+     "DISSERTAÇÃO": 279,
+     "TESE": 34
+    }
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": 875,
+    "geocapes_titulados": 315
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "SERGIO CAMPELLO OLIVEIRA",
+    "dataHomologacao": "2021-06-21T09:05:16.514000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2021": {
+   "ano": 2021,
+   "fechado": true,
+   "pessoas_distintas": 4267,
+   "vinculos": {
+    "docentes": 322,
+    "discentes": 1380,
+    "egressos": 554,
+    "posdoc": 24,
+    "participantes_externos": 2372
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 13,
+     "DESLIGADO": 38,
+     "MATRICULADO": 1052,
+     "TITULADO": 295
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 317,
+     "Doutorado": 278,
+     "Mestrado": 458
+    },
+    "ingressantes_perfil": 535
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 274,
+     "COLABORADOR": 61
+    },
+    "por_regime": {
+     "Integral": 95,
+     "Dedicação Exclusiva": 188,
+     "Parcial": 66
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 283,
+     "Colaborador": 34,
+     "Bolsa de Fixação": 5,
+     "Aposentado": 1,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 169,
+   "programas": 24,
+   "producao": {
+    "total": 3861,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 1244,
+     "TRABALHO EM ANAIS": 741,
+     "APRESENTAÇÃO DE TRABALHO": 412,
+     "LIVRO": 365,
+     "SERVIÇOS TÉCNICOS": 294,
+     "ORGANIZAÇÃO DE EVENTO": 223,
+     "PROGRAMA DE RÁDIO OU TV": 153,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 98,
+     "CURSO DE CURTA DURAÇÃO": 91,
+     "OUTRO": 63,
+     "ARTIGO EM JORNAL OU REVISTA": 48,
+     "DESENVOLVIMENTO DE PRODUTO": 32,
+     "ARTES VISUAIS": 28,
+     "RELATÓRIO DE PESQUISA": 16,
+     "PATENTE": 14,
+     "DESENVOLVIMENTO DE APLICATIVO": 10,
+     "EDITORIA": 8,
+     "DESENVOLVIMENTO DE TÉCNICA": 8,
+     "TRADUÇÃO": 5,
+     "OUTRA PRODUÇÃO CULTURAL": 4,
+     "null": 3,
+     "OUTROS": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 2413,
+     "TÉCNICA": 1412,
+     "ARTÍSTICO-CULTURAL": 32,
+     "null": 3,
+     "TRABALHO DE CONCLUSÃO": 1
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 933,
+    "por_natureza": {
+     "PESQUISA": 823,
+     "EXTENSÃO": 49,
+     "INOVAÇÃO": 25,
+     "PROJETO INTERINSTITUCIONAL": 19,
+     "OUTRA": 15,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 298,
+    "por_tipo": {
+     "DISSERTAÇÃO": 256,
+     "TESE": 42
+    }
+   },
+   "externo_capes": {
+    "matriculados": 1053,
+    "titulados": 295,
+    "ingressantes": 535,
+    "docentes_unicos": 322,
+    "geocapes_matriculados": 1053,
+    "geocapes_titulados": 295
+   },
+   "bolsas_por_nivel": null,
+   "custeio_por_fomento_reais": null,
+   "instituicao": {
+    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
+    "dataHomologacao": "2023-04-14T16:02:26.106000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2022": {
+   "ano": 2022,
+   "fechado": true,
+   "pessoas_distintas": 3996,
+   "vinculos": {
+    "docentes": 323,
+    "discentes": 1518,
+    "egressos": 451,
+    "posdoc": 32,
+    "participantes_externos": 2020
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 20,
+     "DESLIGADO": 44,
+     "MATRICULADO": 1161,
+     "MUDANCA DE NÍVEL COM DEFESA": 3,
+     "TITULADO": 310
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 374,
+     "Mestrado": 478,
+     "Doutorado": 310
+    },
+    "ingressantes_perfil": 487
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 283,
+     "COLABORADOR": 57,
+     "VISITANTE": 1
+    },
+    "por_regime": {
+     "Integral": 103,
+     "Dedicação Exclusiva": 190,
+     "Parcial": 65
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 285,
+     "Colaborador": 36,
+     "Aposentado": 1,
+     "Bolsa de Fixação": 2,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 173,
+   "programas": 24,
+   "producao": {
+    "total": 3499,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 1088,
+     "TRABALHO EM ANAIS": 741,
+     "LIVRO": 446,
+     "APRESENTAÇÃO DE TRABALHO": 430,
+     "SERVIÇOS TÉCNICOS": 286,
+     "ORGANIZAÇÃO DE EVENTO": 153,
+     "OUTRO": 73,
+     "CURSO DE CURTA DURAÇÃO": 60,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 55,
+     "PROGRAMA DE RÁDIO OU TV": 41,
+     "DESENVOLVIMENTO DE PRODUTO": 37,
+     "DESENVOLVIMENTO DE APLICATIVO": 25,
+     "RELATÓRIO DE PESQUISA": 19,
+     "ARTES VISUAIS": 15,
+     "ARTIGO EM JORNAL OU REVISTA": 14,
+     "DESENVOLVIMENTO DE TÉCNICA": 3,
+     "EDITORIA": 3,
+     "null": 3,
+     "PATENTE": 3,
+     "ARTES CÊNICAS": 2,
+     "TRADUÇÃO": 1,
+     "CARTAS, MAPAS OU SIMILARES": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 2305,
+     "TÉCNICA": 1174,
+     "ARTÍSTICO-CULTURAL": 17,
+     "null": 3
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 882,
+    "por_natureza": {
+     "PESQUISA": 770,
+     "EXTENSÃO": 48,
+     "PROJETO INTERINSTITUCIONAL": 27,
+     "INOVAÇÃO": 21,
+     "OUTRA": 14,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 321,
+    "por_tipo": {
+     "DISSERTAÇÃO": 272,
+     "TESE": 49
+    }
+   },
+   "externo_capes": {
+    "matriculados": 1162,
+    "titulados": 313,
+    "ingressantes": 487,
+    "docentes_unicos": 323,
+    "geocapes_matriculados": 1162,
+    "geocapes_titulados": 313
+   },
+   "bolsas_por_nivel": {
+    "DOUTORADO": 125,
+    "MESTRADO": 128,
+    "PÓS-DOUTORADO": 12
+   },
+   "custeio_por_fomento_reais": {
+    "PROAP": 442276.0
+   },
+   "instituicao": {
+    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
+    "dataHomologacao": "2023-06-01T18:44:36.177000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2023": {
+   "ano": 2023,
+   "fechado": true,
+   "pessoas_distintas": 4226,
+   "vinculos": {
+    "docentes": 362,
+    "discentes": 1638,
+    "egressos": 491,
+    "posdoc": 39,
+    "participantes_externos": 2081
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 18,
+     "DESLIGADO": 39,
+     "MATRICULADO": 1215,
+     "MUDANCA DE NÍVEL COM DEFESA": 7,
+     "TITULADO": 379
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 368,
+     "Mestrado": 498,
+     "Doutorado": 350
+    },
+    "ingressantes_perfil": 506
+   },
+   "docentes": {
+    "por_categoria": {
+     "COLABORADOR": 64,
+     "PERMANENTE": 311,
+     "VISITANTE": 1
+    },
+    "por_regime": {
+     "Dedicação Exclusiva": 203,
+     "Integral": 119,
+     "Parcial": 76
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 315,
+     "Colaborador": 45,
+     "Aposentado": 1,
+     "Bolsa de Fixação": 2,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 190,
+   "programas": 24,
+   "producao": {
+    "total": 3704,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 1181,
+     "TRABALHO EM ANAIS": 893,
+     "APRESENTAÇÃO DE TRABALHO": 447,
+     "LIVRO": 355,
+     "SERVIÇOS TÉCNICOS": 259,
+     "ORGANIZAÇÃO DE EVENTO": 160,
+     "CURSO DE CURTA DURAÇÃO": 69,
+     "OUTRO (TÉCNICA)": 64,
+     "DESENVOLVIMENTO DE PRODUTO": 52,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 41,
+     "PROGRAMA DE RÁDIO OU TV": 38,
+     "ARTES VISUAIS": 32,
+     "ARTIGO EM JORNAL OU REVISTA": 22,
+     "DESENVOLVIMENTO DE APLICATIVO": 22,
+     "PATENTE": 21,
+     "RELATÓRIO DE PESQUISA": 19,
+     "DESENVOLVIMENTO DE TÉCNICA": 11,
+     "OUTRO (BIBLIOGRÁFICA)": 8,
+     "EDITORIA": 6,
+     "TRADUÇÃO": 3,
+     "ARTES CÊNICAS": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 2462,
+     "TÉCNICA": 1209,
+     "ARTÍSTICO-CULTURAL": 33
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 773,
+    "por_natureza": {
+     "PESQUISA": 674,
+     "EXTENSÃO": 41,
+     "PROJETO INTERINSTITUCIONAL": 26,
+     "INOVAÇÃO": 19,
+     "OUTRA": 11,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 383,
+    "por_tipo": {
+     "DISSERTAÇÃO": 332,
+     "TESE": 51
+    }
+   },
+   "externo_capes": {
+    "matriculados": 1217,
+    "titulados": 386,
+    "ingressantes": 507,
+    "docentes_unicos": 362,
+    "geocapes_matriculados": 1217,
+    "geocapes_titulados": 386
+   },
+   "bolsas_por_nivel": {
+    "DOUTORADO": 139,
+    "MESTRADO": 154,
+    "PROFESSOR VISITANTE": 1,
+    "PÓS-DOUTORADO": 13
+   },
+   "custeio_por_fomento_reais": {
+    "PROAP": 521360.0
+   },
+   "instituicao": {
+    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
+    "dataHomologacao": "2024-05-01T15:30:39.961000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2024": {
+   "ano": 2024,
+   "fechado": true,
+   "pessoas_distintas": 4458,
+   "vinculos": {
+    "docentes": 372,
+    "discentes": 1892,
+    "egressos": 598,
+    "posdoc": 43,
+    "participantes_externos": 1981
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 15,
+     "DESLIGADO": 44,
+     "MATRICULADO": 1454,
+     "MUDANCA DE NÍVEL COM DEFESA": 2,
+     "TITULADO": 411
+    },
+    "matriculados_por_grau": {
+     "Mestrado Profissional": 419,
+     "Mestrado": 591,
+     "Doutorado": 416,
+     "Doutorado Profissional": 28
+    },
+    "ingressantes_perfil": 730
+   },
+   "docentes": {
+    "por_categoria": {
+     "COLABORADOR": 53,
+     "PERMANENTE": 330,
+     "VISITANTE": 1
+    },
+    "por_regime": {
+     "Dedicação Exclusiva": 207,
+     "Integral": 124,
+     "Parcial": 69
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 326,
+     "Colaborador": 43,
+     "Aposentado": 1,
+     "Bolsa de Fixação": 3,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 106,
+   "programas": 24,
+   "producao": {
+    "total": 4232,
+    "por_tipo": {
+     "ARTIGO EM PERIÓDICO": 1264,
+     "TRABALHO EM ANAIS": 1060,
+     "APRESENTAÇÃO DE TRABALHO": 593,
+     "LIVRO": 398,
+     "SERVIÇOS TÉCNICOS": 326,
+     "ORGANIZAÇÃO DE EVENTO": 202,
+     "CURSO DE CURTA DURAÇÃO": 86,
+     "DESENVOLVIMENTO DE MATERIAL DIDÁTICO E INSTRUCIONAL": 67,
+     "OUTRO (TÉCNICA)": 56,
+     "PROGRAMA DE RÁDIO OU TV": 41,
+     "DESENVOLVIMENTO DE PRODUTO": 40,
+     "PATENTE": 32,
+     "DESENVOLVIMENTO DE APLICATIVO": 18,
+     "OUTRO (BIBLIOGRÁFICA)": 13,
+     "ARTIGO EM JORNAL OU REVISTA": 12,
+     "CARTAS, MAPAS OU SIMILARES": 7,
+     "ARTES VISUAIS": 4,
+     "RELATÓRIO DE PESQUISA": 4,
+     "DESENVOLVIMENTO DE TÉCNICA": 4,
+     "TRADUÇÃO": 3,
+     "ARTES CÊNICAS": 1,
+     "EDITORIA": 1
+    },
+    "por_grupo": {
+     "BIBLIOGRÁFICA": 2750,
+     "TÉCNICA": 1477,
+     "ARTÍSTICO-CULTURAL": 5
+    }
+   },
+   "projetos_pesquisa": {
+    "total": 853,
+    "por_natureza": {
+     "PESQUISA": 750,
+     "EXTENSÃO": 39,
+     "INOVAÇÃO": 26,
+     "PROJETO INTERINSTITUCIONAL": 24,
+     "OUTRA": 12,
+     "null": 2
+    }
+   },
+   "teses_dissertacoes": {
+    "total": 412,
+    "por_tipo": {
+     "DISSERTAÇÃO": 345,
+     "TESE": 67
+    }
+   },
+   "externo_capes": {
+    "matriculados": 1455,
+    "titulados": 413,
+    "ingressantes": 730,
+    "docentes_unicos": 372,
+    "geocapes_matriculados": 1455,
+    "geocapes_titulados": 413
+   },
+   "bolsas_por_nivel": {
+    "DOUTORADO": 149,
+    "MESTRADO": 166,
+    "PROFESSOR VISITANTE": 1,
+    "PÓS-DOUTORADO": 11,
+    "INICIAÇÃO A EXTENSÃO": 7
+   },
+   "custeio_por_fomento_reais": {
+    "PROAP": 548260.0
+   },
+   "instituicao": {
+    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
+    "dataHomologacao": "2025-03-24T11:35:53.051000",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
+  },
+  "2025": {
+   "ano": 2025,
+   "fechado": false,
+   "pessoas_distintas": 2635,
+   "vinculos": {
+    "docentes": 438,
+    "discentes": 2154,
+    "egressos": 0,
+    "posdoc": 46,
+    "participantes_externos": 0
+   },
+   "discentes": {
+    "por_situacao": {
+     "ABANDONOU": 16,
+     "DESLIGADO": 60,
+     "MATRICULADO": 1721,
+     "MUDANCA DE NÍVEL COM DEFESA": 2,
+     "TITULADO": 391
+    },
+    "matriculados_por_grau": {
+     "Doutorado Profissional": 72,
+     "Mestrado": 674,
+     "Doutorado": 488,
+     "Mestrado Profissional": 487
+    },
+    "ingressantes_perfil": 798
+   },
+   "docentes": {
+    "por_categoria": {
+     "PERMANENTE": 392,
+     "COLABORADOR": 58,
+     "VISITANTE": 1
+    },
+    "por_regime": {
+     "Dedicação Exclusiva": 214,
+     "None": 108,
+     "Parcial": 56,
+     "Integral": 109
+    },
+    "por_vinculo_ies": {
+     "Servidor Público": 369,
+     "Colaborador": 41,
+     "None": 37,
+     "Bolsa de Fixação": 3,
+     "CLT": 1
+    }
+   },
+   "egressos_no_ano": 0,
+   "programas": 24,
+   "producao": {
+    "total": 0,
+    "por_tipo": {},
+    "por_grupo": {}
+   },
+   "projetos_pesquisa": {
+    "total": 0,
+    "por_natureza": {}
+   },
+   "teses_dissertacoes": {
+    "total": 0,
+    "por_tipo": {}
+   },
+   "externo_capes": {
+    "matriculados": null,
+    "titulados": null,
+    "ingressantes": null,
+    "docentes_unicos": null,
+    "geocapes_matriculados": null,
+    "geocapes_titulados": null
+   },
+   "bolsas_por_nivel": {
+    "DOUTORADO": 176,
+    "MESTRADO": 183,
+    "PROFESSOR VISITANTE": 1,
+    "PÓS-DOUTORADO": 7,
+    "INICIAÇÃO À EXTENSÃO": 8
+   },
+   "custeio_por_fomento_reais": {
+    "PROAP": 627692.0
+   },
+   "instituicao": null
+  }
+ }
+}

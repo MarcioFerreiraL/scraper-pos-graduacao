@@ -1,0 +1,104 @@
+name: Atualizar painel da pós-graduação
+
+# Refaz só o(s) ano(s) em aberto no Observatório e junta com os agregados já versionados em painel/.
+# Os perfis (com nomes) não são guardados: cada execução lê só os vínculos do ano-alvo e descarta.
+on:
+  schedule:
+    - cron: '0 6 1 * *'      # dia 1 de cada mês, 06:00 UTC (03:00 em Recife)
+  workflow_dispatch:
+    inputs:
+      anos:
+        description: 'Anos a recalcular (ex.: 2025 ou 2025,2026). Vazio = anos em aberto do painel.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-painel
+  cancel-in-progress: false
+
+env:
+  DADOS_POS: ${{ github.workspace }}
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      anos: ${{ steps.anos.outputs.anos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - id: anos
+        env:
+          ANOS_INFORMADOS: ${{ github.event.inputs.anos }}
+        run: |
+          ANOS="$ANOS_INFORMADOS"
+          [ -z "$ANOS" ] && ANOS="$(python scripts/perfis_upe.py anos-alvo)"
+          echo "anos=$ANOS" >> "$GITHUB_OUTPUT"
+          echo "Anos-alvo: $ANOS" >> "$GITHUB_STEP_SUMMARY"
+      - run: python scripts/perfis_upe.py listar-alvo "${{ steps.anos.outputs.anos }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alvo
+          path: 06-perfis-upe/alvo.jsonl      # só ids e anos/tipos de vínculo: sem nomes
+          retention-days: 2
+
+  detalhar:
+    needs: listar
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: { name: alvo, path: 06-perfis-upe }
+      - run: python scripts/perfis_upe.py detalhar-alvo "${{ needs.listar.outputs.anos }}" "${{ matrix.shard }}/4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: detalhes-${{ matrix.shard }}
+          path: 06-perfis-upe/detalhes      # só vínculos (sem nome nem Lattes/ORCID)
+          retention-days: 2
+
+  painel:
+    needs: [listar, detalhar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: { name: alvo, path: 06-perfis-upe }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'detalhes-*', path: 06-perfis-upe/detalhes, merge-multiple: true }
+      - name: Página e listas da UPE nos anos-alvo
+        run: python scripts/perfis_upe.py referencias-alvo "${{ needs.listar.outputs.anos }}"
+      - name: Conferir (lista do site x perfis lidos)
+        run: |
+          set -o pipefail
+          python scripts/perfis_upe.py conferir-alvo "${{ needs.listar.outputs.anos }}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Gerar painel e apresentação
+        env:
+          ANOS_ALVO: ${{ needs.listar.outputs.anos }}
+        run: python scripts/gerar_painel.py && python scripts/gerar_apresentacao.py
+      - name: Gravar no repositório (só agregados)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add painel/
+          if git diff --cached --quiet; then echo "Sem mudanças no painel." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git commit -m "chore: atualiza o painel (anos ${{ needs.listar.outputs.anos }})"
+          git push

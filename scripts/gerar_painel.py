@@ -1,11 +1,22 @@
 """Reúne os dados da pós-graduação da UPE em poucos JSONs estruturados para o dashboard, SÓ AGREGADOS (sem nomes).
 Entrada: 06-perfis-upe (perfis, listas da UPE por ano), 05-upe-totais (CAPES), 03-geocapes.
 Saída:   painel/anual.json, painel/programas.json, painel/pessoas.json, painel/qualidade.json
-Uso: python3 scripts/gerar_painel.py   (usa só a biblioteca padrão)"""
-import os, csv, json, glob, time, unicodedata, collections as C, pathlib
+Uso: python3 scripts/gerar_painel.py   (usa só a biblioteca padrão)
+Modo incremental: ANOS_ALVO=2025 python3 scripts/gerar_painel.py
+  recalcula só esses anos a partir dos perfis/listas coletados e reaproveita os outros anos do painel/ já gravado (cache versionado).
+  pessoas.json (distribuições de todos os anos) só é refeito na coleta completa."""
+import os, re, csv, json, glob, time, unicodedata, collections as C, pathlib
 RAIZ = pathlib.Path(os.environ.get('DADOS_POS') or pathlib.Path.cwd() / 'dados').resolve()  # pasta do dataset: variável DADOS_POS (padrão ./dados)
 P6 = RAIZ / '06-perfis-upe'; OUT = RAIZ / 'painel'; OUT.mkdir(exist_ok=True)
-ANOS = list(range(2013, 2026))
+ALVO = sorted({int(x) for x in os.environ.get('ANOS_ALVO', '').replace(' ', '').split(',') if x})   # vazio = coleta completa
+def _cache(nome):
+    p = OUT / nome
+    try: return json.loads(p.read_text(encoding='utf-8')) if ALVO and p.exists() else None
+    except Exception: return None
+C_ANUAL = _cache('anual.json'); C_PROG = _cache('programas.json'); C_PESS = _cache('pessoas.json')
+_anos_dados = [int(m.group(1)) for f in glob.glob(str(P6 / 'instituicao' / 'listas_*.json')) if (m := re.search(r'listas_(\d{4})\.json$', f))]
+_anos_dados += [int(a) for a in (C_ANUAL or {}).get('series', {})] + ALVO + [2025]
+ANOS = list(range(2013, max(_anos_dados) + 1))
 TIPOS = {'Docente': 'docentes', 'Discente': 'discentes', 'Egresso': 'egressos', 'Pós-doc': 'posdoc', 'Participante externo': 'participantes_externos'}
 
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').upper()) if unicodedata.category(c) != 'Mn').strip()
@@ -36,7 +47,7 @@ for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
     sig = d.get('siglaIesTitulacao') or d.get('nomeIesTitulacao'); ies_tit[sig] += 1
     area_tit[d.get('nomeAreaTitulacao')] += 1; ano_tit[d.get('anoTitulacao')] += 1
     if 'UPE' in (d.get('siglaIesTitulacao') or '') or 'UNIVERSIDADE DE PERNAMBUCO' in (d.get('nomeIesTitulacao') or '').upper(): tit_upe += 1
-    prod_pessoa[min(len(d['producoes']), 100)] += 1
+    prod_pessoa[min(len(d.get('producoes') or []), 100)] += 1
     for a, vs in d['vinculos_por_ano'].items():
         a = int(a)
         for x in vs or []:
@@ -81,7 +92,7 @@ for a in ANOS:
     g = geo.get(a); gm = sum(v for k, v in g.items() if k.endswith('Matriculado')) if g else None
     gt = sum(v for k, v in g.items() if k.endswith('Titulado')) if g else None
     anual[a] = {
-        'ano': a, 'fechado': a <= 2024,
+        'ano': a, 'fechado': bool(prod or tes),
         'pessoas_distintas': len(set().union(*pessoas_ano[a].values())) if pessoas_ano[a] else 0,
         'vinculos': {TIPOS[t]: len(pessoas_ano[a].get(t, ())) for t in TIPOS},
         'discentes': {'por_situacao': {str(k): len(v) for k, v in sorted(disc_sit[a].items(), key=lambda kv: str(kv[0]))},
@@ -98,6 +109,12 @@ for a in ANOS:
                           'docentes_unicos': cap_doc.get(a), 'geocapes_matriculados': gm, 'geocapes_titulados': gt},
         'bolsas_por_nivel': dict(bolsas.get(a, {})) or None, 'custeio_por_fomento_reais': {k: round(v, 2) for k, v in custeio.get(a, {}).items()} or None,
         'instituicao': ({k: inst[a].get('observatorio', {}).get(k) for k in ('contatoDirigente', 'dataHomologacao', 'endLogradouro', 'endBairro', 'municipio')} if a in inst else None)}
+if C_ANUAL:   # incremental: anos fora do alvo vêm do painel já gravado; referências externas (CSV da CAPES, Geocapes) são sempre refeitas
+    for a in ANOS:
+        ant = C_ANUAL['series'].get(str(a))
+        if a not in ALVO and ant:
+            for k in ('externo_capes', 'bolsas_por_nivel', 'custeio_por_fomento_reais'): ant[k] = anual[a][k]
+            anual[a] = ant
 (OUT / 'anual.json').write_text(json.dumps({'ano_base': ANOS, 'series': anual}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # ---------- 3. programas ----------
@@ -123,10 +140,22 @@ for i, e in progs.items():
         d['matriculados'] = len(pp.get('sit:MATRICULADO', ())); d['titulados'] = len(pp.get('sit:TITULADO', ())); d['ingressantes'] = len(pp.get('ingressante', ()))
         d['docentes_por_categoria'] = {k[4:]: len(v) for k, v in pp.items() if k.startswith('cat:')}
     e['anos'] = {str(a): e['anos'][a] for a in sorted(e['anos'])}
+if C_PROG:    # incremental: junta os anos recalculados ao que já estava gravado
+    antigos = {e['idPrograma']: e for e in C_PROG['programas']}
+    for i, e in progs.items():
+        m = antigos.setdefault(i, {**e, 'anos': {}})
+        m.update({k: v for k, v in e.items() if k != 'anos'})
+        for ya, v in e['anos'].items():
+            if int(ya) in ALVO: m['anos'][ya] = v
+    for i, m in antigos.items():
+        for a in ALVO:
+            if i not in progs or str(a) not in progs[i]['anos']: m['anos'].pop(str(a), None)
+        m['anos'] = {k: m['anos'][k] for k in sorted(m['anos'], key=int)}
+    progs = {i: m for i, m in antigos.items() if m['anos']}
 (OUT / 'programas.json').write_text(json.dumps({'programas': sorted(progs.values(), key=lambda e: e['nome'])}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # ---------- 4. pessoas (agregado) ----------
-(OUT / 'pessoas.json').write_text(json.dumps({
+if not C_PESS: (OUT / 'pessoas.json').write_text(json.dumps({
     'pessoas_distintas': len(todas), 'perfis_coletados': n_perfis, 'vinculos_com_a_upe': n_vinc, 'com_titulacao_na_upe': tit_upe,
     'nacionalidade': top(nacion, 12), 'grau_titulacao': top(grau_tit), 'ies_titulacao': top(ies_tit, 25), 'area_titulacao': top(area_tit, 25),
     'ano_titulacao': {str(k): v for k, v in sorted(ano_tit.items(), key=lambda kv: str(kv[0]))},
@@ -146,11 +175,12 @@ for a in ANOS:
 conf = P6 / 'conferencia.md'
 (OUT / 'qualidade.json').write_text(json.dumps({
     'gerado_em': time.strftime('%Y-%m-%d %H:%M'), 'comparacoes_com_capes': dif,
-    'ressalvas': ['2025 é ano em aberto: só há vínculos (docentes, discentes, pós-doc). Sem produção, projeto, tese, egresso nem participante externo. A CAPES publica 2025 por volta de dezembro de 2026.',
+    'ressalvas': [(' e '.join(str(a) for a in ANOS if not anual[a]['fechado']) + ' em aberto: só há vínculos (docentes, discentes, pós-doc); sem produção, projeto, tese, egresso nem participante externo até a CAPES fechar o ano (costuma ser por volta de dezembro).') if any(not anual[a]['fechado'] for a in ANOS) else 'Todos os anos estão fechados.',
                   'Perfis: foram abertos só os anos em que a pessoa aparece na lista da UPE (filtro id-ies 5133); vínculos em outras instituições não entram.',
                   'Produções e teses por programa casam pelo nome do programa (sem id); programas renomeados podem ficar de fora.',
                   'Registros que a API não devolveu (erro 500) ficam de fora das listas; os totais de teses diferem de 1 a 3 registros da CAPES.',
                   'Dados do Observatório são autodeclarados pelas IES na coleta CAPES e podem ser revistos.'],
-    'fontes': ['Observatório da Pós-Graduação (Sucupira): https://sucupira.capes.gov.br/observatorio (coleta local, 2026-12)', 'CAPES Dados Abertos (05-upe-totais)', 'Geocapes (03-geocapes)'],
+    'anos_recalculados_nesta_execucao': ALVO or 'todos', 'pessoas_json': 'refeito só na coleta completa' if C_PESS else 'refeito nesta execução',
+    'fontes': ['Observatório da Pós-Graduação (Sucupira): https://sucupira.capes.gov.br/observatorio', 'CAPES Dados Abertos (05-upe-totais)', 'Geocapes (03-geocapes)'],
     'conferencia_detalhada': str(conf.relative_to(RAIZ)) if conf.exists() else None}, ensure_ascii=False, indent=1), encoding='utf-8')
 print('ok:', {p.name: p.stat().st_size for p in OUT.glob('*.json')})

@@ -1,5 +1,12 @@
-# Dados do dataset têm nomes de pessoas (Lattes, ORCID): nunca versionar
+# Dados com nomes de pessoas (coleta do Observatório): nunca versionar
 dados/
+06-perfis-upe/
+01-capes-dados-abertos/
+02-sucupira-api/
+04-propegi-site-antigo/
+filtro-upe/
+03-geocapes/*
+!03-geocapes/discentes_upe.json
 saida/
 *.log
 __pycache__/

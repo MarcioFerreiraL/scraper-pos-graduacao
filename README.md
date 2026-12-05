@@ -46,6 +46,24 @@ python3 scripts/gerar_painel.py && python3 scripts/gerar_apresentacao.py
 
 Para o `detalhar` com 3 processos: `PYTHON=.venv/bin/python sh scripts/worker.sh 1` (e `2`, `3`). Para parar, crie `06-perfis-upe/parar`.
 
+## Atualização automática (GitHub Actions)
+
+O workflow [`.github/workflows/atualizar-painel.yml`](.github/workflows/atualizar-painel.yml) roda **todo dia 1, às 06:00 UTC**, e sob demanda (aba Actions, campo `anos`). Ele **não refaz a coleta inteira**: só os anos em aberto.
+
+1. **listar**: descobre os anos-alvo (os com `fechado: false` em `painel/anual.json`, mais o ano seguinte se o site já tiver lista) e refaz a lista de pessoas desses anos.
+2. **detalhar** (4 jobs em paralelo): lê só os vínculos dos anos-alvo de cada pessoa. Não guarda nome, Lattes nem ORCID.
+3. **painel**: refaz a página e as listas da UPE dos anos-alvo, **confere** a lista do site contra os perfis lidos (se faltar gente, falha e não grava nada), recalcula só esses anos em `painel/*.json` e reaproveita os outros anos do que já está versionado, regera `painel/apresentacao.html` e grava no repositório.
+
+**O que fica versionado (o "cache")**: `painel/` (agregados, sem nomes), `05-upe-totais/` e `03-geocapes/discentes_upe.json` (referências CAPES e Geocapes, agregadas). Os perfis não ficam em lugar nenhum: os artefatos entre os jobs guardam só ids e vínculos e expiram em 2 dias.
+
+Limites e cuidados:
+- `painel/pessoas.json` (nacionalidade, titulação etc. de **todas** as pessoas) só é refeito na coleta completa, local. A atualização mensal o mantém.
+- Anos fechados podem ser revistos pela CAPES: **uma vez por ano** (depois que a CAPES fechar o ano, perto de dezembro) rode a coleta completa local e envie o `painel/` novo, ou chame o workflow com `anos` de vários anos (ex.: `2023,2024,2025`; leva mais horas).
+- `05-upe-totais/` não é atualizado pelo workflow: quando a CAPES publicar um ano novo, rode `baixar.py`, `filtrar_upe.py` e `agregar.py` localmente e copie os totais.
+- Cada job tem limite de 6 h no GitHub; com 2.700 pessoas por ano em aberto, cada um dos 4 jobs deve levar bem menos (não medido no Actions).
+
+Local, sem Actions: `python scripts/perfis_upe.py atualizar` (anos-alvo automáticos) ou `atualizar 2025`.
+
 ## Cuidados
 
 - **Dados pessoais:** `06-perfis-upe/` tem nomes, Lattes e ORCID. Não vai para git nem para publicação; o que sai (`painel/`) é só agregado.

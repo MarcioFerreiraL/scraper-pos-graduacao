@@ -55,7 +55,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-
 <body>
 <header>
 <h1>Pós-Graduação da UPE</h1>
-<p class="sub">Observatório da Pós-Graduação (Sucupira) e CAPES, 2013 a 2025. Dados agregados, sem nomes. Coleta local em <span id="gerado"></span>.</p>
+<p class="sub">Observatório da Pós-Graduação (Sucupira) e CAPES, <span id="periodo"></span>. Dados agregados, sem nomes. Atualizado em <span id="gerado"></span>.</p>
 </header>
 <nav><div>
 <a href="#geral">Visão geral</a><a href="#alunos">Discentes</a><a href="#docentes">Docentes</a><a href="#programas">Programas</a><a href="#producao">Produção</a><a href="#pessoas">Pessoas</a><a href="#bolsas">Bolsas</a><a href="#qualidade">Qualidade</a>
@@ -63,7 +63,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-
 <main>
 <section id="geral"><h2>Visão geral</h2><p class="lead" id="lead"></p><div class="kpis" id="kpis"></div>
 <div class="grid"><div class="card"><h3>Pessoas com vínculo por tipo</h3><p class="n">Pessoas distintas por ano de coleta. Participantes externos são bancas e coorientadores de outras instituições.</p><div id="g-vinc"></div></div>
-<div class="card"><h3>Discentes, titulados e docentes</h3><p class="n">Observatório. 2025 está em aberto (linha tracejada).</p><div id="g-linhas"></div></div></div></section>
+<div class="card"><h3>Discentes, titulados e docentes</h3><p class="n">Observatório. <span id="aberto-nota"></span></p><div id="g-linhas"></div></div></div></section>
 
 <section id="alunos"><h2>Discentes</h2><p class="lead">Situação de cada aluno no ano da coleta e curso em que está.</p>
 <div class="grid"><div class="card"><h3>Situação dos discentes</h3><p class="n">Pessoas distintas por situação.</p><div id="g-sit"></div></div>
@@ -103,7 +103,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-
 try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(_){}
 const D=/*DADOS*/null;
 const $=s=>document.querySelector(s), fmt=n=>n==null?'-':Number(n).toLocaleString('pt-BR');
-const A=D.anual.series, ANOS=D.anual.ano_base, ULT=2024;
+const A=D.anual.series, ANOS=D.anual.ano_base, FECH=ANOS.filter(a=>A[a].fechado), ULT=Math.max(...FECH), ABERTO=A[ANOS[ANOS.length-1]].fechado===false, ABERTOS=ANOS.filter(a=>!A[a].fechado);
 const COR=['--c1','--c2','--c3','--c4','--c5','--c6','--c7'];
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 function legenda(nomes){return '<div class="leg">'+nomes.map((n,i)=>`<span><i style="background:${css(COR[i%7])}"></i>${n}</span>`).join('')+'</div>'}
@@ -132,24 +132,24 @@ function ranking(el,itens,max){const m=max||Math.max(1,...itens.map(i=>i.total))
 const get=(a,f)=>ANOS.map(y=>f(A[y]));
 
 // ---------- visão geral ----------
-$('#gerado').textContent=D.qualidade.gerado_em;
+$('#gerado').textContent=D.qualidade.gerado_em;$('#periodo').textContent=ANOS[0]+' a '+ANOS[ANOS.length-1];$('#aberto-nota').textContent=ABERTOS.length?ABERTOS.join(' e ')+' em aberto (linha tracejada).':'Todos os anos fechados.';
 const u=A[ULT];
-$('#lead').textContent=`${fmt(D.pessoas.pessoas_distintas)} pessoas distintas tiveram vínculo com a UPE em algum ano entre 2013 e 2025. Últimos números fechados (${ULT}):`;
+$('#lead').textContent=`${fmt(D.pessoas.pessoas_distintas)} pessoas distintas tiveram vínculo com a UPE em algum ano entre ${ANOS[0]} e ${ANOS[ANOS.length-1]}. Últimos números fechados (${ULT}):`;
 $('#kpis').innerHTML=[[u.pessoas_distintas,`pessoas com vínculo em ${ULT}`],[u.discentes.por_situacao.MATRICULADO,'discentes matriculados'],[u.discentes.por_situacao.TITULADO,'titulados'],[u.vinculos.docentes,'docentes'],[u.programas,'programas'],[u.producao.total,'produções'],[u.projetos_pesquisa.total,'projetos de pesquisa']].map(([n,t])=>`<div class="card kpi"><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
-barras('#g-vinc',ANOS,[['docentes','Docentes'],['discentes','Discentes'],['egressos','Egressos'],['posdoc','Pós-doc'],['participantes_externos','Participantes externos']].map(([k,n])=>({nome:n,dados:get(0,a=>a.vinculos[k])})),{abertoUltimo:true});
-linhas('#g-linhas',ANOS,[{nome:'Matriculados',dados:get(0,a=>a.discentes.por_situacao.MATRICULADO||null)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)},{nome:'Docentes',dados:get(0,a=>a.vinculos.docentes)}],{abertoUltimo:true});
+barras('#g-vinc',ANOS,[['docentes','Docentes'],['discentes','Discentes'],['egressos','Egressos'],['posdoc','Pós-doc'],['participantes_externos','Participantes externos']].map(([k,n])=>({nome:n,dados:get(0,a=>a.vinculos[k])})),{abertoUltimo:ABERTO});
+linhas('#g-linhas',ANOS,[{nome:'Matriculados',dados:get(0,a=>a.discentes.por_situacao.MATRICULADO||null)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)},{nome:'Docentes',dados:get(0,a=>a.vinculos.docentes)}],{abertoUltimo:ABERTO});
 
 // ---------- discentes ----------
 const sits=['MATRICULADO','TITULADO','DESLIGADO','ABANDONOU','MUDANCA DE NÍVEL COM DEFESA'];
-barras('#g-sit',ANOS,sits.map(s=>({nome:s[0]+s.slice(1).toLowerCase(),dados:get(0,a=>a.discentes.por_situacao[s]||0)})),{abertoUltimo:true});
+barras('#g-sit',ANOS,sits.map(s=>({nome:s[0]+s.slice(1).toLowerCase(),dados:get(0,a=>a.discentes.por_situacao[s]||0)})),{abertoUltimo:ABERTO});
 const graus=[...new Set(ANOS.flatMap(y=>Object.keys(A[y].discentes.matriculados_por_grau)))];
-barras('#g-grau',ANOS,graus.map(g=>({nome:g,dados:get(0,a=>a.discentes.matriculados_por_grau[g]||0)})),{abertoUltimo:true});
-linhas('#g-ing',ANOS,[{nome:'Ingressantes (perfil)',dados:get(0,a=>a.discentes.ingressantes_perfil)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)}],{abertoUltimo:true});
-barras('#g-egr',ANOS,[{nome:'Egressos',dados:get(0,a=>a.vinculos.egressos)}],{abertoUltimo:true});
+barras('#g-grau',ANOS,graus.map(g=>({nome:g,dados:get(0,a=>a.discentes.matriculados_por_grau[g]||0)})),{abertoUltimo:ABERTO});
+linhas('#g-ing',ANOS,[{nome:'Ingressantes (perfil)',dados:get(0,a=>a.discentes.ingressantes_perfil)},{nome:'Titulados',dados:get(0,a=>a.discentes.por_situacao.TITULADO||null)}],{abertoUltimo:ABERTO});
+barras('#g-egr',ANOS,[{nome:'Egressos',dados:get(0,a=>a.vinculos.egressos)}],{abertoUltimo:ABERTO});
 
 // ---------- docentes ----------
 const cats=[...new Set(ANOS.flatMap(y=>Object.keys(A[y].docentes.por_categoria)))];
-barras('#g-cat',ANOS,cats.map(c=>({nome:c[0]+c.slice(1).toLowerCase(),dados:get(0,a=>a.docentes.por_categoria[c]||0)})),{abertoUltimo:true});
+barras('#g-cat',ANOS,cats.map(c=>({nome:c[0]+c.slice(1).toLowerCase(),dados:get(0,a=>a.docentes.por_categoria[c]||0)})),{abertoUltimo:ABERTO});
 ranking('#g-reg',Object.entries(A[ULT].docentes.por_regime).map(([k,v])=>({nome:k==='null'?'(sem informação)':k,total:v})).sort((a,b)=>b.total-a.total));
 
 // ---------- programas ----------
@@ -159,16 +159,16 @@ tp.innerHTML='<tr><th>Programa</th><th>Grau</th><th>Conceito</th><th>Matric.</th
 function mostra(i){const p=P[i];$('#p-tit').textContent=p.nome;$('#p-sub').textContent=[p.grau,p.modalidade,p.grande_area,p.area_avaliacao,p.em_rede?'em rede':''].filter(Boolean).join(' · ');
  const ys=ANOS.map(String),g=(f)=>ys.map(y=>p.anos[y]&&p.anos[y][f]!=null?p.anos[y][f]:null);
  $('#p-graf').innerHTML='<div><div id="pg1"></div></div><div><div id="pg2"></div></div>';
- linhas('#pg1',ANOS,[{nome:'Matriculados',dados:g('matriculados')},{nome:'Titulados',dados:g('titulados')},{nome:'Docentes',dados:g('docentes')}],{abertoUltimo:true});
- linhas('#pg2',ANOS,[{nome:'Produções',dados:g('producoes')},{nome:'Projetos',dados:g('projetos')},{nome:'Teses/diss.',dados:g('teses')}],{abertoUltimo:true})}
+ linhas('#pg1',ANOS,[{nome:'Matriculados',dados:g('matriculados')},{nome:'Titulados',dados:g('titulados')},{nome:'Docentes',dados:g('docentes')}],{abertoUltimo:ABERTO});
+ linhas('#pg2',ANOS,[{nome:'Produções',dados:g('producoes')},{nome:'Projetos',dados:g('projetos')},{nome:'Teses/diss.',dados:g('teses')}],{abertoUltimo:ABERTO})}
 tp.addEventListener('click',e=>{const r=e.target.closest('tr.cl');if(r)mostra(+r.dataset.i)});
 mostra(P.findIndex(p=>p.anos[String(ULT)])>=0?P.findIndex(p=>p.anos[String(ULT)]):0);
 
 // ---------- produção ----------
 const tipos=Object.entries(ANOS.reduce((c,y)=>{for(const [k,v] of Object.entries(A[y].producao.por_tipo))c[k]=(c[k]||0)+v;return c},{})).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
 const t6=tipos.slice(0,6);
-barras('#g-prod',ANOS,[...t6.map(t=>({nome:(t||'(sem tipo)').toLowerCase(),dados:get(0,a=>a.producao.por_tipo[t]||0)})),{nome:'outros',dados:get(0,a=>a.producao.total-t6.reduce((s,t)=>s+(a.producao.por_tipo[t]||0),0))}],{abertoUltimo:true});
-linhas('#g-pt',ANOS,[{nome:'Projetos de pesquisa',dados:get(0,a=>a.projetos_pesquisa.total||null)},{nome:'Teses e dissertações',dados:get(0,a=>a.teses_dissertacoes.total||null)}],{abertoUltimo:true});
+barras('#g-prod',ANOS,[...t6.map(t=>({nome:(t||'(sem tipo)').toLowerCase(),dados:get(0,a=>a.producao.por_tipo[t]||0)})),{nome:'outros',dados:get(0,a=>a.producao.total-t6.reduce((s,t)=>s+(a.producao.por_tipo[t]||0),0))}],{abertoUltimo:ABERTO});
+linhas('#g-pt',ANOS,[{nome:'Projetos de pesquisa',dados:get(0,a=>a.projetos_pesquisa.total||null)},{nome:'Teses e dissertações',dados:get(0,a=>a.teses_dissertacoes.total||null)}],{abertoUltimo:ABERTO});
 
 // ---------- pessoas ----------
 

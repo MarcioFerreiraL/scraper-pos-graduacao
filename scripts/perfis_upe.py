@@ -3,10 +3,13 @@ listar        lista por ano x tipo de vínculo (id, nome, URL, dados básicos) -
 detalhar      abre cada perfil: vínculos por ano (JSON do próprio site) + produções, projetos e teses (API aberta)
 instituicao   página da UPE (/detalhamento/instituicoes/5133) em cada aba de ano
 facetas       filtros (rótulos) da lista de perfis da UPE, por ano
+atualizar     modo incremental (periódico): refaz só os anos em aberto, sem baixar de novo os perfis dos anos fechados
 Usa o navegador (Playwright) como um usuário: não forja o token do site. Retoma de onde parou.
 Uso: ~/.venvs/playwright/bin/python scripts/perfis_upe.py listar|consolidar|instituicao|facetas
      ~/.venvs/playwright/bin/python scripts/perfis_upe.py detalhar [limite] [worker/total]   ex.: detalhar 0 1/3
      TODOS_ANOS=1 -> clica os 13 anos de cada perfil (padrão: só os anos em que a pessoa aparece na lista da UPE)
+     perfis_upe.py anos-alvo | listar-alvo ANOS | detalhar-alvo ANOS w/n | referencias-alvo ANOS | conferir-alvo ANOS | atualizar [ANOS]
+       (ANOS = lista separada por vírgula, ex.: 2025; sem ANOS, vale ANOS_ALVO ou os anos em aberto do painel/anual.json)
 DADOS PESSOAIS: a pasta 06-perfis-upe não vai para git (ver .gitignore da raiz)."""
 import json, os, sys, time, hashlib, pathlib, socket, urllib.request, urllib.parse
 socket.setdefaulttimeout(60)
@@ -23,12 +26,22 @@ PROPRIOS = {'Docente', 'Discente', 'Egresso', 'Pós-doc'}
 def jl(path):
     return [json.loads(l) for l in open(path, encoding='utf-8')] if path.exists() else []
 
-def listar():
+def purgar_anos(anos):
+    """Tira da lista bruta e das partições os anos que vão ser refeitos."""
+    for nome in ('lista_bruta.jsonl', 'particoes.jsonl'):
+        p = RAIZ / nome
+        if p.exists():
+            linhas = [r for r in jl(p) if int(r['ano']) not in anos]
+            p.write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in linhas), encoding='utf-8')
+
+def listar(anos=None, refazer=False):
     RAIZ.mkdir(exist_ok=True)
+    anos = list(anos or ANOS)
+    if refazer: purgar_anos(set(anos))
     feitos = {(r['ano'], r['vinculo']) for r in jl(RAIZ / 'particoes.jsonl')}
     with sync_playwright() as p, open(RAIZ / 'lista_bruta.jsonl', 'a', encoding='utf-8') as bruto, open(RAIZ / 'particoes.jsonl', 'a', encoding='utf-8') as part:
         pg = p.chromium.launch().new_page()
-        for ano in ANOS:
+        for ano in anos:
             for v in VINCULOS:
                 if (ano, v) in feitos: continue
                 n = 0; pagina = 0; teto = False; falhas = 0; incompleta = False
@@ -161,8 +174,9 @@ def detalhar(limite=None, fatia=None):
                 print(f'{i + 1}/{len(pend)} | {seg:.1f}s/perfil | faltam ~{seg * (len(pend) - i - 1) / 3600:.1f} h', flush=True)
             time.sleep(PAUSA)
 
-def instituicao():
-    """Página da UPE: cada aba de ano (situação atual + 2025..2013), guardando as respostas que a própria página recebe."""
+def instituicao(anos=None, refazer=False):
+    """Página da UPE: cada aba de ano (situação atual + 2025..2013), guardando as respostas que a própria página recebe.
+    Com `anos`, só essas abas (e refazendo, se pedido)."""
     pasta = RAIZ / 'instituicao'; pasta.mkdir(exist_ok=True)
     with sync_playwright() as p:
         pg = p.chromium.launch().new_page(viewport={'width': 1280, 'height': 900}); caps = {}
@@ -171,8 +185,8 @@ def instituicao():
                 try: caps[r.url] = r.json()
                 except Exception: caps[r.url] = {'_status': r.status}
         pg.on('response', cap)
-        for rotulo in ['atual'] + [str(a) for a in ANOS]:
-            if (pasta / f'{rotulo}.json').exists(): continue
+        for rotulo in (['atual'] if not anos else []) + [str(a) for a in (anos or ANOS)]:
+            if (pasta / f'{rotulo}.json').exists() and not refazer: continue
             caps.clear()
             pg.goto(f'{BASE}/detalhamento/instituicoes/5133', wait_until='domcontentloaded'); pg.wait_for_timeout(4000)
             if rotulo != 'atual':
@@ -195,12 +209,12 @@ def facetas():
         (pasta / 'nacional.json').write_text(json.dumps(caps, ensure_ascii=False), encoding='utf-8')
         print('facetas', len(caps), 'respostas', flush=True)
 
-def instituicao_listas():
+def instituicao_listas(anos=None, refazer=False):
     """Listas completas da UPE por ano (a página só mostra 5 de cada): programas, produções, projetos e teses, pela API aberta."""
     pasta = RAIZ / 'instituicao'; pasta.mkdir(exist_ok=True)
-    for a in ANOS:
+    for a in (anos or ANOS):
         f = pasta / f'listas_{a}.json'
-        if f.exists(): continue
+        if f.exists() and not refazer: continue
         q = f'id-ies:(5133);ano-base:({a})'
         reg = {'ano': a, 'programas': api('observatorio/ppg', q, 50),
                'producoes': dedup(api('observatorio/producao', q, 50)),
@@ -294,7 +308,135 @@ def conferir():
         L.append(f'| {ano} | {len(d["programas"])} | {len(progs.get(ano, ()))} | {sum(1 for r in t if "_erro_item" not in r)} | {sum(1 for r in t if "_erro_item" in r)} |')
     (RAIZ / 'conferencia.md').write_text('\n'.join(L) + '\n', encoding='utf-8'); print('\n'.join(L))
 
+# ---------- modo incremental (periódico) ----------
+def anos_alvo(argv=None):
+    """ANOS na linha de comando > variável ANOS_ALVO > anos em aberto do painel/anual.json (+ o ano seguinte, se o site já tiver lista)."""
+    txt = (argv[0] if argv else '') or os.environ.get('ANOS_ALVO', '')
+    if txt == 'auto': txt = os.environ.get('ANOS_ALVO', '')
+    if txt: return sorted({int(x) for x in txt.replace(' ', '').split(',') if x})
+    painel = RAIZ.parent / 'painel' / 'anual.json'
+    series = json.loads(painel.read_text(encoding='utf-8'))['series'] if painel.exists() else {}
+    abertos = [int(a) for a, v in series.items() if not v.get('fechado')]
+    ultimo = max([int(a) for a in series] or [ANOS[0]])
+    if _ano_tem_lista(ultimo + 1): abertos.append(ultimo + 1)
+    return sorted(set(abertos)) or [ultimo]
+
+def _ano_tem_lista(ano):
+    try:
+        with sync_playwright() as p:
+            pg = p.chromium.launch().new_page()
+            with pg.expect_response(lambda r: '/api/data/observatorio/perfil?' in r.url, timeout=60000) as ri:
+                pg.goto(f"{BASE}/perfil?page=0&size=1&ano-base={ano}&id-ies=5133")
+            return bool(ri.value.json().get('content'))
+    except Exception: return False
+
+def listar_alvo(anos):
+    """Refaz a lista dos anos-alvo e grava alvo.jsonl (só ids e partições: sem nomes), que os processos de detalhar-alvo usam."""
+    listar(anos, refazer=True)
+    alvo = {}
+    for x in jl(RAIZ / 'pessoas.jsonl'):
+        ls = [l for l in x['listas'] if int(l[0]) in anos]
+        if ls: alvo[x['idPessoa']] = {'idPessoa': x['idPessoa'], 'listas': x['listas'] if os.environ.get('LISTAS_COMPLETAS') else ls}
+    with open(RAIZ / 'alvo.jsonl', 'w', encoding='utf-8') as f:
+        for v in alvo.values(): f.write(json.dumps(v, ensure_ascii=False) + '\n')
+    print('alvo:', len(alvo), 'pessoas nos anos', anos, flush=True)
+
+CAMPOS_SEM_NOME = ('id', 'idPessoa', 'anoBase', 'nomePaisPessoa', 'grauAcademico', 'anoTitulacao', 'siglaIesTitulacao', 'nomeIesTitulacao', 'nomeAreaTitulacao')
+
+def detalhar_alvo(anos, fatia=None):
+    """Para cada pessoa de alvo.jsonl lê só os vínculos dos anos-alvo (sem produções: elas vêm das listas da UPE). Não grava nomes nem identificadores.
+    Se o perfil já existe (coleta completa local), atualiza só esses anos dentro dele."""
+    pasta = RAIZ / 'detalhes'; pasta.mkdir(exist_ok=True)
+    w, n = (int(a) for a in fatia.split('/')) if fatia else (1, 1)
+    alvo = [x for x in jl(RAIZ / 'alvo.jsonl') if x['idPessoa'] % n == w - 1]
+    pend = []
+    for x in alvo:
+        f = pasta / f"{x['idPessoa']}.json"
+        if f.exists() and all(str(a) in json.load(open(f, encoding='utf-8')).get('_alvo_ok', []) for a in anos): continue
+        pend.append(x)
+    print(f'worker {w}/{n}: {len(pend)} perfis a ler (anos {anos})', flush=True)
+    t0 = time.time(); erros = open(RAIZ / 'erros.jsonl', 'a', encoding='utf-8')
+    with sync_playwright() as p:
+        pg = p.chromium.launch().new_page(viewport={'width': 1280, 'height': 900}); caps = []
+        pg.set_default_timeout(45000); pg.set_default_navigation_timeout(45000)
+        pg.on('response', lambda r: caps.append(r) if '/api/data/observatorio/perfil/' in r.url else None)
+        for i, x in enumerate(pend):
+            pid = x['idPessoa']; caps.clear(); por_ano = None
+            for tentativa in range(3):
+                try:
+                    caps.clear()
+                    pg.goto(f"{BASE}/detalhamento/perfis/{pid}", wait_until='domcontentloaded')
+                    for _ in range(60):
+                        if any(r.url.rstrip('/').endswith(f'/perfil/{pid}') for r in caps) and any(r.url.endswith('/coletas') for r in caps): break
+                        pg.wait_for_timeout(250)
+                    base = next(r.json() for r in caps if r.url.rstrip('/').endswith(f'/perfil/{pid}'))
+                    disponiveis = [c['anoColeta'] for c in next(r.json() for r in caps if r.url.endswith('/coletas'))]
+                    por_ano = {str(base.get('anoBase')): base.get('observatorio')}
+                    for a in anos:
+                        if str(a) in por_ano or a not in disponiveis and str(a) not in map(str, disponiveis): continue
+                        with pg.expect_response(lambda r, a=a: r.url.endswith(f'/perfil/{pid}?ano={a}'), timeout=60000) as ri:
+                            pg.get_by_role('button', name=str(a), exact=True).click()
+                        por_ano[str(a)] = ri.value.json().get('observatorio'); time.sleep(0.3)
+                    break
+                except Exception as e:
+                    por_ano = None
+                    if tentativa == 2:
+                        print('erro', pid, str(e)[:80], flush=True)
+                        erros.write(json.dumps({'idPessoa': pid, 'erro': str(e)[:200]}, ensure_ascii=False) + '\n'); erros.flush()
+                    time.sleep(3 * (tentativa + 1))
+            if por_ano is None: continue
+            f = pasta / f'{pid}.json'
+            if f.exists(): reg = json.load(open(f, encoding='utf-8'))
+            else: reg = {**{k: base.get(k) for k in CAMPOS_SEM_NOME}, 'listas': x['listas'], 'anos_disponiveis': disponiveis, 'vinculos_por_ano': {},
+                         'producoes': [], 'projetos_pesquisa': [], 'teses_dissertacoes': [], '_parcial': True}
+            for a in anos: reg['vinculos_por_ano'].pop(str(a), None)
+            for a, v in por_ano.items():
+                if int(a) in anos: reg['vinculos_por_ano'][a] = [{k: val for k, val in x.items() if k != 'orientacao'} for x in (v or [])]   # sem nomes de orientadores
+            reg['anos_coletados'] = sorted(reg['vinculos_por_ano']); reg['_alvo_ok'] = sorted(set(reg.get('_alvo_ok', [])) | {str(a) for a in anos})
+            f.write_text(json.dumps(reg, ensure_ascii=False), encoding='utf-8')
+            if i % 50 == 0:
+                seg = (time.time() - t0) / (i + 1)
+                print(f'{i + 1}/{len(pend)} | {seg:.1f}s/perfil | faltam ~{seg * (len(pend) - i - 1) / 3600:.1f} h', flush=True)
+            time.sleep(PAUSA)
+
+def referencias_alvo(anos):
+    """Página e listas da UPE (programas, produções, projetos, teses) dos anos-alvo, refeitas."""
+    instituicao(anos, refazer=True); instituicao_listas(anos, refazer=True)
+
+def conferir_alvo(anos):
+    """Lista do site x vínculos lidos nos perfis, só nos anos-alvo. Sai com erro se faltar gente (não deixa publicar painel incompleto)."""
+    import collections as C
+    esperado = C.defaultdict(set); lido = C.defaultdict(set)
+    for r in jl(RAIZ / 'alvo.jsonl'):
+        for a, v in r['listas']:
+            if int(a) in anos and v and v != 'TODOS': esperado[(int(a), v)].add(r['idPessoa'])
+    for f in (RAIZ / 'detalhes').glob('*.json'):
+        d = json.load(open(f, encoding='utf-8'))
+        for a, vs in d['vinculos_por_ano'].items():
+            if int(a) in anos:
+                for x in vs or []:
+                    if x.get('idIes') == 5133: lido[(int(a), x['tipoVinculo'])].add(d['idPessoa'])
+    ruim = False
+    for k in sorted(set(esperado) | set(lido)):
+        e, l = len(esperado.get(k, ())), len(lido.get(k, ())); dif = l - e
+        if abs(dif) > max(2, 0.01 * e): ruim = True
+        print(f'{k[0]} {k[1]:<22} lista {e:>5} | perfis {l:>5} | {dif:+d}' + ('  <-- DIVERGE' if abs(dif) > max(2, 0.01 * e) else ''))
+    if not esperado: print('nenhuma pessoa na lista dos anos-alvo'); ruim = True
+    if ruim: sys.exit('conferência falhou: painel não deve ser atualizado')
+
+def atualizar(anos):
+    """Tudo em um processo só: lista, perfis, listas da UPE, conferência, painel e apresentação. No GitHub Actions os passos rodam separados (ver .github/workflows)."""
+    import subprocess
+    print('anos-alvo:', anos, flush=True)
+    listar_alvo(anos); detalhar_alvo(anos); referencias_alvo(anos); conferir_alvo(anos)
+    aqui = pathlib.Path(__file__).resolve().parent; env = {**os.environ, 'ANOS_ALVO': ','.join(map(str, anos)), 'DADOS_POS': str(RAIZ.parent)}
+    for s in ('gerar_painel.py', 'gerar_apresentacao.py'): subprocess.run([sys.executable, str(aqui / s)], check=True, env=env)
+
 if __name__ == '__main__':
     modo = sys.argv[1]
     if modo == 'detalhar': detalhar(*(sys.argv[2:4]))
+    elif modo == 'anos-alvo': print(','.join(map(str, anos_alvo(sys.argv[2:3]))))
+    elif modo in ('listar-alvo', 'referencias-alvo', 'conferir-alvo', 'atualizar'):
+        {'listar-alvo': listar_alvo, 'referencias-alvo': referencias_alvo, 'conferir-alvo': conferir_alvo, 'atualizar': atualizar}[modo](anos_alvo(sys.argv[2:3]))
+    elif modo == 'detalhar-alvo': detalhar_alvo(anos_alvo(sys.argv[2:3]), *(sys.argv[3:4]))
     else: {'listar': listar, 'consolidar': consolidar, 'instituicao': instituicao, 'instituicao_listas': instituicao_listas, 'facetas': facetas, 'conferir': conferir, 'completar': completar}[modo]()

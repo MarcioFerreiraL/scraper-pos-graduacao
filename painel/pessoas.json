@@ -1,0 +1,993 @@
+{
+ "pessoas_distintas": 14287,
+ "perfis_coletados": 14287,
+ "vinculos_com_a_upe": 49163,
+ "com_titulacao_na_upe": 4172,
+ "nacionalidade": [
+  {
+   "nome": "Brasil",
+   "total": 13568
+  },
+  {
+   "nome": "Portugal",
+   "total": 115
+  },
+  {
+   "nome": "Estados Unidos",
+   "total": 66
+  },
+  {
+   "nome": "Alemanha",
+   "total": 43
+  },
+  {
+   "nome": "Espanha",
+   "total": 42
+  },
+  {
+   "nome": "Reino Unido",
+   "total": 41
+  },
+  {
+   "nome": "Itália",
+   "total": 30
+  },
+  {
+   "nome": "Não Informado",
+   "total": 28
+  },
+  {
+   "nome": "Argentina",
+   "total": 25
+  },
+  {
+   "nome": "Colômbia",
+   "total": 20
+  },
+  {
+   "nome": "Índia",
+   "total": 18
+  },
+  {
+   "nome": "China",
+   "total": 16
+  }
+ ],
+ "grau_titulacao": [
+  {
+   "nome": "Doutorado",
+   "total": 6207
+  },
+  {
+   "nome": "Mestrado",
+   "total": 3310
+  },
+  {
+   "nome": "(sem informação)",
+   "total": 2282
+  },
+  {
+   "nome": "Mestrado Profissional",
+   "total": 1450
+  },
+  {
+   "nome": "Bacharelado",
+   "total": 1024
+  },
+  {
+   "nome": "Doutorado Profissional",
+   "total": 14
+  }
+ ],
+ "ies_titulacao": [
+  {
+   "nome": "UPE",
+   "total": 3585
+  },
+  {
+   "nome": "UFPE",
+   "total": 2368
+  },
+  {
+   "nome": "(sem informação)",
+   "total": 2282
+  },
+  {
+   "nome": "FESP/UPE",
+   "total": 586
+  },
+  {
+   "nome": "USP",
+   "total": 496
+  },
+  {
+   "nome": "UFRPE",
+   "total": 323
+  },
+  {
+   "nome": "UNICAMP",
+   "total": 240
+  },
+  {
+   "nome": "UFRN",
+   "total": 194
+  },
+  {
+   "nome": "UFPB-JP",
+   "total": 153
+  },
+  {
+   "nome": "UFRJ",
+   "total": 145
+  },
+  {
+   "nome": "UNIFESP",
+   "total": 127
+  },
+  {
+   "nome": "FIOCRUZ",
+   "total": 125
+  },
+  {
+   "nome": "UFMG",
+   "total": 116
+  },
+  {
+   "nome": "UFPB-JOÃO PESSOA",
+   "total": 114
+  },
+  {
+   "nome": "UFRGS",
+   "total": 114
+  },
+  {
+   "nome": "UNIVASF",
+   "total": 112
+  },
+  {
+   "nome": "UFBA",
+   "total": 111
+  },
+  {
+   "nome": "UFC",
+   "total": 92
+  },
+  {
+   "nome": "USP/RP",
+   "total": 89
+  },
+  {
+   "nome": "UEPB",
+   "total": 83
+  },
+  {
+   "nome": "UNICAP",
+   "total": 81
+  },
+  {
+   "nome": "UFAL",
+   "total": 80
+  },
+  {
+   "nome": "UFSC",
+   "total": 71
+  },
+  {
+   "nome": "UFCG",
+   "total": 69
+  },
+  {
+   "nome": "UFSCAR",
+   "total": 62
+  }
+ ],
+ "area_titulacao": [
+  {
+   "nome": "(sem informação)",
+   "total": 8141
+  },
+  {
+   "nome": "CIÊNCIA DA COMPUTAÇÃO",
+   "total": 441
+  },
+  {
+   "nome": "EDUCAÇÃO FÍSICA",
+   "total": 359
+  },
+  {
+   "nome": "ENFERMAGEM",
+   "total": 344
+  },
+  {
+   "nome": "ODONTOLOGIA",
+   "total": 301
+  },
+  {
+   "nome": "MEDICINA",
+   "total": 251
+  },
+  {
+   "nome": "EDUCAÇÃO",
+   "total": 234
+  },
+  {
+   "nome": "ENGENHARIA CIVIL",
+   "total": 230
+  },
+  {
+   "nome": "BIOLOGIA GERAL",
+   "total": 202
+  },
+  {
+   "nome": "ENGENHARIA ELÉTRICA",
+   "total": 180
+  },
+  {
+   "nome": "SAÚDE COLETIVA",
+   "total": 132
+  },
+  {
+   "nome": "FARMÁCIA",
+   "total": 108
+  },
+  {
+   "nome": "PSICOLOGIA",
+   "total": 104
+  },
+  {
+   "nome": "GENÉTICA",
+   "total": 95
+  },
+  {
+   "nome": "ADMINISTRAÇÃO",
+   "total": 93
+  },
+  {
+   "nome": "ECOLOGIA",
+   "total": 86
+  },
+  {
+   "nome": "NUTRIÇÃO",
+   "total": 85
+  },
+  {
+   "nome": "FISIOTERAPIA E TERAPIA OCUPACIONAL",
+   "total": 85
+  },
+  {
+   "nome": "AGRONOMIA",
+   "total": 82
+  },
+  {
+   "nome": "DOENÇAS INFECCIOSAS E PARASITÁRIAS",
+   "total": 76
+  },
+  {
+   "nome": "BIOQUÍMICA",
+   "total": 70
+  },
+  {
+   "nome": "LETRAS",
+   "total": 66
+  },
+  {
+   "nome": "BIOTECNOLOGIA",
+   "total": 64
+  },
+  {
+   "nome": "HISTÓRIA",
+   "total": 62
+  },
+  {
+   "nome": "ENGENHARIA MECÂNICA",
+   "total": 60
+  }
+ ],
+ "ano_titulacao": {
+  "1900": 1,
+  "1960": 1,
+  "1961": 1,
+  "1965": 1,
+  "1967": 1,
+  "1968": 1,
+  "1969": 2,
+  "1970": 1,
+  "1971": 4,
+  "1973": 9,
+  "1974": 5,
+  "1975": 4,
+  "1976": 4,
+  "1977": 6,
+  "1978": 11,
+  "1979": 5,
+  "1980": 11,
+  "1981": 9,
+  "1982": 8,
+  "1983": 13,
+  "1984": 12,
+  "1985": 22,
+  "1986": 24,
+  "1987": 13,
+  "1988": 25,
+  "1989": 28,
+  "1990": 31,
+  "1991": 38,
+  "1992": 43,
+  "1993": 42,
+  "1994": 53,
+  "1995": 65,
+  "1996": 62,
+  "1997": 88,
+  "1998": 104,
+  "1999": 92,
+  "2000": 126,
+  "2001": 130,
+  "2002": 156,
+  "2003": 158,
+  "2004": 162,
+  "2005": 179,
+  "2006": 204,
+  "2007": 182,
+  "2008": 227,
+  "2009": 251,
+  "2010": 299,
+  "2011": 348,
+  "2012": 392,
+  "2013": 448,
+  "2014": 532,
+  "2015": 633,
+  "2016": 626,
+  "2017": 723,
+  "2018": 767,
+  "2019": 910,
+  "2020": 699,
+  "2021": 625,
+  "2022": 666,
+  "2023": 667,
+  "2024": 594,
+  "2025": 461,
+  "None": 2282
+ },
+ "egressos_por_ano_de_egresso": {
+  "2009": 1,
+  "2010": 5,
+  "2011": 10,
+  "2012": 18,
+  "2013": 67,
+  "2014": 76,
+  "2015": 81,
+  "2016": 113,
+  "2017": 180,
+  "2018": 201,
+  "2019": 258,
+  "2020": 212,
+  "2021": 169,
+  "2022": 173,
+  "2023": 190,
+  "2024": 106
+ },
+ "posdoc_pais_de_origem": [
+  {
+   "nome": "(sem informação)",
+   "total": 208
+  },
+  {
+   "nome": "Brasil",
+   "total": 40
+  },
+  {
+   "nome": "Portugal",
+   "total": 4
+  }
+ ],
+ "participantes_externos_origem_por_ano": {
+  "2013": [
+   {
+    "nome": "(sem informação)",
+    "total": 665
+   },
+   {
+    "nome": "FESP/UPE",
+    "total": 309
+   },
+   {
+    "nome": "UFPE",
+    "total": 28
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 5
+   },
+   {
+    "nome": "USP",
+    "total": 4
+   },
+   {
+    "nome": "UM",
+    "total": 3
+   },
+   {
+    "nome": "UFRPE",
+    "total": 3
+   },
+   {
+    "nome": "UEL",
+    "total": 3
+   },
+   {
+    "nome": "UEPB",
+    "total": 3
+   },
+   {
+    "nome": "UNICAP",
+    "total": 2
+   }
+  ],
+  "2014": [
+   {
+    "nome": "(sem informação)",
+    "total": 860
+   },
+   {
+    "nome": "FESP/UPE",
+    "total": 327
+   },
+   {
+    "nome": "UFPE",
+    "total": 21
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 4
+   },
+   {
+    "nome": "USP",
+    "total": 4
+   },
+   {
+    "nome": "CSU",
+    "total": 3
+   },
+   {
+    "nome": "UFPB",
+    "total": 3
+   },
+   {
+    "nome": "UNICAP",
+    "total": 3
+   },
+   {
+    "nome": "UM",
+    "total": 3
+   },
+   {
+    "nome": "UNESP",
+    "total": 2
+   }
+  ],
+  "2015": [
+   {
+    "nome": "(sem informação)",
+    "total": 1038
+   },
+   {
+    "nome": "FESP/UPE",
+    "total": 295
+   },
+   {
+    "nome": "UFPE",
+    "total": 19
+   },
+   {
+    "nome": "UM",
+    "total": 4
+   },
+   {
+    "nome": "CSU",
+    "total": 3
+   },
+   {
+    "nome": "UNESP",
+    "total": 2
+   },
+   {
+    "nome": "IFPE",
+    "total": 2
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 2
+   },
+   {
+    "nome": "UNIFESP",
+    "total": 2
+   },
+   {
+    "nome": "USP",
+    "total": 2
+   }
+  ],
+  "2016": [
+   {
+    "nome": "(sem informação)",
+    "total": 1150
+   },
+   {
+    "nome": "FESP/UPE",
+    "total": 275
+   },
+   {
+    "nome": "UFPE",
+    "total": 15
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 3
+   },
+   {
+    "nome": "UM",
+    "total": 2
+   },
+   {
+    "nome": "UFAL",
+    "total": 2
+   },
+   {
+    "nome": "CSU",
+    "total": 2
+   },
+   {
+    "nome": "USP",
+    "total": 2
+   },
+   {
+    "nome": "UFRPE",
+    "total": 2
+   },
+   {
+    "nome": "UFPB",
+    "total": 2
+   }
+  ],
+  "2017": [
+   {
+    "nome": "(sem informação)",
+    "total": 1753
+   },
+   {
+    "nome": "UPE",
+    "total": 205
+   },
+   {
+    "nome": "UFPE",
+    "total": 17
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 5
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 5
+   },
+   {
+    "nome": "UFRPE",
+    "total": 4
+   },
+   {
+    "nome": "UNEB",
+    "total": 3
+   },
+   {
+    "nome": "UM",
+    "total": 2
+   },
+   {
+    "nome": "UNIFAVIP",
+    "total": 2
+   },
+   {
+    "nome": "UFMG",
+    "total": 2
+   }
+  ],
+  "2018": [
+   {
+    "nome": "(sem informação)",
+    "total": 1759
+   },
+   {
+    "nome": "UPE",
+    "total": 196
+   },
+   {
+    "nome": "UFPE",
+    "total": 16
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 4
+   },
+   {
+    "nome": "UNEB",
+    "total": 4
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 3
+   },
+   {
+    "nome": "UFAL",
+    "total": 3
+   },
+   {
+    "nome": "UFRPE",
+    "total": 3
+   },
+   {
+    "nome": "CSU",
+    "total": 2
+   },
+   {
+    "nome": "UNICEUMA",
+    "total": 2
+   }
+  ],
+  "2019": [
+   {
+    "nome": "(sem informação)",
+    "total": 1840
+   },
+   {
+    "nome": "UPE",
+    "total": 212
+   },
+   {
+    "nome": "UFPE",
+    "total": 34
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 8
+   },
+   {
+    "nome": "IFPE",
+    "total": 7
+   },
+   {
+    "nome": "UFRPE",
+    "total": 4
+   },
+   {
+    "nome": "UFAL",
+    "total": 4
+   },
+   {
+    "nome": "UNICAP",
+    "total": 4
+   },
+   {
+    "nome": "EBSERH",
+    "total": 3
+   },
+   {
+    "nome": "UNEB",
+    "total": 3
+   }
+  ],
+  "2020": [
+   {
+    "nome": "(sem informação)",
+    "total": 2033
+   },
+   {
+    "nome": "UPE",
+    "total": 175
+   },
+   {
+    "nome": "UFPE",
+    "total": 25
+   },
+   {
+    "nome": "UFPB",
+    "total": 6
+   },
+   {
+    "nome": "UFMG",
+    "total": 4
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 3
+   },
+   {
+    "nome": "UNICAP",
+    "total": 3
+   },
+   {
+    "nome": "UNICAMP",
+    "total": 2
+   },
+   {
+    "nome": "CUFE",
+    "total": 2
+   },
+   {
+    "nome": "IF SERTÃO-PE",
+    "total": 2
+   }
+  ],
+  "2021": [
+   {
+    "nome": "(sem informação)",
+    "total": 2094
+   },
+   {
+    "nome": "UPE",
+    "total": 242
+   },
+   {
+    "nome": "UFPE",
+    "total": 55
+   },
+   {
+    "nome": "UFPB",
+    "total": 21
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 14
+   },
+   {
+    "nome": "UFRN",
+    "total": 11
+   },
+   {
+    "nome": "UFMG",
+    "total": 9
+   },
+   {
+    "nome": "UFRJ",
+    "total": 7
+   },
+   {
+    "nome": "UNICAP",
+    "total": 7
+   },
+   {
+    "nome": "USP",
+    "total": 7
+   }
+  ],
+  "2022": [
+   {
+    "nome": "(sem informação)",
+    "total": 1701
+   },
+   {
+    "nome": "UPE",
+    "total": 213
+   },
+   {
+    "nome": "UFPE",
+    "total": 49
+   },
+   {
+    "nome": "UFPB",
+    "total": 19
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 11
+   },
+   {
+    "nome": "USP",
+    "total": 10
+   },
+   {
+    "nome": "UFRPE",
+    "total": 8
+   },
+   {
+    "nome": "UFRN",
+    "total": 8
+   },
+   {
+    "nome": "UEPB",
+    "total": 7
+   },
+   {
+    "nome": "UNICAP",
+    "total": 6
+   }
+  ],
+  "2023": [
+   {
+    "nome": "(sem informação)",
+    "total": 1869
+   },
+   {
+    "nome": "UPE",
+    "total": 198
+   },
+   {
+    "nome": "UFPE",
+    "total": 46
+   },
+   {
+    "nome": "UFPB",
+    "total": 12
+   },
+   {
+    "nome": "USP",
+    "total": 10
+   },
+   {
+    "nome": "UFRN",
+    "total": 9
+   },
+   {
+    "nome": "UFRPE",
+    "total": 9
+   },
+   {
+    "nome": "UFAL",
+    "total": 8
+   },
+   {
+    "nome": "UFC",
+    "total": 7
+   },
+   {
+    "nome": "UNICAP",
+    "total": 6
+   }
+  ],
+  "2024": [
+   {
+    "nome": "(sem informação)",
+    "total": 1673
+   },
+   {
+    "nome": "UPE",
+    "total": 201
+   },
+   {
+    "nome": "UFPE",
+    "total": 58
+   },
+   {
+    "nome": "UFPB",
+    "total": 17
+   },
+   {
+    "nome": "UFRPE",
+    "total": 17
+   },
+   {
+    "nome": "UNIVASF",
+    "total": 16
+   },
+   {
+    "nome": "USP",
+    "total": 15
+   },
+   {
+    "nome": "UFRN",
+    "total": 14
+   },
+   {
+    "nome": "UNICAP",
+    "total": 10
+   },
+   {
+    "nome": "UFC",
+    "total": 10
+   }
+  ]
+ },
+ "distribuicao_producoes_por_pessoa": {
+  "0": 2128,
+  "1": 1839,
+  "2": 1080,
+  "3": 731,
+  "4": 562,
+  "5": 448,
+  "6": 377,
+  "7": 324,
+  "8": 259,
+  "9": 235,
+  "10": 204,
+  "11": 196,
+  "12": 170,
+  "13": 168,
+  "14": 150,
+  "15": 124,
+  "16": 132,
+  "17": 123,
+  "18": 110,
+  "19": 98,
+  "20": 107,
+  "21": 82,
+  "22": 86,
+  "23": 75,
+  "24": 77,
+  "25": 59,
+  "26": 80,
+  "27": 64,
+  "28": 66,
+  "29": 60,
+  "30": 51,
+  "31": 70,
+  "32": 53,
+  "33": 59,
+  "34": 45,
+  "35": 42,
+  "36": 44,
+  "37": 41,
+  "38": 48,
+  "39": 51,
+  "40": 50,
+  "41": 31,
+  "42": 44,
+  "43": 34,
+  "44": 29,
+  "45": 37,
+  "46": 24,
+  "47": 22,
+  "48": 30,
+  "49": 26,
+  "50": 33,
+  "51": 39,
+  "52": 40,
+  "53": 27,
+  "54": 17,
+  "55": 21,
+  "56": 24,
+  "57": 24,
+  "58": 36,
+  "59": 32,
+  "60": 31,
+  "61": 21,
+  "62": 31,
+  "63": 15,
+  "64": 21,
+  "65": 29,
+  "66": 25,
+  "67": 33,
+  "68": 24,
+  "69": 20,
+  "70": 23,
+  "71": 16,
+  "72": 24,
+  "73": 26,
+  "74": 19,
+  "75": 20,
+  "76": 17,
+  "77": 23,
+  "78": 20,
+  "79": 17,
+  "80": 20,
+  "81": 13,
+  "82": 20,
+  "83": 20,
+  "84": 22,
+  "85": 21,
+  "86": 15,
+  "87": 16,
+  "88": 11,
+  "89": 21,
+  "90": 21,
+  "91": 15,
+  "92": 11,
+  "93": 14,
+  "94": 29,
+  "95": 17,
+  "96": 9,
+  "97": 20,
+  "98": 19,
+  "99": 13,
+  "100": 2147
+ },
+ "nota": "Sem nomes nem identificadores. Contagens de pessoas distintas por categoria."
+}

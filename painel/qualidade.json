@@ -1,0 +1,130 @@
+{
+ "gerado_em": "2026-12-05 11:54",
+ "comparacoes_com_capes": [
+  {
+   "ano": 2021,
+   "indicador": "matriculados",
+   "observatorio": 1052,
+   "capes": 1053,
+   "diferenca": -1
+  },
+  {
+   "ano": 2021,
+   "indicador": "titulados",
+   "observatorio": 295,
+   "capes": 295,
+   "diferenca": 0
+  },
+  {
+   "ano": 2021,
+   "indicador": "docentes",
+   "observatorio": 322,
+   "capes": 322,
+   "diferenca": 0
+  },
+  {
+   "ano": 2021,
+   "indicador": "teses_dissertacoes_x_titulados",
+   "observatorio": 298,
+   "capes": 295,
+   "diferenca": 3
+  },
+  {
+   "ano": 2022,
+   "indicador": "matriculados",
+   "observatorio": 1161,
+   "capes": 1162,
+   "diferenca": -1
+  },
+  {
+   "ano": 2022,
+   "indicador": "titulados",
+   "observatorio": 310,
+   "capes": 313,
+   "diferenca": -3
+  },
+  {
+   "ano": 2022,
+   "indicador": "docentes",
+   "observatorio": 323,
+   "capes": 323,
+   "diferenca": 0
+  },
+  {
+   "ano": 2022,
+   "indicador": "teses_dissertacoes_x_titulados",
+   "observatorio": 321,
+   "capes": 313,
+   "diferenca": 8
+  },
+  {
+   "ano": 2023,
+   "indicador": "matriculados",
+   "observatorio": 1215,
+   "capes": 1217,
+   "diferenca": -2
+  },
+  {
+   "ano": 2023,
+   "indicador": "titulados",
+   "observatorio": 379,
+   "capes": 386,
+   "diferenca": -7
+  },
+  {
+   "ano": 2023,
+   "indicador": "docentes",
+   "observatorio": 362,
+   "capes": 362,
+   "diferenca": 0
+  },
+  {
+   "ano": 2023,
+   "indicador": "teses_dissertacoes_x_titulados",
+   "observatorio": 383,
+   "capes": 386,
+   "diferenca": -3
+  },
+  {
+   "ano": 2024,
+   "indicador": "matriculados",
+   "observatorio": 1454,
+   "capes": 1455,
+   "diferenca": -1
+  },
+  {
+   "ano": 2024,
+   "indicador": "titulados",
+   "observatorio": 411,
+   "capes": 413,
+   "diferenca": -2
+  },
+  {
+   "ano": 2024,
+   "indicador": "docentes",
+   "observatorio": 372,
+   "capes": 372,
+   "diferenca": 0
+  },
+  {
+   "ano": 2024,
+   "indicador": "teses_dissertacoes_x_titulados",
+   "observatorio": 412,
+   "capes": 413,
+   "diferenca": -1
+  }
+ ],
+ "ressalvas": [
+  "2025 é ano em aberto: só há vínculos (docentes, discentes, pós-doc). Sem produção, projeto, tese, egresso nem participante externo. A CAPES publica 2025 por volta de dezembro de 2026.",
+  "Perfis: foram abertos só os anos em que a pessoa aparece na lista da UPE (filtro id-ies 5133); vínculos em outras instituições não entram.",
+  "Produções e teses por programa casam pelo nome do programa (sem id); programas renomeados podem ficar de fora.",
+  "Registros que a API não devolveu (erro 500) ficam de fora das listas; os totais de teses diferem de 1 a 3 registros da CAPES.",
+  "Dados do Observatório são autodeclarados pelas IES na coleta CAPES e podem ser revistos."
+ ],
+ "fontes": [
+  "Observatório da Pós-Graduação (Sucupira): https://sucupira.capes.gov.br/observatorio (coleta local, 2026-12)",
+  "CAPES Dados Abertos (05-upe-totais)",
+  "Geocapes (03-geocapes)"
+ ],
+ "conferencia_detalhada": "06-perfis-upe/conferencia.md"
+}

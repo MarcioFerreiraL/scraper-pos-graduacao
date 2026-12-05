@@ -1,0 +1,4252 @@
+{
+ "programas": [
+  {
+   "idPrograma": 203535,
+   "codigo": "25004018013P4",
+   "nome": "BIOLOGIA CELULAR E MOLECULAR APLICADA",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 158,
+     "projetos": 108,
+     "teses": 14,
+     "docentes": 18,
+     "discentes": 42,
+     "egressos": 0,
+     "matriculados": 27,
+     "titulados": 14,
+     "ingressantes": 12,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 5
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 165,
+     "projetos": 137,
+     "teses": 15,
+     "docentes": 18,
+     "discentes": 40,
+     "egressos": 0,
+     "matriculados": 23,
+     "titulados": 15,
+     "ingressantes": 13,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 5
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 118,
+     "projetos": 45,
+     "teses": 10,
+     "docentes": 19,
+     "discentes": 38,
+     "egressos": 0,
+     "matriculados": 31,
+     "titulados": 10,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 4,
+      "VISITANTE": 1
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 104,
+     "projetos": 46,
+     "teses": 11,
+     "docentes": 19,
+     "discentes": 43,
+     "egressos": 0,
+     "matriculados": 39,
+     "titulados": 11,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "VISITANTE": 1,
+      "COLABORADOR": 3
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 192,
+     "projetos": 50,
+     "teses": 13,
+     "docentes": 23,
+     "discentes": 46,
+     "egressos": 5,
+     "matriculados": 36,
+     "titulados": 13,
+     "ingressantes": 11,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 4
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 207,
+     "projetos": 56,
+     "teses": 7,
+     "docentes": 22,
+     "discentes": 45,
+     "egressos": 5,
+     "matriculados": 39,
+     "titulados": 7,
+     "ingressantes": 11,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 3
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 165,
+     "projetos": 53,
+     "teses": 12,
+     "docentes": 22,
+     "discentes": 50,
+     "egressos": 10,
+     "matriculados": 39,
+     "titulados": 12,
+     "ingressantes": 12,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 3
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 171,
+     "projetos": 61,
+     "teses": 15,
+     "docentes": 22,
+     "discentes": 55,
+     "egressos": 20,
+     "matriculados": 42,
+     "titulados": 15,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "COLABORADOR": 6
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 269,
+     "projetos": 48,
+     "teses": 12,
+     "docentes": 25,
+     "discentes": 72,
+     "egressos": 19,
+     "matriculados": 59,
+     "titulados": 12,
+     "ingressantes": 32,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 7
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 218,
+     "projetos": 31,
+     "teses": 21,
+     "docentes": 25,
+     "discentes": 76,
+     "egressos": 29,
+     "matriculados": 62,
+     "titulados": 17,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 7
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 340,
+     "projetos": 29,
+     "teses": 19,
+     "docentes": 30,
+     "discentes": 79,
+     "egressos": 30,
+     "matriculados": 63,
+     "titulados": 19,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 22,
+      "COLABORADOR": 8
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 539,
+     "projetos": 32,
+     "teses": 15,
+     "docentes": 32,
+     "discentes": 100,
+     "egressos": 31,
+     "matriculados": 86,
+     "titulados": 15,
+     "ingressantes": 39,
+     "docentes_por_categoria": {
+      "PERMANENTE": 27,
+      "COLABORADOR": 4,
+      "VISITANTE": 1
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 32,
+     "discentes": 113,
+     "egressos": 0,
+     "matriculados": 98,
+     "titulados": 19,
+     "ingressantes": 36,
+     "docentes_por_categoria": {
+      "PERMANENTE": 27,
+      "COLABORADOR": 4,
+      "VISITANTE": 1
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "CIÊNCIAS BIOLÓGICAS I",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 202293,
+   "codigo": "25004018009P7",
+   "nome": "CIENCIAS DA SAUDE",
+   "anos": {
+    "2013": {
+     "conceito": "5",
+     "producoes": 107,
+     "projetos": 142,
+     "teses": 23,
+     "docentes": 22,
+     "discentes": 69,
+     "egressos": 0,
+     "matriculados": 45,
+     "titulados": 23,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 3
+     }
+    },
+    "2014": {
+     "conceito": "5",
+     "producoes": 79,
+     "projetos": 183,
+     "teses": 23,
+     "docentes": 22,
+     "discentes": 78,
+     "egressos": 0,
+     "matriculados": 56,
+     "titulados": 23,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 22
+     }
+    },
+    "2015": {
+     "conceito": "5",
+     "producoes": 54,
+     "projetos": 194,
+     "teses": 20,
+     "docentes": 28,
+     "discentes": 84,
+     "egressos": 0,
+     "matriculados": 64,
+     "titulados": 20,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "COLABORADOR": 4,
+      "PERMANENTE": 24
+     }
+    },
+    "2016": {
+     "conceito": "5",
+     "producoes": 56,
+     "projetos": 211,
+     "teses": 19,
+     "docentes": 27,
+     "discentes": 92,
+     "egressos": 0,
+     "matriculados": 73,
+     "titulados": 19,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "COLABORADOR": 5,
+      "PERMANENTE": 22
+     }
+    },
+    "2017": {
+     "conceito": "5",
+     "producoes": 112,
+     "projetos": 198,
+     "teses": 19,
+     "docentes": 26,
+     "discentes": 101,
+     "egressos": 24,
+     "matriculados": 84,
+     "titulados": 19,
+     "ingressantes": 32,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 7
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 129,
+     "projetos": 150,
+     "teses": 30,
+     "docentes": 26,
+     "discentes": 118,
+     "egressos": 30,
+     "matriculados": 84,
+     "titulados": 30,
+     "ingressantes": 35,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21,
+      "COLABORADOR": 5
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 163,
+     "projetos": 106,
+     "teses": 25,
+     "docentes": 25,
+     "discentes": 108,
+     "egressos": 42,
+     "matriculados": 80,
+     "titulados": 25,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21,
+      "COLABORADOR": 4
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 179,
+     "projetos": 89,
+     "teses": 23,
+     "docentes": 25,
+     "discentes": 90,
+     "egressos": 80,
+     "matriculados": 65,
+     "titulados": 23,
+     "ingressantes": 10,
+     "docentes_por_categoria": {
+      "PERMANENTE": 22,
+      "COLABORADOR": 3
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 179,
+     "projetos": 96,
+     "teses": 24,
+     "docentes": 32,
+     "discentes": 81,
+     "egressos": 41,
+     "matriculados": 54,
+     "titulados": 24,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 29,
+      "COLABORADOR": 3
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 182,
+     "projetos": 99,
+     "teses": 22,
+     "docentes": 31,
+     "discentes": 74,
+     "egressos": 40,
+     "matriculados": 52,
+     "titulados": 21,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 29,
+      "COLABORADOR": 2
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 128,
+     "projetos": 85,
+     "teses": 19,
+     "docentes": 31,
+     "discentes": 83,
+     "egressos": 32,
+     "matriculados": 67,
+     "titulados": 16,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 29,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 78,
+     "projetos": 92,
+     "teses": 17,
+     "docentes": 31,
+     "discentes": 93,
+     "egressos": 36,
+     "matriculados": 75,
+     "titulados": 17,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 30,
+      "COLABORADOR": 1
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 29,
+     "discentes": 99,
+     "egressos": 0,
+     "matriculados": 80,
+     "titulados": 19,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 28,
+      "COLABORADOR": 1
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "MEDICINA I",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 207448,
+   "codigo": "25004018073P7",
+   "nome": "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS",
+   "anos": {
+    "2018": {
+     "conceito": "1",
+     "producoes": 118,
+     "projetos": 14,
+     "docentes": 16,
+     "discentes": 14,
+     "egressos": 1,
+     "matriculados": 14,
+     "titulados": 0,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 5
+     }
+    },
+    "2019": {
+     "conceito": "1",
+     "producoes": 151,
+     "projetos": 15,
+     "docentes": 17,
+     "discentes": 26,
+     "egressos": 1,
+     "matriculados": 25,
+     "titulados": 1,
+     "ingressantes": 12,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 5
+     }
+    },
+    "2020": {
+     "conceito": "1",
+     "producoes": 114,
+     "projetos": 16,
+     "teses": 12,
+     "docentes": 17,
+     "discentes": 49,
+     "egressos": 4,
+     "matriculados": 36,
+     "titulados": 12,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 5
+     }
+    },
+    "2021": {
+     "conceito": "1",
+     "producoes": 195,
+     "projetos": 26,
+     "teses": 13,
+     "docentes": 19,
+     "discentes": 46,
+     "egressos": 0,
+     "matriculados": 32,
+     "titulados": 13,
+     "ingressantes": 10,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 8
+     }
+    },
+    "2022": {
+     "conceito": "1",
+     "producoes": 115,
+     "projetos": 21,
+     "teses": 9,
+     "docentes": 15,
+     "discentes": 32,
+     "egressos": 6,
+     "matriculados": 20,
+     "titulados": 9,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 5
+     }
+    },
+    "2023": {
+     "conceito": "1",
+     "producoes": 62,
+     "projetos": 20,
+     "teses": 10,
+     "docentes": 15,
+     "discentes": 20,
+     "egressos": 1,
+     "matriculados": 8,
+     "titulados": 10,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 4
+     }
+    },
+    "2024": {
+     "conceito": "1",
+     "projetos": 20,
+     "teses": 8,
+     "docentes": 15,
+     "discentes": 8,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 8,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 4
+     }
+    },
+    "2025": {
+     "docentes": 13,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 4
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "ANTROPOLOGIA / ARQUEOLOGIA",
+   "em_rede": false,
+   "situacao": "EM DESATIVACAO"
+  },
+  {
+   "idPrograma": 207145,
+   "codigo": "25004018072P0",
+   "nome": "Ciência e Tecnologia Ambiental",
+   "anos": {
+    "2017": {
+     "conceito": "5",
+     "producoes": 82,
+     "projetos": 29,
+     "docentes": 13,
+     "discentes": 12,
+     "egressos": 0,
+     "matriculados": 12,
+     "titulados": 0,
+     "ingressantes": 12,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 10
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 113,
+     "projetos": 33,
+     "docentes": 13,
+     "discentes": 30,
+     "egressos": 0,
+     "matriculados": 30,
+     "titulados": 0,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 10
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 200,
+     "projetos": 48,
+     "teses": 14,
+     "docentes": 20,
+     "discentes": 44,
+     "egressos": 5,
+     "matriculados": 30,
+     "titulados": 14,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 17
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 198,
+     "projetos": 43,
+     "teses": 15,
+     "docentes": 20,
+     "discentes": 43,
+     "egressos": 19,
+     "matriculados": 27,
+     "titulados": 15,
+     "ingressantes": 13,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 17
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 237,
+     "projetos": 39,
+     "teses": 16,
+     "docentes": 20,
+     "discentes": 53,
+     "egressos": 17,
+     "matriculados": 39,
+     "titulados": 14,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 17
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 197,
+     "projetos": 39,
+     "teses": 15,
+     "docentes": 20,
+     "discentes": 60,
+     "egressos": 15,
+     "matriculados": 47,
+     "titulados": 13,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "COLABORADOR": 4,
+      "PERMANENTE": 16
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 181,
+     "projetos": 38,
+     "teses": 22,
+     "docentes": 24,
+     "discentes": 67,
+     "egressos": 20,
+     "matriculados": 44,
+     "titulados": 22,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "COLABORADOR": 4,
+      "PERMANENTE": 20
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 285,
+     "projetos": 41,
+     "teses": 14,
+     "docentes": 22,
+     "discentes": 66,
+     "egressos": 22,
+     "matriculados": 51,
+     "titulados": 14,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 4
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 22,
+     "discentes": 78,
+     "egressos": 0,
+     "matriculados": 60,
+     "titulados": 19,
+     "ingressantes": 43,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 4
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS AMBIENTAIS",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 203536,
+   "codigo": "25004018014P0",
+   "nome": "EDUCAÇÃO FÍSICA",
+   "anos": {
+    "2013": {
+     "conceito": "6",
+     "producoes": 269,
+     "projetos": 82,
+     "teses": 14,
+     "docentes": 12,
+     "discentes": 47,
+     "egressos": 0,
+     "matriculados": 34,
+     "titulados": 13,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2014": {
+     "conceito": "6",
+     "producoes": 250,
+     "projetos": 90,
+     "teses": 10,
+     "docentes": 12,
+     "discentes": 49,
+     "egressos": 0,
+     "matriculados": 42,
+     "titulados": 7,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2
+     }
+    },
+    "2015": {
+     "conceito": "6",
+     "producoes": 181,
+     "projetos": 88,
+     "teses": 13,
+     "docentes": 12,
+     "discentes": 67,
+     "egressos": 0,
+     "matriculados": 54,
+     "titulados": 13,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2
+     }
+    },
+    "2016": {
+     "conceito": "6",
+     "producoes": 151,
+     "projetos": 86,
+     "teses": 12,
+     "docentes": 14,
+     "discentes": 73,
+     "egressos": 0,
+     "matriculados": 60,
+     "titulados": 12,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 3
+     }
+    },
+    "2017": {
+     "conceito": "6",
+     "producoes": 248,
+     "projetos": 149,
+     "teses": 20,
+     "docentes": 13,
+     "discentes": 81,
+     "egressos": 19,
+     "matriculados": 63,
+     "titulados": 20,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 2
+     }
+    },
+    "2018": {
+     "conceito": "6",
+     "producoes": 297,
+     "projetos": 146,
+     "teses": 18,
+     "docentes": 15,
+     "discentes": 92,
+     "egressos": 22,
+     "matriculados": 72,
+     "titulados": 18,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2019": {
+     "conceito": "6",
+     "producoes": 161,
+     "projetos": 152,
+     "teses": 25,
+     "docentes": 15,
+     "discentes": 90,
+     "egressos": 34,
+     "matriculados": 64,
+     "titulados": 25,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2020": {
+     "conceito": "6",
+     "producoes": 98,
+     "projetos": 117,
+     "teses": 28,
+     "docentes": 15,
+     "discentes": 75,
+     "egressos": 71,
+     "matriculados": 55,
+     "titulados": 19,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2021": {
+     "conceito": "6",
+     "producoes": 255,
+     "projetos": 72,
+     "teses": 17,
+     "docentes": 14,
+     "discentes": 58,
+     "egressos": 42,
+     "matriculados": 40,
+     "titulados": 17,
+     "ingressantes": 7,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 2
+     }
+    },
+    "2022": {
+     "conceito": "6",
+     "producoes": 236,
+     "projetos": 66,
+     "teses": 12,
+     "docentes": 14,
+     "discentes": 71,
+     "egressos": 41,
+     "matriculados": 58,
+     "titulados": 12,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    },
+    "2023": {
+     "conceito": "6",
+     "producoes": 219,
+     "projetos": 71,
+     "teses": 13,
+     "docentes": 16,
+     "discentes": 84,
+     "egressos": 42,
+     "matriculados": 72,
+     "titulados": 13,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16
+     }
+    },
+    "2024": {
+     "conceito": "6",
+     "producoes": 233,
+     "projetos": 68,
+     "teses": 18,
+     "docentes": 17,
+     "discentes": 86,
+     "egressos": 45,
+     "matriculados": 68,
+     "titulados": 18,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "COLABORADOR": 1
+     }
+    },
+    "2025": {
+     "conceito": "6",
+     "docentes": 15,
+     "discentes": 93,
+     "egressos": 0,
+     "matriculados": 78,
+     "titulados": 14,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "EDUCAÇÃO FÍSICA, FISIOTERAPIA, FONOAUDIOLOGIA E TERAPIA OCUPACIONAL",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 207981,
+   "codigo": "33004129069P9",
+   "nome": "EDUCAÇÃO INCLUSIVA",
+   "anos": {
+    "2021": {
+     "conceito": "4",
+     "docentes": 8,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 8
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 18,
+     "docentes": 8,
+     "discentes": 8,
+     "egressos": 0,
+     "matriculados": 8,
+     "titulados": 0,
+     "ingressantes": 8,
+     "docentes_por_categoria": {
+      "PERMANENTE": 8
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 66,
+     "docentes": 8,
+     "discentes": 16,
+     "egressos": 0,
+     "matriculados": 16,
+     "titulados": 0,
+     "ingressantes": 8,
+     "docentes_por_categoria": {
+      "PERMANENTE": 8
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 88,
+     "teses": 7,
+     "docentes": 10,
+     "discentes": 31,
+     "egressos": 0,
+     "matriculados": 24,
+     "titulados": 7,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 15,
+     "discentes": 45,
+     "egressos": 0,
+     "matriculados": 35,
+     "titulados": 9,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 204020,
+   "codigo": "25004018015P7",
+   "nome": "ENFERMAGEM - FESP-UPE - UEPB",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 132,
+     "projetos": 24,
+     "teses": 6,
+     "docentes": 10,
+     "discentes": 31,
+     "egressos": 0,
+     "matriculados": 25,
+     "titulados": 6,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 1
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 137,
+     "projetos": 15,
+     "teses": 15,
+     "docentes": 10,
+     "discentes": 42,
+     "egressos": 0,
+     "matriculados": 26,
+     "titulados": 15,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 1
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 96,
+     "projetos": 16,
+     "teses": 14,
+     "docentes": 11,
+     "discentes": 54,
+     "egressos": 0,
+     "matriculados": 40,
+     "titulados": 14,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 1
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 69,
+     "projetos": 17,
+     "teses": 17,
+     "docentes": 11,
+     "discentes": 67,
+     "egressos": 0,
+     "matriculados": 50,
+     "titulados": 17,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 1
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 164,
+     "projetos": 18,
+     "teses": 21,
+     "docentes": 12,
+     "discentes": 80,
+     "egressos": 15,
+     "matriculados": 59,
+     "titulados": 17,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 126,
+     "projetos": 17,
+     "teses": 13,
+     "docentes": 12,
+     "discentes": 86,
+     "egressos": 11,
+     "matriculados": 73,
+     "titulados": 13,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 157,
+     "projetos": 16,
+     "teses": 29,
+     "docentes": 12,
+     "discentes": 98,
+     "egressos": 26,
+     "matriculados": 67,
+     "titulados": 29,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 96,
+     "projetos": 15,
+     "teses": 22,
+     "docentes": 11,
+     "discentes": 93,
+     "egressos": 55,
+     "matriculados": 69,
+     "titulados": 22,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 153,
+     "projetos": 19,
+     "teses": 16,
+     "docentes": 14,
+     "discentes": 100,
+     "egressos": 18,
+     "matriculados": 82,
+     "titulados": 16,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 152,
+     "projetos": 18,
+     "teses": 29,
+     "docentes": 13,
+     "discentes": 117,
+     "egressos": 23,
+     "matriculados": 87,
+     "titulados": 27,
+     "ingressantes": 35,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 174,
+     "projetos": 21,
+     "teses": 30,
+     "docentes": 16,
+     "discentes": 121,
+     "egressos": 47,
+     "matriculados": 86,
+     "titulados": 30,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 123,
+     "projetos": 19,
+     "teses": 32,
+     "docentes": 15,
+     "discentes": 114,
+     "egressos": 38,
+     "matriculados": 80,
+     "titulados": 32,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 20,
+     "discentes": 118,
+     "egressos": 0,
+     "matriculados": 80,
+     "titulados": 40,
+     "ingressantes": 40,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 1
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "ENFERMAGEM",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 202728,
+   "codigo": "25004018012P8",
+   "nome": "ENGENHARIA CIVIL",
+   "anos": {
+    "2013": {
+     "conceito": "5",
+     "producoes": 83,
+     "projetos": 40,
+     "teses": 11,
+     "docentes": 16,
+     "discentes": 47,
+     "egressos": 0,
+     "matriculados": 26,
+     "titulados": 11,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2014": {
+     "conceito": "5",
+     "producoes": 120,
+     "projetos": 42,
+     "teses": 11,
+     "docentes": 15,
+     "discentes": 48,
+     "egressos": 0,
+     "matriculados": 32,
+     "titulados": 11,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 4
+     }
+    },
+    "2015": {
+     "conceito": "5",
+     "producoes": 114,
+     "projetos": 43,
+     "teses": 16,
+     "docentes": 15,
+     "discentes": 61,
+     "egressos": 0,
+     "matriculados": 40,
+     "titulados": 16,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "COLABORADOR": 5,
+      "PERMANENTE": 10
+     }
+    },
+    "2016": {
+     "conceito": "5",
+     "producoes": 146,
+     "projetos": 43,
+     "teses": 13,
+     "docentes": 14,
+     "discentes": 70,
+     "egressos": 0,
+     "matriculados": 52,
+     "titulados": 13,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 3,
+      "VISITANTE": 1
+     }
+    },
+    "2017": {
+     "conceito": "5",
+     "producoes": 214,
+     "projetos": 38,
+     "teses": 21,
+     "docentes": 15,
+     "discentes": 76,
+     "egressos": 11,
+     "matriculados": 48,
+     "titulados": 21,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "VISITANTE": 2,
+      "COLABORADOR": 2
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 204,
+     "projetos": 39,
+     "teses": 26,
+     "docentes": 14,
+     "discentes": 76,
+     "egressos": 26,
+     "matriculados": 45,
+     "titulados": 26,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "VISITANTE": 1,
+      "COLABORADOR": 2
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 222,
+     "projetos": 44,
+     "teses": 21,
+     "docentes": 12,
+     "discentes": 64,
+     "egressos": 47,
+     "matriculados": 42,
+     "titulados": 21,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 175,
+     "projetos": 38,
+     "teses": 23,
+     "docentes": 12,
+     "discentes": 65,
+     "egressos": 68,
+     "matriculados": 39,
+     "titulados": 23,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 220,
+     "projetos": 41,
+     "teses": 8,
+     "docentes": 14,
+     "discentes": 66,
+     "egressos": 57,
+     "matriculados": 57,
+     "titulados": 8,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 3
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 222,
+     "projetos": 38,
+     "teses": 23,
+     "docentes": 13,
+     "discentes": 84,
+     "egressos": 56,
+     "matriculados": 55,
+     "titulados": 23,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 3
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 258,
+     "projetos": 49,
+     "teses": 18,
+     "docentes": 19,
+     "discentes": 74,
+     "egressos": 52,
+     "matriculados": 49,
+     "titulados": 18,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "COLABORADOR": 4,
+      "PERMANENTE": 15
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 268,
+     "projetos": 57,
+     "teses": 19,
+     "docentes": 18,
+     "discentes": 90,
+     "egressos": 58,
+     "matriculados": 58,
+     "titulados": 19,
+     "ingressantes": 41,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 15
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 22,
+     "discentes": 92,
+     "egressos": 0,
+     "matriculados": 66,
+     "titulados": 16,
+     "ingressantes": 43,
+     "docentes_por_categoria": {
+      "COLABORADOR": 5,
+      "PERMANENTE": 17
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "ENGENHARIAS I",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 202675,
+   "codigo": "25004018011P1",
+   "nome": "ENGENHARIA DA COMPUTAÇÃO",
+   "anos": {
+    "2013": {
+     "conceito": "5",
+     "producoes": 178,
+     "projetos": 94,
+     "teses": 15,
+     "docentes": 18,
+     "discentes": 56,
+     "egressos": 0,
+     "matriculados": 38,
+     "titulados": 15,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 8
+     }
+    },
+    "2014": {
+     "conceito": "5",
+     "producoes": 116,
+     "projetos": 97,
+     "teses": 19,
+     "docentes": 18,
+     "discentes": 64,
+     "egressos": 0,
+     "matriculados": 40,
+     "titulados": 19,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 8,
+      "VISITANTE": 1
+     }
+    },
+    "2015": {
+     "conceito": "5",
+     "producoes": 124,
+     "projetos": 88,
+     "teses": 13,
+     "docentes": 19,
+     "discentes": 71,
+     "egressos": 0,
+     "matriculados": 56,
+     "titulados": 13,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 6,
+      "VISITANTE": 2
+     }
+    },
+    "2016": {
+     "conceito": "5",
+     "producoes": 138,
+     "projetos": 77,
+     "teses": 24,
+     "docentes": 17,
+     "discentes": 90,
+     "egressos": 0,
+     "matriculados": 61,
+     "titulados": 24,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 5
+     }
+    },
+    "2017": {
+     "conceito": "5",
+     "producoes": 137,
+     "projetos": 104,
+     "teses": 24,
+     "docentes": 20,
+     "discentes": 86,
+     "egressos": 5,
+     "matriculados": 53,
+     "titulados": 24,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 5
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 204,
+     "projetos": 97,
+     "teses": 20,
+     "docentes": 17,
+     "discentes": 80,
+     "egressos": 9,
+     "matriculados": 49,
+     "titulados": 20,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 3
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 190,
+     "projetos": 110,
+     "teses": 17,
+     "docentes": 19,
+     "discentes": 101,
+     "egressos": 23,
+     "matriculados": 79,
+     "titulados": 17,
+     "ingressantes": 56,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 5
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 250,
+     "projetos": 111,
+     "teses": 19,
+     "docentes": 20,
+     "discentes": 127,
+     "egressos": 31,
+     "matriculados": 100,
+     "titulados": 19,
+     "ingressantes": 51,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 5
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 270,
+     "projetos": 134,
+     "teses": 17,
+     "docentes": 22,
+     "discentes": 151,
+     "egressos": 32,
+     "matriculados": 121,
+     "titulados": 17,
+     "ingressantes": 56,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 7
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 307,
+     "projetos": 121,
+     "teses": 19,
+     "docentes": 24,
+     "discentes": 167,
+     "egressos": 36,
+     "matriculados": 140,
+     "titulados": 18,
+     "ingressantes": 50,
+     "docentes_por_categoria": {
+      "COLABORADOR": 8,
+      "PERMANENTE": 16
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 303,
+     "projetos": 118,
+     "teses": 34,
+     "docentes": 28,
+     "discentes": 205,
+     "egressos": 34,
+     "matriculados": 161,
+     "titulados": 34,
+     "ingressantes": 71,
+     "docentes_por_categoria": {
+      "COLABORADOR": 11,
+      "PERMANENTE": 17
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 302,
+     "projetos": 195,
+     "teses": 42,
+     "docentes": 27,
+     "discentes": 253,
+     "egressos": 37,
+     "matriculados": 205,
+     "titulados": 42,
+     "ingressantes": 110,
+     "docentes_por_categoria": {
+      "COLABORADOR": 7,
+      "PERMANENTE": 20
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 33,
+     "discentes": 307,
+     "egressos": 0,
+     "matriculados": 261,
+     "titulados": 35,
+     "ingressantes": 114,
+     "docentes_por_categoria": {
+      "COLABORADOR": 10,
+      "PERMANENTE": 23
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "COMPUTAÇÃO",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 204913,
+   "codigo": "25003011033P9",
+   "nome": "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA",
+   "anos": {
+    "2013": {
+     "conceito": "6"
+    },
+    "2014": {
+     "conceito": "6"
+    },
+    "2015": {
+     "conceito": "6"
+    },
+    "2016": {
+     "conceito": "6"
+    },
+    "2017": {
+     "conceito": "6"
+    },
+    "2018": {
+     "conceito": "6"
+    },
+    "2019": {
+     "conceito": "6"
+    },
+    "2020": {
+     "conceito": "6",
+     "docentes": 1,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 1
+     }
+    },
+    "2021": {
+     "conceito": "6",
+     "docentes": 3,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 3
+     }
+    },
+    "2022": {
+     "conceito": "6",
+     "docentes": 3,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 3
+     }
+    },
+    "2023": {
+     "conceito": "6",
+     "docentes": 3,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 3
+     }
+    },
+    "2024": {
+     "conceito": "6",
+     "docentes": 4,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "COLABORADOR": 1,
+      "PERMANENTE": 3
+     }
+    },
+    "2025": {
+     "conceito": "6",
+     "docentes": 4,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 4
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "BIODIVERSIDADE",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 205530,
+   "codigo": "25004018019P2",
+   "nome": "Educação",
+   "anos": {
+    "2014": {
+     "conceito": "4",
+     "producoes": 103,
+     "projetos": 21,
+     "docentes": 12,
+     "discentes": 20,
+     "egressos": 0,
+     "matriculados": 20,
+     "titulados": 0,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 228,
+     "projetos": 19,
+     "docentes": 15,
+     "discentes": 45,
+     "egressos": 0,
+     "matriculados": 45,
+     "titulados": 0,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 3
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 182,
+     "projetos": 21,
+     "teses": 17,
+     "docentes": 14,
+     "discentes": 69,
+     "egressos": 0,
+     "matriculados": 50,
+     "titulados": 17,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 207,
+     "projetos": 18,
+     "teses": 22,
+     "docentes": 16,
+     "discentes": 98,
+     "egressos": 36,
+     "matriculados": 74,
+     "titulados": 22,
+     "ingressantes": 49,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 205,
+     "projetos": 22,
+     "teses": 23,
+     "docentes": 16,
+     "discentes": 95,
+     "egressos": 54,
+     "matriculados": 72,
+     "titulados": 23,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 204,
+     "projetos": 29,
+     "teses": 48,
+     "docentes": 16,
+     "discentes": 94,
+     "egressos": 107,
+     "matriculados": 42,
+     "titulados": 48,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 190,
+     "projetos": 41,
+     "teses": 13,
+     "docentes": 17,
+     "discentes": 42,
+     "egressos": 123,
+     "matriculados": 27,
+     "titulados": 13,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 2
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 269,
+     "projetos": 43,
+     "teses": 20,
+     "docentes": 17,
+     "discentes": 57,
+     "egressos": 91,
+     "matriculados": 36,
+     "titulados": 19,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "COLABORADOR": 1
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 229,
+     "projetos": 51,
+     "teses": 8,
+     "docentes": 21,
+     "discentes": 66,
+     "egressos": 45,
+     "matriculados": 55,
+     "titulados": 8,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 198,
+     "projetos": 49,
+     "teses": 27,
+     "docentes": 21,
+     "discentes": 88,
+     "egressos": 52,
+     "matriculados": 60,
+     "titulados": 27,
+     "ingressantes": 33,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 334,
+     "projetos": 45,
+     "teses": 25,
+     "docentes": 20,
+     "discentes": 105,
+     "egressos": 60,
+     "matriculados": 79,
+     "titulados": 25,
+     "ingressantes": 48,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 29,
+     "discentes": 139,
+     "egressos": 0,
+     "matriculados": 107,
+     "titulados": 32,
+     "ingressantes": 61,
+     "docentes_por_categoria": {
+      "PERMANENTE": 29
+     }
+    }
+   },
+   "grau": "Mestrado Profissional/Doutorado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "EDUCAÇÃO",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 204353,
+   "codigo": "25004018018P6",
+   "nome": "Engenharia de Sistemas",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 101,
+     "projetos": 46,
+     "teses": 9,
+     "docentes": 18,
+     "discentes": 44,
+     "egressos": 0,
+     "matriculados": 33,
+     "titulados": 10,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "COLABORADOR": 7,
+      "PERMANENTE": 11
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 98,
+     "projetos": 45,
+     "teses": 14,
+     "docentes": 19,
+     "discentes": 56,
+     "egressos": 0,
+     "matriculados": 35,
+     "titulados": 14,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "COLABORADOR": 8,
+      "PERMANENTE": 11
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 145,
+     "projetos": 50,
+     "teses": 14,
+     "docentes": 20,
+     "discentes": 58,
+     "egressos": 0,
+     "matriculados": 42,
+     "titulados": 14,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "COLABORADOR": 4
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 109,
+     "projetos": 67,
+     "teses": 14,
+     "docentes": 20,
+     "discentes": 66,
+     "egressos": 0,
+     "matriculados": 43,
+     "titulados": 14,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17,
+      "COLABORADOR": 3
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 143,
+     "projetos": 83,
+     "teses": 19,
+     "docentes": 20,
+     "discentes": 69,
+     "egressos": 19,
+     "matriculados": 43,
+     "titulados": 19,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 2
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 114,
+     "projetos": 87,
+     "teses": 15,
+     "docentes": 18,
+     "discentes": 65,
+     "egressos": 18,
+     "matriculados": 40,
+     "titulados": 15,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 4
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 124,
+     "projetos": 88,
+     "teses": 16,
+     "docentes": 18,
+     "discentes": 63,
+     "egressos": 19,
+     "matriculados": 38,
+     "titulados": 16,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 4
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 145,
+     "projetos": 79,
+     "teses": 9,
+     "docentes": 17,
+     "discentes": 57,
+     "egressos": 47,
+     "matriculados": 42,
+     "titulados": 9,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 2
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 193,
+     "projetos": 89,
+     "teses": 12,
+     "docentes": 24,
+     "discentes": 62,
+     "egressos": 11,
+     "matriculados": 39,
+     "titulados": 12,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 4
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 177,
+     "projetos": 84,
+     "teses": 18,
+     "docentes": 24,
+     "discentes": 53,
+     "egressos": 12,
+     "matriculados": 30,
+     "titulados": 18,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 4
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 166,
+     "projetos": 57,
+     "teses": 9,
+     "docentes": 23,
+     "discentes": 48,
+     "egressos": 14,
+     "matriculados": 34,
+     "titulados": 9,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 148,
+     "projetos": 38,
+     "teses": 10,
+     "docentes": 23,
+     "discentes": 86,
+     "egressos": 12,
+     "matriculados": 65,
+     "titulados": 10,
+     "ingressantes": 52,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 3
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 31,
+     "discentes": 122,
+     "egressos": 0,
+     "matriculados": 99,
+     "titulados": 15,
+     "ingressantes": 59,
+     "docentes_por_categoria": {
+      "PERMANENTE": 25,
+      "COLABORADOR": 6
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "ENGENHARIAS IV",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 205437,
+   "codigo": "31001017155P1",
+   "nome": "Ensino de História",
+   "anos": {
+    "2014": {
+     "conceito": "5"
+    },
+    "2015": {
+     "conceito": "5"
+    },
+    "2016": {
+     "conceito": "5"
+    },
+    "2017": {
+     "conceito": "5"
+    },
+    "2018": {
+     "conceito": "5"
+    },
+    "2019": {
+     "conceito": "5"
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 80,
+     "docentes": 9,
+     "discentes": 20,
+     "egressos": 0,
+     "matriculados": 19,
+     "titulados": 0,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 71,
+     "docentes": 9,
+     "discentes": 18,
+     "egressos": 0,
+     "matriculados": 18,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 123,
+     "teses": 12,
+     "docentes": 10,
+     "discentes": 38,
+     "egressos": 0,
+     "matriculados": 19,
+     "titulados": 12,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 155,
+     "docentes": 10,
+     "discentes": 34,
+     "egressos": 5,
+     "matriculados": 33,
+     "titulados": 0,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 225,
+     "teses": 13,
+     "docentes": 12,
+     "discentes": 49,
+     "egressos": 4,
+     "matriculados": 36,
+     "titulados": 13,
+     "ingressantes": 16,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 12,
+     "discentes": 54,
+     "egressos": 0,
+     "matriculados": 40,
+     "titulados": 13,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    }
+   },
+   "grau": "Mestrado Profissional/Doutorado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 206364,
+   "codigo": "25004018070P8",
+   "nome": "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES",
+   "anos": {
+    "2015": {
+     "conceito": "4",
+     "projetos": 14,
+     "docentes": 15,
+     "discentes": 26,
+     "egressos": 0,
+     "matriculados": 25,
+     "titulados": 0,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 3
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "projetos": 15,
+     "docentes": 20,
+     "discentes": 48,
+     "egressos": 0,
+     "matriculados": 46,
+     "titulados": 1,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17,
+      "COLABORADOR": 3
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 152,
+     "projetos": 59,
+     "teses": 15,
+     "docentes": 21,
+     "discentes": 70,
+     "egressos": 7,
+     "matriculados": 50,
+     "titulados": 19,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 3
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 201,
+     "projetos": 98,
+     "teses": 29,
+     "docentes": 23,
+     "discentes": 84,
+     "egressos": 14,
+     "matriculados": 49,
+     "titulados": 34,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 4
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 298,
+     "projetos": 115,
+     "teses": 23,
+     "docentes": 21,
+     "discentes": 79,
+     "egressos": 29,
+     "matriculados": 52,
+     "titulados": 25,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 2
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 366,
+     "projetos": 109,
+     "teses": 19,
+     "docentes": 21,
+     "discentes": 78,
+     "egressos": 46,
+     "matriculados": 56,
+     "titulados": 20,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 6
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 194,
+     "projetos": 85,
+     "teses": 26,
+     "docentes": 21,
+     "discentes": 89,
+     "egressos": 32,
+     "matriculados": 60,
+     "titulados": 27,
+     "ingressantes": 33,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17,
+      "COLABORADOR": 4
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 165,
+     "projetos": 72,
+     "teses": 31,
+     "docentes": 25,
+     "discentes": 83,
+     "egressos": 22,
+     "matriculados": 52,
+     "titulados": 31,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 5
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 174,
+     "projetos": 67,
+     "teses": 30,
+     "docentes": 22,
+     "discentes": 78,
+     "egressos": 18,
+     "matriculados": 41,
+     "titulados": 33,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 161,
+     "projetos": 71,
+     "teses": 20,
+     "docentes": 20,
+     "discentes": 91,
+     "egressos": 30,
+     "matriculados": 71,
+     "titulados": 20,
+     "ingressantes": 50,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 2
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 19,
+     "discentes": 105,
+     "egressos": 0,
+     "matriculados": 85,
+     "titulados": 20,
+     "ingressantes": 35,
+     "docentes_por_categoria": {
+      "COLABORADOR": 1,
+      "PERMANENTE": 18
+     }
+    }
+   },
+   "grau": "Mestrado Profissional/Doutorado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "EDUCAÇÃO",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 202672,
+   "codigo": "25004018010P5",
+   "nome": "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 192,
+     "projetos": 38,
+     "teses": 9,
+     "docentes": 19,
+     "discentes": 56,
+     "egressos": 0,
+     "matriculados": 46,
+     "titulados": 9,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 5
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 161,
+     "projetos": 47,
+     "teses": 17,
+     "docentes": 19,
+     "discentes": 66,
+     "egressos": 0,
+     "matriculados": 49,
+     "titulados": 17,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 6
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 162,
+     "projetos": 47,
+     "teses": 28,
+     "docentes": 19,
+     "discentes": 67,
+     "egressos": 0,
+     "matriculados": 36,
+     "titulados": 28,
+     "ingressantes": 18,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 6
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 150,
+     "projetos": 54,
+     "teses": 18,
+     "docentes": 17,
+     "discentes": 62,
+     "egressos": 0,
+     "matriculados": 42,
+     "titulados": 18,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 4
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 297,
+     "projetos": 52,
+     "teses": 16,
+     "docentes": 17,
+     "discentes": 63,
+     "egressos": 40,
+     "matriculados": 43,
+     "titulados": 16,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 4
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 237,
+     "projetos": 39,
+     "teses": 22,
+     "docentes": 13,
+     "discentes": 62,
+     "egressos": 46,
+     "matriculados": 40,
+     "titulados": 22,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 3
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 206,
+     "projetos": 56,
+     "teses": 21,
+     "docentes": 19,
+     "discentes": 61,
+     "egressos": 42,
+     "matriculados": 40,
+     "titulados": 21,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17,
+      "COLABORADOR": 2
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 278,
+     "projetos": 32,
+     "teses": 16,
+     "docentes": 12,
+     "discentes": 64,
+     "egressos": 91,
+     "matriculados": 45,
+     "titulados": 16,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 290,
+     "projetos": 28,
+     "teses": 15,
+     "docentes": 12,
+     "discentes": 72,
+     "egressos": 19,
+     "matriculados": 54,
+     "titulados": 15,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 159,
+     "projetos": 27,
+     "teses": 19,
+     "docentes": 13,
+     "discentes": 78,
+     "egressos": 7,
+     "matriculados": 56,
+     "titulados": 19,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "VISITANTE": 1
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 202,
+     "projetos": 25,
+     "teses": 25,
+     "docentes": 15,
+     "discentes": 76,
+     "egressos": 13,
+     "matriculados": 51,
+     "titulados": 25,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "VISITANTE": 1,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 172,
+     "projetos": 32,
+     "teses": 14,
+     "docentes": 14,
+     "discentes": 76,
+     "egressos": 24,
+     "matriculados": 61,
+     "titulados": 14,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 2
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 14,
+     "discentes": 79,
+     "egressos": 0,
+     "matriculados": 55,
+     "titulados": 16,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "ADMINISTRAÇÃO PÚBLICA E DE EMPRESAS, CIÊNCIAS CONTÁBEIS E TURISMO",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 52229,
+   "codigo": "25004018008P0",
+   "nome": "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA",
+   "anos": {
+    "2013": {
+     "conceito": "5",
+     "producoes": 233,
+     "projetos": 47,
+     "teses": 17,
+     "docentes": 12,
+     "discentes": 38,
+     "egressos": 0,
+     "matriculados": 21,
+     "titulados": 17,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2014": {
+     "conceito": "5",
+     "producoes": 180,
+     "projetos": 48,
+     "teses": 10,
+     "docentes": 12,
+     "discentes": 37,
+     "egressos": 0,
+     "matriculados": 26,
+     "titulados": 10,
+     "ingressantes": 16,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2015": {
+     "conceito": "5",
+     "producoes": 110,
+     "projetos": 54,
+     "teses": 9,
+     "docentes": 15,
+     "discentes": 40,
+     "egressos": 0,
+     "matriculados": 31,
+     "titulados": 9,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2016": {
+     "conceito": "5",
+     "producoes": 137,
+     "projetos": 62,
+     "teses": 15,
+     "docentes": 17,
+     "discentes": 38,
+     "egressos": 0,
+     "matriculados": 22,
+     "titulados": 15,
+     "ingressantes": 8,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 2
+     }
+    },
+    "2017": {
+     "conceito": "5",
+     "producoes": 126,
+     "projetos": 56,
+     "teses": 11,
+     "docentes": 17,
+     "discentes": 34,
+     "egressos": 27,
+     "matriculados": 18,
+     "titulados": 11,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 104,
+     "projetos": 57,
+     "teses": 5,
+     "docentes": 16,
+     "discentes": 40,
+     "egressos": 21,
+     "matriculados": 32,
+     "titulados": 5,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 1
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 116,
+     "projetos": 74,
+     "teses": 11,
+     "docentes": 15,
+     "discentes": 51,
+     "egressos": 34,
+     "matriculados": 37,
+     "titulados": 11,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 131,
+     "projetos": 71,
+     "teses": 21,
+     "docentes": 15,
+     "discentes": 51,
+     "egressos": 68,
+     "matriculados": 29,
+     "titulados": 21,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 149,
+     "projetos": 33,
+     "teses": 15,
+     "docentes": 16,
+     "discentes": 62,
+     "egressos": 46,
+     "matriculados": 50,
+     "titulados": 15,
+     "ingressantes": 35,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 81,
+     "projetos": 31,
+     "teses": 14,
+     "docentes": 16,
+     "discentes": 62,
+     "egressos": 48,
+     "matriculados": 46,
+     "titulados": 14,
+     "ingressantes": 13,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 61,
+     "projetos": 31,
+     "teses": 14,
+     "docentes": 16,
+     "discentes": 64,
+     "egressos": 44,
+     "matriculados": 49,
+     "titulados": 14,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 136,
+     "projetos": 34,
+     "teses": 11,
+     "docentes": 15,
+     "discentes": 66,
+     "egressos": 46,
+     "matriculados": 55,
+     "titulados": 11,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 15,
+     "discentes": 68,
+     "egressos": 0,
+     "matriculados": 48,
+     "titulados": 17,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "INTERDISCIPLINAR",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 205242,
+   "codigo": "23001011069P5",
+   "nome": "LETRAS",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 9,
+     "docentes": 8,
+     "discentes": 20,
+     "egressos": 0,
+     "matriculados": 20,
+     "titulados": 0,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 8
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 10,
+     "docentes": 15,
+     "discentes": 39,
+     "egressos": 0,
+     "matriculados": 37,
+     "titulados": 0,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 3
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 35,
+     "teses": 18,
+     "docentes": 15,
+     "discentes": 67,
+     "egressos": 0,
+     "matriculados": 48,
+     "titulados": 18,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 2
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 65,
+     "teses": 25,
+     "docentes": 20,
+     "discentes": 61,
+     "egressos": 0,
+     "matriculados": 36,
+     "titulados": 25,
+     "ingressantes": 14,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 5
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 98,
+     "teses": 3,
+     "docentes": 26,
+     "discentes": 63,
+     "egressos": 0,
+     "matriculados": 59,
+     "titulados": 3,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 18,
+      "COLABORADOR": 8
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 216,
+     "teses": 26,
+     "docentes": 29,
+     "discentes": 91,
+     "egressos": 0,
+     "matriculados": 60,
+     "titulados": 26,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 9
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 231,
+     "teses": 26,
+     "docentes": 29,
+     "discentes": 89,
+     "egressos": 9,
+     "matriculados": 63,
+     "titulados": 26,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 10
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 162,
+     "teses": 31,
+     "docentes": 26,
+     "discentes": 65,
+     "egressos": 12,
+     "matriculados": 34,
+     "titulados": 31,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 11
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 210,
+     "teses": 22,
+     "docentes": 27,
+     "discentes": 62,
+     "egressos": 20,
+     "matriculados": 40,
+     "titulados": 22,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 21,
+      "COLABORADOR": 6
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 89,
+     "teses": 2,
+     "docentes": 28,
+     "discentes": 68,
+     "egressos": 4,
+     "matriculados": 64,
+     "titulados": 2,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 22,
+      "COLABORADOR": 6
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 95,
+     "teses": 20,
+     "docentes": 33,
+     "discentes": 87,
+     "egressos": 5,
+     "matriculados": 65,
+     "titulados": 20,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 26,
+      "COLABORADOR": 7
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 101,
+     "teses": 24,
+     "docentes": 39,
+     "discentes": 91,
+     "egressos": 10,
+     "matriculados": 63,
+     "titulados": 24,
+     "ingressantes": 32,
+     "docentes_por_categoria": {
+      "PERMANENTE": 32,
+      "COLABORADOR": 7
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 44,
+     "discentes": 107,
+     "egressos": 0,
+     "matriculados": 83,
+     "titulados": 20,
+     "ingressantes": 49,
+     "docentes_por_categoria": {
+      "PERMANENTE": 36,
+      "COLABORADOR": 8
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 328,
+   "codigo": "25004018006P8",
+   "nome": "ODONTOLOGIA",
+   "anos": {
+    "2013": {
+     "conceito": "5",
+     "producoes": 148,
+     "projetos": 106,
+     "teses": 41,
+     "docentes": 20,
+     "discentes": 104,
+     "egressos": 0,
+     "matriculados": 63,
+     "titulados": 39,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "VISITANTE": 1,
+      "COLABORADOR": 4
+     }
+    },
+    "2014": {
+     "conceito": "5",
+     "producoes": 125,
+     "projetos": 45,
+     "teses": 14,
+     "docentes": 18,
+     "discentes": 85,
+     "egressos": 0,
+     "matriculados": 72,
+     "titulados": 11,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "VISITANTE": 1,
+      "COLABORADOR": 2
+     }
+    },
+    "2015": {
+     "conceito": "5",
+     "producoes": 119,
+     "projetos": 48,
+     "teses": 27,
+     "docentes": 19,
+     "discentes": 102,
+     "egressos": 0,
+     "matriculados": 68,
+     "titulados": 26,
+     "ingressantes": 30,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "VISITANTE": 1,
+      "COLABORADOR": 2
+     }
+    },
+    "2016": {
+     "conceito": "5",
+     "producoes": 77,
+     "projetos": 44,
+     "teses": 12,
+     "docentes": 19,
+     "discentes": 90,
+     "egressos": 0,
+     "matriculados": 81,
+     "titulados": 9,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "VISITANTE": 1,
+      "COLABORADOR": 5
+     }
+    },
+    "2017": {
+     "conceito": "5",
+     "producoes": 107,
+     "projetos": 103,
+     "teses": 27,
+     "docentes": 19,
+     "discentes": 111,
+     "egressos": 15,
+     "matriculados": 94,
+     "titulados": 27,
+     "ingressantes": 43,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 5
+     }
+    },
+    "2018": {
+     "conceito": "5",
+     "producoes": 229,
+     "projetos": 112,
+     "teses": 27,
+     "docentes": 18,
+     "discentes": 116,
+     "egressos": 19,
+     "matriculados": 90,
+     "titulados": 27,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 3
+     }
+    },
+    "2019": {
+     "conceito": "5",
+     "producoes": 217,
+     "projetos": 107,
+     "teses": 25,
+     "docentes": 18,
+     "discentes": 106,
+     "egressos": 32,
+     "matriculados": 86,
+     "titulados": 25,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 3
+     }
+    },
+    "2020": {
+     "conceito": "5",
+     "producoes": 159,
+     "projetos": 141,
+     "teses": 17,
+     "docentes": 18,
+     "discentes": 100,
+     "egressos": 57,
+     "matriculados": 80,
+     "titulados": 17,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 3
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 202,
+     "projetos": 35,
+     "teses": 35,
+     "docentes": 20,
+     "discentes": 103,
+     "egressos": 70,
+     "matriculados": 71,
+     "titulados": 35,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15,
+      "COLABORADOR": 5
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 196,
+     "projetos": 36,
+     "teses": 21,
+     "docentes": 20,
+     "discentes": 95,
+     "egressos": 49,
+     "matriculados": 79,
+     "titulados": 19,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17,
+      "COLABORADOR": 3
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 301,
+     "projetos": 38,
+     "teses": 11,
+     "docentes": 23,
+     "discentes": 100,
+     "egressos": 46,
+     "matriculados": 84,
+     "titulados": 11,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20,
+      "COLABORADOR": 3
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 298,
+     "projetos": 38,
+     "teses": 27,
+     "docentes": 22,
+     "discentes": 103,
+     "egressos": 64,
+     "matriculados": 77,
+     "titulados": 27,
+     "ingressantes": 28,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 3
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 28,
+     "discentes": 99,
+     "egressos": 0,
+     "matriculados": 79,
+     "titulados": 24,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "PERMANENTE": 25,
+      "COLABORADOR": 3
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "ODONTOLOGIA",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 204162,
+   "codigo": "25004018016P3",
+   "nome": "PERÍCIAS FORENSES",
+   "anos": {
+    "2013": {
+     "conceito": "4",
+     "producoes": 103,
+     "projetos": 15,
+     "teses": 14,
+     "docentes": 13,
+     "discentes": 36,
+     "egressos": 0,
+     "matriculados": 22,
+     "titulados": 14,
+     "ingressantes": 11,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13
+     }
+    },
+    "2014": {
+     "conceito": "4",
+     "producoes": 115,
+     "projetos": 26,
+     "teses": 12,
+     "docentes": 13,
+     "discentes": 31,
+     "egressos": 0,
+     "matriculados": 15,
+     "titulados": 12,
+     "ingressantes": 9,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13
+     }
+    },
+    "2015": {
+     "conceito": "4",
+     "producoes": 101,
+     "projetos": 23,
+     "teses": 6,
+     "docentes": 17,
+     "discentes": 27,
+     "egressos": 0,
+     "matriculados": 21,
+     "titulados": 6,
+     "ingressantes": 12,
+     "docentes_por_categoria": {
+      "PERMANENTE": 17
+     }
+    },
+    "2016": {
+     "conceito": "4",
+     "producoes": 80,
+     "projetos": 20,
+     "teses": 6,
+     "docentes": 20,
+     "discentes": 41,
+     "egressos": 0,
+     "matriculados": 35,
+     "titulados": 6,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 19,
+      "COLABORADOR": 1
+     }
+    },
+    "2017": {
+     "conceito": "4",
+     "producoes": 181,
+     "projetos": 30,
+     "teses": 13,
+     "docentes": 20,
+     "discentes": 36,
+     "egressos": 15,
+     "matriculados": 22,
+     "titulados": 13,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 17
+     }
+    },
+    "2018": {
+     "conceito": "4",
+     "producoes": 179,
+     "projetos": 60,
+     "teses": 20,
+     "docentes": 20,
+     "discentes": 53,
+     "egressos": 21,
+     "matriculados": 33,
+     "titulados": 20,
+     "ingressantes": 31,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 17
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "producoes": 137,
+     "projetos": 84,
+     "teses": 3,
+     "docentes": 18,
+     "discentes": 50,
+     "egressos": 16,
+     "matriculados": 45,
+     "titulados": 3,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 15
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "producoes": 207,
+     "projetos": 107,
+     "teses": 27,
+     "docentes": 18,
+     "discentes": 64,
+     "egressos": 52,
+     "matriculados": 36,
+     "titulados": 27,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 15
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "producoes": 192,
+     "projetos": 86,
+     "teses": 14,
+     "docentes": 18,
+     "discentes": 76,
+     "egressos": 26,
+     "matriculados": 62,
+     "titulados": 14,
+     "ingressantes": 41,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 15
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 141,
+     "projetos": 70,
+     "teses": 21,
+     "docentes": 18,
+     "discentes": 83,
+     "egressos": 8,
+     "matriculados": 58,
+     "titulados": 21,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 15
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 14,
+     "projetos": 31,
+     "teses": 26,
+     "docentes": 17,
+     "discentes": 80,
+     "egressos": 8,
+     "matriculados": 53,
+     "titulados": 26,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "COLABORADOR": 3,
+      "PERMANENTE": 14
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 122,
+     "projetos": 27,
+     "teses": 18,
+     "docentes": 18,
+     "discentes": 92,
+     "egressos": 21,
+     "matriculados": 78,
+     "titulados": 18,
+     "ingressantes": 44,
+     "docentes_por_categoria": {
+      "COLABORADOR": 2,
+      "PERMANENTE": 16
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 18,
+     "discentes": 88,
+     "egressos": 0,
+     "matriculados": 83,
+     "titulados": 3,
+     "ingressantes": 9,
+     "docentes_por_categoria": {
+      "COLABORADOR": 2,
+      "PERMANENTE": 16
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "INTERDISCIPLINAR",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 206611,
+   "codigo": "33004137068P8",
+   "nome": "PROEF - Educação Física em Rede Nacional",
+   "anos": {
+    "2018": {
+     "conceito": "4",
+     "docentes": 7,
+     "discentes": 10,
+     "egressos": 0,
+     "matriculados": 10,
+     "titulados": 0,
+     "ingressantes": 10,
+     "docentes_por_categoria": {
+      "PERMANENTE": 7
+     }
+    },
+    "2019": {
+     "conceito": "4",
+     "docentes": 7,
+     "discentes": 10,
+     "egressos": 0,
+     "matriculados": 10,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 7
+     }
+    },
+    "2020": {
+     "conceito": "4",
+     "docentes": 7,
+     "discentes": 10,
+     "egressos": 1,
+     "matriculados": 0,
+     "titulados": 10,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 7
+     }
+    },
+    "2021": {
+     "conceito": "4",
+     "docentes": 7,
+     "discentes": 13,
+     "egressos": 7,
+     "matriculados": 13,
+     "titulados": 0,
+     "ingressantes": 13,
+     "docentes_por_categoria": {
+      "PERMANENTE": 7
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "docentes": 10,
+     "discentes": 30,
+     "egressos": 2,
+     "matriculados": 30,
+     "titulados": 0,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 120,
+     "teses": 10,
+     "docentes": 10,
+     "discentes": 43,
+     "egressos": 8,
+     "matriculados": 33,
+     "titulados": 10,
+     "ingressantes": 16,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 1
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 134,
+     "teses": 14,
+     "docentes": 12,
+     "discentes": 54,
+     "egressos": 10,
+     "matriculados": 39,
+     "titulados": 15,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 12,
+     "discentes": 62,
+     "egressos": 0,
+     "matriculados": 43,
+     "titulados": 17,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 207231,
+   "codigo": "32001010175P5",
+   "nome": "PROFBIO ENSINO DE BIOLOGIA EM REDE NACIONAL",
+   "anos": {
+    "2017": {
+     "conceito": "5"
+    },
+    "2018": {
+     "conceito": "5"
+    },
+    "2019": {
+     "conceito": "5"
+    },
+    "2020": {
+     "conceito": "5"
+    },
+    "2021": {
+     "conceito": "5"
+    },
+    "2022": {
+     "conceito": "5"
+    },
+    "2023": {
+     "conceito": "5"
+    },
+    "2024": {
+     "conceito": "5"
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 14,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
+   "em_rede": true,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 206467,
+   "codigo": "25004018071P4",
+   "nome": "PRÁTICAS E INOVAÇÃO EM SAÚDE MENTAL",
+   "anos": {
+    "2015": {
+     "conceito": "3",
+     "producoes": 41,
+     "projetos": 13,
+     "docentes": 13,
+     "discentes": 15,
+     "egressos": 0,
+     "matriculados": 15,
+     "titulados": 0,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "VISITANTE": 2
+     }
+    },
+    "2016": {
+     "conceito": "3",
+     "producoes": 36,
+     "projetos": 14,
+     "docentes": 13,
+     "discentes": 30,
+     "egressos": 0,
+     "matriculados": 30,
+     "titulados": 0,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 9,
+      "COLABORADOR": 2,
+      "VISITANTE": 2
+     }
+    },
+    "2017": {
+     "conceito": "3",
+     "producoes": 89,
+     "projetos": 14,
+     "teses": 12,
+     "docentes": 14,
+     "discentes": 47,
+     "egressos": 4,
+     "matriculados": 35,
+     "titulados": 12,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2,
+      "VISITANTE": 2
+     }
+    },
+    "2018": {
+     "conceito": "3",
+     "producoes": 101,
+     "projetos": 13,
+     "teses": 15,
+     "docentes": 14,
+     "discentes": 52,
+     "egressos": 4,
+     "matriculados": 34,
+     "titulados": 16,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2,
+      "VISITANTE": 2
+     }
+    },
+    "2019": {
+     "conceito": "3",
+     "producoes": 140,
+     "projetos": 13,
+     "teses": 18,
+     "docentes": 14,
+     "discentes": 53,
+     "egressos": 15,
+     "matriculados": 35,
+     "titulados": 18,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2,
+      "VISITANTE": 2
+     }
+    },
+    "2020": {
+     "conceito": "3",
+     "producoes": 170,
+     "projetos": 16,
+     "teses": 3,
+     "docentes": 16,
+     "discentes": 57,
+     "egressos": 26,
+     "matriculados": 52,
+     "titulados": 3,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 1,
+      "VISITANTE": 2
+     }
+    },
+    "2021": {
+     "conceito": "3",
+     "producoes": 124,
+     "projetos": 11,
+     "teses": 16,
+     "docentes": 11,
+     "discentes": 79,
+     "egressos": 14,
+     "matriculados": 64,
+     "titulados": 15,
+     "ingressantes": 27,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11
+     }
+    },
+    "2022": {
+     "conceito": "3",
+     "producoes": 159,
+     "projetos": 12,
+     "teses": 9,
+     "docentes": 12,
+     "discentes": 81,
+     "egressos": 5,
+     "matriculados": 70,
+     "titulados": 10,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2
+     }
+    },
+    "2023": {
+     "conceito": "3",
+     "producoes": 204,
+     "projetos": 12,
+     "teses": 16,
+     "docentes": 12,
+     "discentes": 77,
+     "egressos": 4,
+     "matriculados": 61,
+     "titulados": 16,
+     "ingressantes": 7,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 2
+     }
+    },
+    "2024": {
+     "conceito": "3",
+     "producoes": 244,
+     "projetos": 12,
+     "teses": 29,
+     "docentes": 12,
+     "discentes": 103,
+     "egressos": 26,
+     "matriculados": 74,
+     "titulados": 29,
+     "ingressantes": 29,
+     "docentes_por_categoria": {
+      "PERMANENTE": 11,
+      "COLABORADOR": 1
+     }
+    },
+    "2025": {
+     "conceito": "3",
+     "docentes": 17,
+     "discentes": 105,
+     "egressos": 0,
+     "matriculados": 91,
+     "titulados": 12,
+     "ingressantes": 33,
+     "docentes_por_categoria": {
+      "PERMANENTE": 16,
+      "COLABORADOR": 1
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "PSICOLOGIA",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 209118,
+   "codigo": "25004018074P3",
+   "nome": "REABILITAÇÃO E DESEMPENHO FUNCIONAL",
+   "anos": {
+    "2020": {
+     "conceito": "5",
+     "producoes": 112,
+     "projetos": 17,
+     "docentes": 14,
+     "discentes": 22,
+     "egressos": 0,
+     "matriculados": 22,
+     "titulados": 0,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 13,
+      "COLABORADOR": 1
+     }
+    },
+    "2021": {
+     "conceito": "5",
+     "producoes": 127,
+     "projetos": 18,
+     "docentes": 14,
+     "discentes": 45,
+     "egressos": 0,
+     "matriculados": 43,
+     "titulados": 0,
+     "ingressantes": 23,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14
+     }
+    },
+    "2022": {
+     "conceito": "5",
+     "producoes": 201,
+     "projetos": 21,
+     "teses": 14,
+     "docentes": 15,
+     "discentes": 58,
+     "egressos": 7,
+     "matriculados": 40,
+     "titulados": 14,
+     "ingressantes": 15,
+     "docentes_por_categoria": {
+      "PERMANENTE": 15
+     }
+    },
+    "2023": {
+     "conceito": "5",
+     "producoes": 182,
+     "projetos": 20,
+     "teses": 13,
+     "docentes": 15,
+     "discentes": 62,
+     "egressos": 8,
+     "matriculados": 50,
+     "titulados": 9,
+     "ingressantes": 25,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    },
+    "2024": {
+     "conceito": "5",
+     "producoes": 143,
+     "projetos": 20,
+     "teses": 18,
+     "docentes": 15,
+     "discentes": 74,
+     "egressos": 17,
+     "matriculados": 56,
+     "titulados": 16,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 14,
+      "COLABORADOR": 1
+     }
+    },
+    "2025": {
+     "conceito": "5",
+     "docentes": 20,
+     "discentes": 76,
+     "egressos": 0,
+     "matriculados": 65,
+     "titulados": 10,
+     "ingressantes": 22,
+     "docentes_por_categoria": {
+      "PERMANENTE": 20
+     }
+    }
+   },
+   "grau": "Mestrado/Doutorado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "EDUCAÇÃO FÍSICA, FISIOTERAPIA, FONOAUDIOLOGIA E TERAPIA OCUPACIONAL",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 210767,
+   "codigo": "25004018076P6",
+   "nome": "SAÚDE COLETIVA",
+   "anos": {
+    "2025": {
+     "conceito": "A",
+     "docentes": 11,
+     "discentes": 20,
+     "egressos": 0,
+     "matriculados": 20,
+     "titulados": 0,
+     "ingressantes": 20,
+     "docentes_por_categoria": {
+      "PERMANENTE": 10,
+      "COLABORADOR": 1
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "SAÚDE COLETIVA",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 209331,
+   "codigo": "25004018075P0",
+   "nome": "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL",
+   "anos": {
+    "2021": {
+     "conceito": "4",
+     "producoes": 59,
+     "projetos": 28,
+     "docentes": 16,
+     "discentes": 19,
+     "egressos": 0,
+     "matriculados": 19,
+     "titulados": 0,
+     "ingressantes": 19,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2022": {
+     "conceito": "4",
+     "producoes": 129,
+     "projetos": 43,
+     "teses": 2,
+     "docentes": 16,
+     "discentes": 36,
+     "egressos": 2,
+     "matriculados": 34,
+     "titulados": 2,
+     "ingressantes": 17,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2023": {
+     "conceito": "4",
+     "producoes": 101,
+     "projetos": 10,
+     "teses": 17,
+     "docentes": 28,
+     "discentes": 55,
+     "egressos": 19,
+     "matriculados": 37,
+     "titulados": 17,
+     "ingressantes": 21,
+     "docentes_por_categoria": {
+      "PERMANENTE": 24,
+      "COLABORADOR": 4
+     }
+    },
+    "2024": {
+     "conceito": "4",
+     "producoes": 98,
+     "projetos": 10,
+     "teses": 17,
+     "docentes": 27,
+     "discentes": 71,
+     "egressos": 23,
+     "matriculados": 54,
+     "titulados": 17,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 23,
+      "COLABORADOR": 4
+     }
+    },
+    "2025": {
+     "conceito": "4",
+     "docentes": 34,
+     "discentes": 87,
+     "egressos": 0,
+     "matriculados": 65,
+     "titulados": 21,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 28,
+      "COLABORADOR": 6
+     }
+    }
+   },
+   "grau": "Mestrado",
+   "modalidade": "ACADÊMICO",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "INTERDISCIPLINAR",
+   "em_rede": false,
+   "situacao": "EM FUNCIONAMENTO"
+  },
+  {
+   "idPrograma": 204163,
+   "codigo": "25004018017P0",
+   "nome": "Tecnologia da Energia",
+   "anos": {
+    "2013": {
+     "conceito": "2",
+     "producoes": 56,
+     "projetos": 37,
+     "teses": 2,
+     "docentes": 16,
+     "discentes": 43,
+     "egressos": 0,
+     "matriculados": 36,
+     "titulados": 2,
+     "ingressantes": 24,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2014": {
+     "conceito": "2",
+     "producoes": 43,
+     "projetos": 46,
+     "teses": 6,
+     "docentes": 15,
+     "discentes": 62,
+     "egressos": 0,
+     "matriculados": 44,
+     "titulados": 6,
+     "ingressantes": 26,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 3
+     }
+    },
+    "2015": {
+     "conceito": "2",
+     "producoes": 29,
+     "projetos": 49,
+     "teses": 8,
+     "docentes": 15,
+     "discentes": 77,
+     "egressos": 0,
+     "matriculados": 42,
+     "titulados": 8,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "COLABORADOR": 7,
+      "PERMANENTE": 8
+     }
+    },
+    "2016": {
+     "conceito": "2",
+     "producoes": 53,
+     "projetos": 37,
+     "teses": 12,
+     "docentes": 16,
+     "discentes": 101,
+     "egressos": 0,
+     "matriculados": 85,
+     "titulados": 12,
+     "ingressantes": 60,
+     "docentes_por_categoria": {
+      "COLABORADOR": 6,
+      "PERMANENTE": 10
+     }
+    },
+    "2017": {
+     "conceito": "2",
+     "producoes": 32,
+     "projetos": 25,
+     "teses": 13,
+     "docentes": 16,
+     "discentes": 119,
+     "egressos": 0,
+     "matriculados": 88,
+     "titulados": 13,
+     "ingressantes": 34,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2018": {
+     "conceito": "2",
+     "producoes": 47,
+     "projetos": 17,
+     "teses": 10,
+     "docentes": 16,
+     "discentes": 88,
+     "egressos": 0,
+     "matriculados": 67,
+     "titulados": 10,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    },
+    "2019": {
+     "conceito": "2",
+     "producoes": 33,
+     "projetos": 14,
+     "teses": 48,
+     "docentes": 16,
+     "discentes": 58,
+     "egressos": 3,
+     "matriculados": 0,
+     "titulados": 48,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "PERMANENTE": 12,
+      "COLABORADOR": 4
+     }
+    }
+   },
+   "grau": "Mestrado Profissional",
+   "modalidade": "PROFISSIONAL",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "ENGENHARIAS III",
+   "em_rede": false,
+   "situacao": "EM DESATIVACAO"
+  }
+ ]
+}
