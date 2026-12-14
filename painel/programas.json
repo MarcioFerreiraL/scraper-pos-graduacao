@@ -220,7 +220,57 @@
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
    "area_avaliacao": "CIÊNCIAS BIOLÓGICAS I",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2008,
+   "regime_letivo": "ANUAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2008-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 12
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2015-08-03T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 28,
+     "creditoTcc": 0
+    }
+   ],
+   "areas_concentracao": [
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA"
+   ],
+   "linhas_pesquisa": [
+    "BIOLOGIA MOLECULAR BÁSICA E APLICADA",
+    "PROCESSOS E PRODUTOS BIOTECNOLÓGICOS",
+    "BIOLOGIA CELULAR ESTRUTURAL E FUNCIONAL"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 31,
+     "creditos": 84,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 25
+     },
+     "por_grau": {
+      "Doutorado": 3,
+      "Mestrado/Doutorado": 27,
+      "Mestrado": 1
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 28,
+      "(sem informação)": 3
+     }
+    }
+   }
   },
   {
    "idPrograma": 202293,
@@ -437,7 +487,57 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "MEDICINA I",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2005,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2005-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 25,
+     "creditoTcc": 15
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2014-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 15,
+     "creditoTcc": 70
+    }
+   ],
+   "areas_concentracao": [
+    "CIÊNCIAS MÉDICAS"
+   ],
+   "linhas_pesquisa": [
+    "ESTUDOS CLÍNICOS E EPIDEMIOLÓGICOS DAS DOENÇAS INFECCIOSAS E PARASITÁRIAS",
+    "MECANISMOS FISIOPATOLÓGICOS DAS DOENÇAS INFECCIOSAS E CRÔNICAS NÃO TRANSMISSÍVEIS",
+    "QUALIDADE DE VIDA, DIAGNÓSTICO, TRATAMENTO E DESENVOLVIMENTO DE TECNOLOGIAS EM SAÚDE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 37,
+     "creditos": 77,
+     "por_tipo": {
+      "OBRIGATÓRIA": 16,
+      "OPTATIVA": 21
+     },
+     "por_grau": {
+      "Mestrado": 14,
+      "Doutorado": 20,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 34,
+      "(sem informação)": 3
+     }
+    }
+   }
   },
   {
    "idPrograma": 207448,
@@ -723,7 +823,54 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS AMBIENTAIS",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2017,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2017-03-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 16,
+     "creditoTcc": 0
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2025-04-24T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 32,
+     "creditoTcc": 4
+    }
+   ],
+   "areas_concentracao": [
+    "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL"
+   ],
+   "linhas_pesquisa": [
+    "RECURSOS NATURAIS E SUSTENTABILIDADE",
+    "TECNOLOGIAS AMBIENTAIS APLICADAS AO DESENVOLVIMENTO SUSTENTÁVEL"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 29,
+     "creditos": 72,
+     "por_tipo": {
+      "OPTATIVA": 21,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 1,
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 28
+     }
+    }
+   }
   },
   {
    "idPrograma": 203536,
@@ -938,7 +1085,59 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "EDUCAÇÃO FÍSICA, FISIOTERAPIA, FONOAUDIOLOGIA E TERAPIA OCUPACIONAL",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2008,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Doutorado",
+     "conceito": "6",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2013-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 40,
+     "creditoTcc": 20
+    },
+    {
+     "grau": "Mestrado",
+     "conceito": "6",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2008-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 8
+    }
+   ],
+   "areas_concentracao": [
+    "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO",
+    "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO"
+   ],
+   "linhas_pesquisa": [
+    "PRÁTICA PEDAGÓGICA E FORMAÇÃO PROFISSIONAL EM EDUCAÇÃO FÍSICA",
+    "EXERCÍCIO FÍSICO, ESPORTE E DESEMPENHO",
+    "ESTUDOS SOCIOCULTURAIS DA ATIVIDADE FÍSICA, PRÁTICAS CORPORAIS E ESPORTES",
+    "ATIVIDADE FÍSICA, CONDIÇÕES DE VIDA E SAÚDE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 12,
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 33,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 14
+     }
+    }
+   }
   },
   {
    "idPrograma": 207981,
@@ -1015,7 +1214,42 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2020,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2020-10-15T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 56
+    }
+   ],
+   "areas_concentracao": [
+    "EDUCAÇÃO INCLUSIVA"
+   ],
+   "linhas_pesquisa": [],
+   "disciplinas": {
+    "2024": {
+     "total": 49,
+     "creditos": 185,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado Profissional": 49
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 38,
+      "Educação Inclusiva": 11
+     }
+    }
+   }
   },
   {
    "idPrograma": 204020,
@@ -1229,7 +1463,57 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "ENFERMAGEM",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2009,
+   "regime_letivo": "ANUAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2009-03-02T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 8
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2015-08-03T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 40,
+     "creditoTcc": 20
+    }
+   ],
+   "areas_concentracao": [
+    "ENFERMAGEM EM PROMOÇÃO À SAÚDE"
+   ],
+   "linhas_pesquisa": [
+    "POLÍTICAS E PRÁTICAS DE SAÚDE E ENFERMAGEM EM PROMOÇÃO À SAÚDE",
+    "ENFERMAGEM EM PROMOÇÃO E VIGILÂNCIA À SAÚDE",
+    "FUNDAMENTOS DO CUIDAR NA SAÚDE E ENFERMAGEM EM PROMOÇÃO À SAÚDE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 40,
+     "creditos": 125,
+     "por_tipo": {
+      "OBRIGATÓRIA": 12,
+      "OPTATIVA": 28
+     },
+     "por_grau": {
+      "Mestrado": 15,
+      "Doutorado": 23,
+      "Mestrado/Doutorado": 2
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 39,
+      "(sem informação)": 1
+     }
+    }
+   }
   },
   {
    "idPrograma": 202728,
@@ -1450,7 +1734,55 @@
    "grande_area": "ENGENHARIAS",
    "area_avaliacao": "ENGENHARIAS I",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2007,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2007-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 21,
+     "creditoTcc": 2
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2025-03-21T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 20,
+     "creditoTcc": 1
+    }
+   ],
+   "areas_concentracao": [
+    "CONSTRUÇÃO CIVIL"
+   ],
+   "linhas_pesquisa": [
+    "DESEMPENHO E INOVAÇÃO TECNOLÓGICA DA CONSTRUÇÃO",
+    "MANEJO DAS ÁGUAS NO AMBIENTE CONSTRUÍDO",
+    "MANEJO DAS ÁGUAS NO AMBIENTE CONSTRUIDO",
+    "GESTÃO DA CONSTRUÇÃO"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 30,
+     "creditos": 120,
+     "por_tipo": {
+      "OPTATIVA": 30
+     },
+     "por_grau": {
+      "Mestrado": 30
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 29,
+      "(sem informação)": 1
+     }
+    }
+   }
   },
   {
    "idPrograma": 202675,
@@ -1670,7 +2002,55 @@
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
    "area_avaliacao": "COMPUTAÇÃO",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2006,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2006-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 30,
+     "creditoTcc": 22
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2018-10-10T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 35,
+     "creditoTcc": 6
+    }
+   ],
+   "areas_concentracao": [
+    "CIÊNCIA DA COMPUTAÇÃO"
+   ],
+   "linhas_pesquisa": [
+    "INTELIGÊNCIA COMPUTACIONAL",
+    "MODELAGEM E SISTEMAS COMPUTACIONAIS"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 99,
+     "creditos": 391,
+     "por_tipo": {
+      "OPTATIVA": 99
+     },
+     "por_grau": {
+      "Mestrado": 44,
+      "Doutorado": 45,
+      "Mestrado/Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 85,
+      "(sem informação)": 14
+     }
+    }
+   }
   },
   {
    "idPrograma": 204913,
@@ -1777,7 +2157,57 @@
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
    "area_avaliacao": "BIODIVERSIDADE",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2012,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Doutorado",
+     "conceito": "6",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2012-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 48,
+     "creditoTcc": 0
+    },
+    {
+     "grau": "Mestrado",
+     "conceito": "6",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2016-01-04T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 16
+    }
+   ],
+   "areas_concentracao": [
+    "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA"
+   ],
+   "linhas_pesquisa": [
+    "BASES ECOLÓGICAS E EVOLUTIVAS DAS RELAÇÕES ENTRE PESSOAS E NATUREZA",
+    "SISTEMAS COGNITIVOS E USO DOS RECURSOS NATURAIS",
+    "SÍNTESE ECOLÓGICA, CONSERVAÇÃO E MANEJO DA BIODIVERSIDADE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 48,
+     "creditos": 371,
+     "por_tipo": {
+      "OPTATIVA": 39,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 42,
+      "Doutorado": 4,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 40,
+      "(sem informação)": 8
+     }
+    }
+   }
   },
   {
    "idPrograma": 205530,
@@ -1972,7 +2402,59 @@
    "grande_area": "CIÊNCIAS HUMANAS",
    "area_avaliacao": "EDUCAÇÃO",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2014,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2014-08-11T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 20,
+     "creditoTcc": 10
+    },
+    {
+     "grau": "Doutorado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2024-05-06T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 20,
+     "creditoTcc": 16
+    }
+   ],
+   "areas_concentracao": [
+    "EDUCACÃO",
+    "EDUCAÇÃO"
+   ],
+   "linhas_pesquisa": [
+    "POLÍTICA E GESTÃO EDUCACIONAL",
+    "POLÍTICAS E GESTÃO EDUCACIONAL",
+    "FORMAÇÃO DE PROFESSORES(AS)",
+    "FORMAÇÃO DE PROFESSORES"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 29,
+     "creditos": 116,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22,
+      "Mestrado Profissional/Doutorado Profissional": 2,
+      "Doutorado Profissional": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 13,
+      "EDUCACÃO": 16
+     }
+    }
+   }
   },
   {
    "idPrograma": 204353,
@@ -2190,7 +2672,61 @@
    "grande_area": "ENGENHARIAS",
    "area_avaliacao": "ENGENHARIAS IV",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2010,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2010-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 27,
+     "creditoTcc": 3
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2023-12-26T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 32,
+     "creditoTcc": 4
+    }
+   ],
+   "areas_concentracao": [
+    "CIBERNÉTICA",
+    "TELEMÁTICA"
+   ],
+   "linhas_pesquisa": [
+    "REDES DE COMUNICAÇÃO",
+    "SENSORES E TRATAMENTO DE SINAIS",
+    "REDES E SISTEMAS INTELIGENTES",
+    "SISTEMAS ENERGÉTICOS",
+    "MODELAGEM E SIMULAÇÃO DE SISTEMAS INTELIGENTES E EMBARCADOS",
+    "SENSORES / BIOSSENSORES E TRATAMENTO DE SINAIS",
+    "PROCESSAMENTO E TRANSMISSÃO DIGITAL DA INFORMAÇÃO"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 34,
+     "creditos": 122,
+     "por_tipo": {
+      "OPTATIVA": 31,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 32,
+      "Mestrado": 1,
+      "Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 34
+     }
+    }
+   }
   },
   {
    "idPrograma": 205437,
@@ -2300,7 +2836,56 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2014,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2014-08-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 32,
+     "creditoTcc": 4
+    },
+    {
+     "grau": "Doutorado Profissional",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2025-03-03T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 36,
+     "creditoTcc": 12
+    }
+   ],
+   "areas_concentracao": [
+    "ENSINO DE HISTÓRIA"
+   ],
+   "linhas_pesquisa": [
+    "LINGUAGENS E NARRATIVAS HISTÓRICAS: PRODUÇÃO E DIFUSÃO",
+    "ENSINO DE HISTÓRIA E POLÍTICAS PÚBLICAS",
+    "SABERES HISTÓRICOS NO ESPAÇO ESCOLAR",
+    "SABERES HISTÓRICOS EM DIFERENTES ESPAÇOS DE MEMÓRIA"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 74,
+     "creditos": 385,
+     "por_tipo": {
+      "OPTATIVA": 55,
+      "OBRIGATÓRIA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 74
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 59,
+      "ENSINO DE HISTÓRIA": 15
+     }
+    }
+   }
   },
   {
    "idPrograma": 206364,
@@ -2482,7 +3067,56 @@
    "grande_area": "CIÊNCIAS HUMANAS",
    "area_avaliacao": "EDUCAÇÃO",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2015,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2015-08-12T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 20,
+     "creditoTcc": 6
+    },
+    {
+     "grau": "Doutorado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2024-06-03T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 32,
+     "creditoTcc": 16
+    }
+   ],
+   "areas_concentracao": [
+    "EDUCAÇÃO"
+   ],
+   "linhas_pesquisa": [
+    "LINHA 1: POLÍTICAS EDUCACIONAIS, FORMAÇÃO DOCENTE E PRÁXIS PEDAGÓGICA",
+    "LINHA 2: EDUCAÇÃO, MEIO AMBIENTE E SAÚDE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 35,
+     "creditos": 136,
+     "por_tipo": {
+      "OPTATIVA": 25,
+      "OBRIGATÓRIA": 10
+     },
+     "por_grau": {
+      "Mestrado Profissional": 21,
+      "Mestrado Profissional/Doutorado Profissional": 12,
+      "Doutorado Profissional": 2
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 32,
+      "(sem informação)": 3
+     }
+    }
+   }
   },
   {
    "idPrograma": 202672,
@@ -2698,7 +3332,45 @@
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
    "area_avaliacao": "ADMINISTRAÇÃO PÚBLICA E DE EMPRESAS, CIÊNCIAS CONTÁBEIS E TURISMO",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2006,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2006-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 9
+    }
+   ],
+   "areas_concentracao": [
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL"
+   ],
+   "linhas_pesquisa": [
+    "INOVAÇÃO E EMPREENDEDORISMO PARA O DESENVOLVIMENTO LOCAL SUSTENTÁVEL",
+    "ASPECTOS AMBIENTAIS E SOCIAIS DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 17,
+     "creditos": 67,
+     "por_tipo": {
+      "OPTATIVA": 13,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 17
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 15,
+      "(sem informação)": 2
+     }
+    }
+   }
   },
   {
    "idPrograma": 52229,
@@ -2914,7 +3586,57 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "INTERDISCIPLINAR",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2005,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2005-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 39,
+     "creditoTcc": 30
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2020-12-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 40,
+     "creditoTcc": 140
+    }
+   ],
+   "areas_concentracao": [
+    "HEBIATRIA"
+   ],
+   "linhas_pesquisa": [
+    "1 COMPORTAMENTOS RELACIONADOS À SAÚDE NA ADOLESCÊNCIA",
+    "3 POLÍTICAS E PROGRAMAS DE ATENÇÃO À SAÚDE DO ADOLESCENTE",
+    "2 PROMOÇÃO, PROTEÇÃO E RECUPERAÇÃO DA SAÚDE NA ADOLESCÊNCIA"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 15,
+     "creditos": 53,
+     "por_tipo": {
+      "OBRIGATÓRIA": 3,
+      "OPTATIVA": 12
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 6,
+      "Doutorado": 5,
+      "Mestrado": 4
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 9,
+      "(sem informação)": 6
+     }
+    }
+   }
   },
   {
    "idPrograma": 205242,
@@ -3117,7 +3839,45 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2013,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2013-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 0
+    }
+   ],
+   "areas_concentracao": [
+    "LINGUAGENS E LETRAMENTOS"
+   ],
+   "linhas_pesquisa": [
+    "ESTUDOS LITERÁRIOS",
+    "ESTUDOS DA LINGUAGEM E PRÁTICAS SOCIAIS"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 45,
+     "creditos": 222,
+     "por_tipo": {
+      "OPTATIVA": 36,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado Profissional": 45
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 31,
+      "(sem informação)": 14
+     }
+    }
+   }
   },
   {
    "idPrograma": 328,
@@ -3339,7 +4099,61 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "ODONTOLOGIA",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 1972,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "1972-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 41,
+     "creditoTcc": 15
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "1986-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 55,
+     "creditoTcc": 30
+    }
+   ],
+   "areas_concentracao": [
+    "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL",
+    "CLÍNICAS ODONTOLÓGICAS"
+   ],
+   "linhas_pesquisa": [
+    "DETERMINANTES DO PROCESSO DE SAÚDE E DOENÇA (CO)",
+    "DETERMINANTES DO PROCESSO DE SAÚDE E DOENÇA (CTBMF)",
+    "ESTUDO DA BIOCOMPATIBILIDADE, BIOFUNCIONALIDADE E BIOMECÂNICA DE MATERIAIS UTILIZADOS EM SAÚDE (CO)",
+    "ESTUDO DAS TÉCNICAS OPERATÓRIAS E TERAPÊUTICAS EM ODONTOLOGIA (CO)",
+    "ESTUDO DAS TÉCNICAS OPERATÓRIAS E TERAPÊUTICAS EM ODONTOLOGIA (CTBMF)",
+    "ESTUDO DA BIOCOMPATIBILIDADE, BIOFUNCIONALIDADE E BIOMECÂNICA DE MATERIAIS UTILIZADOS EM SAÚDE (CTBMF)"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 21,
+     "creditos": 139,
+     "por_tipo": {
+      "OBRIGATÓRIA": 12,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 5,
+      "Mestrado/Doutorado": 12,
+      "Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 15,
+      "CLÍNICAS ODONTOLÓGICAS": 6
+     }
+    }
+   }
   },
   {
    "idPrograma": 204162,
@@ -3554,7 +4368,58 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "INTERDISCIPLINAR",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2009,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2009-01-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 16,
+     "creditoTcc": 30
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2024-10-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 32,
+     "creditoTcc": 60
+    }
+   ],
+   "areas_concentracao": [
+    "PERÍCIAS FORENSES",
+    "Perícias Forenses "
+   ],
+   "linhas_pesquisa": [
+    "VIOLÊNCIA",
+    "PERICIAS, RISCOS OCUPACIONAIS/ SAÚDE DO TRABALHADOR, AUDITORIA EM GESTÃO",
+    "IDENTIFICAÇÃO HUMANA",
+    "PERICIA. RISCOS OCUPACIONAIS/SAÚDE DO TRABALHADOR, AUDITORIA EM GESTÃO"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 14,
+     "creditos": 75,
+     "por_tipo": {
+      "OBRIGATÓRIA": 10,
+      "OPTATIVA": 4
+     },
+     "por_grau": {
+      "Mestrado": 13,
+      "Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "PERÍCIAS FORENSES": 10,
+      "(sem informação)": 4
+     }
+    }
+   }
   },
   {
    "idPrograma": 206611,
@@ -3668,7 +4533,45 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2018,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2018-04-02T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 28,
+     "creditoTcc": 0
+    }
+   ],
+   "areas_concentracao": [
+    "EDUCAÇÃO FÍSICA ESCOLAR"
+   ],
+   "linhas_pesquisa": [
+    "ABORDAGENS METODOLÓGICAS E PROCESSOS DE ENSINO E APRENDIZAGEM",
+    "FORMAÇÃO, INTERVENÇÃO E PROFISSIONALIDADE DOCENTE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 71,
+     "creditos": 255,
+     "por_tipo": {
+      "OBRIGATÓRIA": 17,
+      "OPTATIVA": 54
+     },
+     "por_grau": {
+      "Mestrado Profissional": 71
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO FÍSICA ESCOLAR": 41,
+      "(sem informação)": 30
+     }
+    }
+   }
   },
   {
    "idPrograma": 207231,
@@ -3717,7 +4620,46 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "CIÊNCIAS E HUMANIDADES PARA A EDUCAÇÃO BÁSICA",
    "em_rede": true,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2017,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2017-08-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 36,
+     "creditoTcc": 0
+    }
+   ],
+   "areas_concentracao": [
+    "ENSINO DE BIOLOGIA"
+   ],
+   "linhas_pesquisa": [
+    "COMUNICAÇÃO, ENSINO E APRENDIZAGEM EM BIOLOGIA ",
+    "ORIGEM DA VIDA, EVOLUÇÃO, ECOLOGIA E BIODIVERSIDADE",
+    "ORGANIZAÇÃO E FUNCIONAMENTO DOS ORGANISMOS"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 30,
+     "creditos": 88,
+     "por_tipo": {
+      "OBRIGATÓRIA": 11,
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 30
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 28,
+      "(sem informação)": 2
+     }
+    }
+   }
   },
   {
    "idPrograma": 206467,
@@ -3905,7 +4847,46 @@
    "grande_area": "CIÊNCIAS HUMANAS",
    "area_avaliacao": "PSICOLOGIA",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2015,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "3",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2015-10-22T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 6
+    }
+   ],
+   "areas_concentracao": [
+    "PRÁTICAS E INOVAÇÕES EM SAÚDE MENTAL"
+   ],
+   "linhas_pesquisa": [
+    "INTERVENÇÃO EM SAÚDE MENTAL",
+    "PROMOÇÃO EM SAÚDE MENTAL",
+    "PREVENÇÃO EM SAÚDE MENTAL"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 22,
+     "creditos": 58,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 21,
+      "(sem informação)": 1
+     }
+    }
+   }
   },
   {
    "idPrograma": 209118,
@@ -4006,7 +4987,53 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "EDUCAÇÃO FÍSICA, FISIOTERAPIA, FONOAUDIOLOGIA E TERAPIA OCUPACIONAL",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2020,
+   "regime_letivo": "SEMESTRAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2020-07-20T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 20,
+     "creditoTcc": 8
+    },
+    {
+     "grau": "Doutorado",
+     "conceito": "5",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2020-07-20T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 30,
+     "creditoTcc": 12
+    }
+   ],
+   "areas_concentracao": [
+    "AVALIAÇÃO E INTERVENÇÃO EM REABILITAÇÃO E DESEMPENHO FUNCIONAL"
+   ],
+   "linhas_pesquisa": [
+    "AVALIAÇÃO E INTERVENÇÃO NO SISTEMA NEUROMUSCULOESQUELÉTICO",
+    "AVALIAÇÃO E INTERVENÇÃO NOS SISTEMAS CARDIORRESPIRATÓRIO, VASCULAR E METABÓLICO."
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 21,
+     "creditos": 68,
+     "por_tipo": {
+      "OPTATIVA": 21
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 14,
+      "Doutorado": 7
+     },
+     "por_area_concentracao": {
+      "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 21
+     }
+    }
+   }
   },
   {
    "idPrograma": 210767,
@@ -4032,7 +5059,38 @@
    "grande_area": "CIÊNCIAS DA SAÚDE",
    "area_avaliacao": "SAÚDE COLETIVA",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2025,
+   "regime_letivo": "ANUAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado Profissional",
+     "conceito": "A",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2025-03-21T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 30,
+     "creditoTcc": 20
+    }
+   ],
+   "areas_concentracao": [
+    "SAÚDE COLETIVA"
+   ],
+   "linhas_pesquisa": [
+    "CIÊNCIAS HUMANAS E SOCIAIS EM SAÚDE",
+    "POLÍTICA, PLANEJAMENTO, GESTÃO E INOVAÇÃO EM SAÚDE",
+    "EPIDEMIOLOGIA E VIGILÂNCIA EM SERVIÇOS DE SAÚDE"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
+    }
+   }
   },
   {
    "idPrograma": 209331,
@@ -4121,7 +5179,45 @@
    "grande_area": "MULTIDISCIPLINAR",
    "area_avaliacao": "INTERDISCIPLINAR",
    "em_rede": false,
-   "situacao": "EM FUNCIONAMENTO"
+   "situacao": "EM FUNCIONAMENTO",
+   "ano_inicio": 2020,
+   "regime_letivo": "ANUAL",
+   "modalidade_ensino": "Educação Presencial",
+   "cursos": [
+    {
+     "grau": "Mestrado",
+     "conceito": "4",
+     "situacao": "EM FUNCIONAMENTO",
+     "dataInicio": "2020-12-01T00:00:00",
+     "cargaHorariaCredito": 15,
+     "creditoDisciplina": 24,
+     "creditoTcc": 12
+    }
+   ],
+   "areas_concentracao": [
+    "DETERMINANTES BIOLÓGICOS, SOCIAIS E AMBIENTAIS DA SAÚDE"
+   ],
+   "linhas_pesquisa": [
+    "ABORDAGENS INTERDISCIPLINARES EM EDUCAÇÃO, AMBIENTE E SAÚDE",
+    "ESTUDOS INTERDISCIPLINARES APLICADOS À PROMOÇÃO DA SAÚDE, PREVENÇÃO E CONTROLE DE DOENÇAS"
+   ],
+   "disciplinas": {
+    "2024": {
+     "total": 24,
+     "creditos": 78,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 24
+     },
+     "por_area_concentracao": {
+      "Determinantes biológicos, sociais e ambientais da saúde": 21,
+      "(sem informação)": 3
+     }
+    }
+   }
   },
   {
    "idPrograma": 204163,

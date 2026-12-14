@@ -6,7 +6,7 @@ Gerado em 05/12/2026 por `scripts/gerar_painel.py` (JSONs) e `scripts/gerar_apre
 | --- | --- |
 | `apresentacao.html` | Apresentação de arquivo único, dados embutidos, abre sem servidor |
 | `anual.json` | `series[ano]`: pessoas por tipo de vínculo, discentes (situação, grau, ingressantes), docentes (categoria, regime, vínculo com a IES), egressos, programas, produção (por tipo), projetos, teses, comparativo CAPES/Geocapes, bolsas, custeio e dados da instituição |
-| `programas.json` | `programas[]`: dados do programa (grau, modalidade, grande área, conceito) e `anos[ano]` com docentes, discentes, matriculados, titulados, ingressantes, egressos, produções, projetos e teses |
+| `programas.json` | `programas[]`: dados do programa (grau, modalidade, grande área, conceito) e `anos[ano]` com docentes, discentes, matriculados, titulados, ingressantes, egressos, produções, projetos e teses. Complemento da API aberta da Sucupira (`02-sucupira-api`): `cursos` (grau, conceito, créditos), `areas_concentracao`, `linhas_pesquisa`, `ano_inicio`, `regime_letivo`, `modalidade_ensino` e `disciplinas` por ano coletado (total, créditos, por tipo, grau e área). Sem contatos nem nomes de pessoas |
 | `pessoas.json` | Distribuições agregadas: nacionalidade, grau/IES/área de titulação, egressos por ano, país de origem dos pós-docs, origem dos participantes externos |
 | `qualidade.json` | Comparação com a CAPES por ano, ressalvas e fontes |
 

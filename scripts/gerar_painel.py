@@ -1,5 +1,6 @@
 """Reúne os dados da pós-graduação da UPE em poucos JSONs estruturados para o dashboard, SÓ AGREGADOS (sem nomes).
-Entrada: 06-perfis-upe (perfis, listas da UPE por ano), 05-upe-totais (CAPES), 03-geocapes.
+Entrada: 06-perfis-upe (perfis, listas da UPE por ano), 05-upe-totais (CAPES), 03-geocapes,
+         02-sucupira-api (opcional: cursos, áreas, linhas de pesquisa e disciplinas por programa).
 Saída:   painel/anual.json, painel/programas.json, painel/pessoas.json, painel/qualidade.json
 Uso: python3 scripts/gerar_painel.py   (usa só a biblioteca padrão)
 Modo incremental: ANOS_ALVO=2025 python3 scripts/gerar_painel.py
@@ -140,6 +141,35 @@ for i, e in progs.items():
         d['matriculados'] = len(pp.get('sit:MATRICULADO', ())); d['titulados'] = len(pp.get('sit:TITULADO', ())); d['ingressantes'] = len(pp.get('ingressante', ()))
         d['docentes_por_categoria'] = {k[4:]: len(v) for k, v in pp.items() if k.startswith('cat:')}
     e['anos'] = {str(a): e['anos'][a] for a in sorted(e['anos'])}
+# ---------- 3b. complemento da API aberta da Sucupira (02-sucupira-api): cursos, áreas, linhas e disciplinas por programa ----------
+# Só agregados e nomes de estrutura acadêmica; ficam de fora coordenador, e-mail, telefone e endereço.
+# Se a pasta não existir (ex.: Actions), os campos já gravados em painel/programas.json são mantidos pelo modo incremental.
+API = RAIZ / '02-sucupira-api'
+def _json(p):
+    try: return json.loads(p.read_text(encoding='utf-8'))
+    except Exception: return None
+n_det = n_disc = 0
+for i, e in progs.items():
+    det = _json(API / 'programas-detalhe' / f'{i}.json')
+    if det:
+        o = det.get('online') or {}
+        e['ano_inicio'] = o.get('anoInicio'); e['regime_letivo'] = o.get('regimeLetivo'); e['modalidade_ensino'] = det.get('nomeModalidadeEnsino')
+        e['cursos'] = [{k: c.get(k) for k in ('grau', 'conceito', 'situacao', 'dataInicio', 'cargaHorariaCredito', 'creditoDisciplina', 'creditoTcc')} for c in (o.get('cursos') or [])]
+        e['areas_concentracao'] = [a.get('nome') for a in (o.get('areasConcentracao') or [])]
+        e['linhas_pesquisa'] = [l.get('nome') for l in (o.get('linhasPesquisa') or [])]
+        n_det += 1
+    for f in sorted(API.glob(f'disciplinas/{i}_*.json')):
+        ano_d = re.search(r'_(\d{4})\.json$', f.name); L = _json(f); L = L.get('data', L) if isinstance(L, dict) else L
+        if not ano_d or not isinstance(L, list): continue
+        def cred(x):
+            try: return int(x.get('creditoDisciplina') or 0)
+            except Exception: return 0
+        e.setdefault('disciplinas', {})[ano_d.group(1)] = {
+            'total': len(L), 'creditos': sum(cred(x) for x in L),
+            'por_tipo': dict(C.Counter((x.get('tipoDisciplina') or '(sem informação)') for x in L)),
+            'por_grau': dict(C.Counter((x.get('graus') or '(sem informação)') for x in L)),
+            'por_area_concentracao': dict(C.Counter((x.get('nomeAreaConcentracao') or '(sem informação)') for x in L))}
+        n_disc += 1
 if C_PROG:    # incremental: junta os anos recalculados ao que já estava gravado
     antigos = {e['idPrograma']: e for e in C_PROG['programas']}
     for i, e in progs.items():
