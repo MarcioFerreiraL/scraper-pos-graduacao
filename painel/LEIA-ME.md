@@ -19,3 +19,6 @@ Gerado em 05/12/2026 por `scripts/gerar_painel.py` (JSONs) e `scripts/gerar_apre
 ## Cuidados
 - Fonte dos perfis: coleta local no Observatório da Sucupira (pasta `06-perfis-upe`, que tem nomes e **não vai para git**). Esta pasta `painel` não tem dados pessoais, mas continua sob o `.gitignore` de `dados-pos-graduacao`.
 - Conferência detalhada: `06-perfis-upe/conferencia.md`.
+
+## bolsas.json (planilha de bolsas da PROPEGI)
+Gerado por `scripts/bolsas_planilha.py` a partir da planilha "Acompanhamento de bolsas" (baixada como `.xlsx`; a planilha tem nomes e CPF e **não vai para o git**). Só agregados: `totais` (ativas e canceladas por nível), `por_fomento` (CAPES, FACEPE, CNPq, PFA, PIBPG-CNPq, PROEB etc., com as grafias agrupadas) e `por_programa` (nível, ativas, canceladas e bolsas por fomento). `qualidade` lista abas lidas, linhas sem fomento, grafias agrupadas e quantos CPFs aparecem repetidos. Não é atualizado pelo workflow do GitHub Actions (a planilha é privada): rode no computador e comite o arquivo.

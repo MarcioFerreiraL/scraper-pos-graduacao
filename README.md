@@ -17,6 +17,7 @@ Irmão do [scraper-dgp](../scraper-dgp), que faz o mesmo para os grupos de pesqu
 | 6 | `scripts/perfis_upe.py <modo>` | Coleta no Observatório (Playwright) | Playwright |
 | 7 | `scripts/gerar_painel.py` | Gera `painel/*.json` (agregados para o dashboard) | só Python |
 | 8 | `scripts/gerar_apresentacao.py` | Gera `painel/apresentacao.html` (arquivo único) | só Python |
+| 9 | `scripts/bolsas_planilha.py [planilha.xlsx]` | Lê a planilha de acompanhamento de bolsas da PROPEGI e grava `painel/bolsas.json` (só agregados: bolsas por programa e órgão de fomento, ativas e canceladas) | só Python + a planilha baixada como `.xlsx` |
 
 `scripts/worker.sh` relança o `detalhar` do passo 6 se ele travar (usado com 3 processos).
 
@@ -42,6 +43,9 @@ python3 -I scripts/baixar.py "$DADOS_POS"
 
 # passos 7 e 8
 python3 scripts/gerar_painel.py && python3 scripts/gerar_apresentacao.py
+
+# passo 9: planilha de bolsas (baixe como .xlsx; fica em $DADOS_POS/07-bolsas/, fora do git)
+python3 scripts/bolsas_planilha.py "$DADOS_POS/07-bolsas/planilha.xlsx"
 ```
 
 Para o `detalhar` com 3 processos: `PYTHON=.venv/bin/python sh scripts/worker.sh 1` (e `2`, `3`). Para parar, crie `06-perfis-upe/parar`.
