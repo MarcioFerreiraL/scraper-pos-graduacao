@@ -1,0 +1,570 @@
+{
+ "fonte": {
+  "planilha": "Acompanhamento de bolsas (PROPEGI)",
+  "arquivo": "planilha.xlsx",
+  "lido_em": "2026-12-14",
+  "observacao": "Só agregados. Contagem de linhas com nome de bolsista e programa em cada aba; a aba \"Resumo dos dados\" da planilha não é usada (fórmulas com #REF!). A planilha não traz ano de referência por linha."
+ },
+ "totais": {
+  "mestrado": {
+   "ativas": 291,
+   "canceladas": 514
+  },
+  "doutorado": {
+   "ativas": 231,
+   "canceladas": 215
+  }
+ },
+ "por_fomento": [
+  {
+   "fomento": "CAPES",
+   "mestrado": 128,
+   "doutorado": 150,
+   "total": 278
+  },
+  {
+   "fomento": "FACEPE",
+   "mestrado": 59,
+   "doutorado": 44,
+   "total": 103
+  },
+  {
+   "fomento": "PROEB",
+   "mestrado": 49,
+   "doutorado": 0,
+   "total": 49
+  },
+  {
+   "fomento": "PFA",
+   "mestrado": 30,
+   "doutorado": 8,
+   "total": 38
+  },
+  {
+   "fomento": "PIBPG-CNPq",
+   "mestrado": 5,
+   "doutorado": 11,
+   "total": 16
+  },
+  {
+   "fomento": "CNPq",
+   "mestrado": 6,
+   "doutorado": 7,
+   "total": 13
+  },
+  {
+   "fomento": "CAPES-DS",
+   "mestrado": 8,
+   "doutorado": 2,
+   "total": 10
+  },
+  {
+   "fomento": "Não informado",
+   "mestrado": 6,
+   "doutorado": 1,
+   "total": 7
+  },
+  {
+   "fomento": "CAPES-FAP",
+   "mestrado": 0,
+   "doutorado": 5,
+   "total": 5
+  },
+  {
+   "fomento": "PDSE",
+   "mestrado": 0,
+   "doutorado": 2,
+   "total": 2
+  },
+  {
+   "fomento": "PDPG",
+   "mestrado": 0,
+   "doutorado": 1,
+   "total": 1
+  }
+ ],
+ "por_programa": [
+  {
+   "programa": "ENGENHARIA DA COMPUTAÇÃO",
+   "nivel": "doutorado",
+   "ativas": 31,
+   "canceladas": 33,
+   "por_fomento": {
+    "CAPES": 15,
+    "FACEPE": 7,
+    "CNPq": 5,
+    "PDSE": 2,
+    "PDPG": 1,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "BIOLOGIA CELULAR E MOLECULAR APLICADA",
+   "nivel": "doutorado",
+   "ativas": 25,
+   "canceladas": 38,
+   "por_fomento": {
+    "CAPES": 14,
+    "FACEPE": 5,
+    "PIBPG-CNPq": 4,
+    "CNPq": 1,
+    "CAPES-FAP": 1
+   }
+  },
+  {
+   "programa": "CIENCIAS DA SAUDE",
+   "nivel": "doutorado",
+   "ativas": 22,
+   "canceladas": 1,
+   "por_fomento": {
+    "CAPES": 13,
+    "FACEPE": 6,
+    "PFA": 2,
+    "CNPq": 1
+   }
+  },
+  {
+   "programa": "REABILITAÇÃO E DESEMPENHO FUNCIONAL",
+   "nivel": "doutorado",
+   "ativas": 22,
+   "canceladas": 22,
+   "por_fomento": {
+    "CAPES": 18,
+    "FACEPE": 3,
+    "PIBPG-CNPq": 1
+   }
+  },
+  {
+   "programa": "CIÊNCIA E TECNOLOGIA AMBIENTAL",
+   "nivel": "doutorado",
+   "ativas": 21,
+   "canceladas": 0,
+   "por_fomento": {
+    "FACEPE": 11,
+    "CAPES": 7,
+    "PIBPG-CNPq": 2,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "EDUCAÇÃO FÍSICA",
+   "nivel": "doutorado",
+   "ativas": 20,
+   "canceladas": 26,
+   "por_fomento": {
+    "CAPES": 9,
+    "FACEPE": 6,
+    "PIBPG-CNPq": 2,
+    "CAPES-FAP": 2,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "ODONTOLOGIA",
+   "nivel": "doutorado",
+   "ativas": 20,
+   "canceladas": 51,
+   "por_fomento": {
+    "CAPES": 17,
+    "FACEPE": 2,
+    "PIBPG-CNPq": 1
+   }
+  },
+  {
+   "programa": "ENFERMAGEM",
+   "nivel": "doutorado",
+   "ativas": 15,
+   "canceladas": 24,
+   "por_fomento": {
+    "CAPES": 14,
+    "CAPES-FAP": 1
+   }
+  },
+  {
+   "programa": "HEBIATRIA",
+   "nivel": "doutorado",
+   "ativas": 15,
+   "canceladas": 17,
+   "por_fomento": {
+    "CAPES": 14,
+    "PIBPG-CNPq": 1
+   }
+  },
+  {
+   "programa": "ENGENHARIA DE SISTEMAS",
+   "nivel": "doutorado",
+   "ativas": 13,
+   "canceladas": 1,
+   "por_fomento": {
+    "CAPES": 12,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "PERÍCIAS FORENCES",
+   "nivel": "doutorado",
+   "ativas": 10,
+   "canceladas": 1,
+   "por_fomento": {
+    "CAPES": 10
+   }
+  },
+  {
+   "programa": "ETNOBIOLOGIA",
+   "nivel": "doutorado",
+   "ativas": 8,
+   "canceladas": 1,
+   "por_fomento": {
+    "FACEPE": 4,
+    "CAPES-DS": 2,
+    "CAPES-FAP": 1,
+    "Não informado": 1
+   }
+  },
+  {
+   "programa": "ENGENHARIA CIVIL",
+   "nivel": "doutorado",
+   "ativas": 7,
+   "canceladas": 0,
+   "por_fomento": {
+    "CAPES": 7
+   }
+  },
+  {
+   "programa": "EDUCAÇÃO",
+   "nivel": "doutorado",
+   "ativas": 1,
+   "canceladas": 0,
+   "por_fomento": {
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "PPGFPPI",
+   "nivel": "doutorado",
+   "ativas": 1,
+   "canceladas": 0,
+   "por_fomento": {
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "CIÊNCIA E TECNOLOGIA AMBIENTAL",
+   "nivel": "mestrado",
+   "ativas": 37,
+   "canceladas": 42,
+   "por_fomento": {
+    "CAPES": 20,
+    "FACEPE": 11,
+    "PFA": 3,
+    "PIBPG-CNPq": 2,
+    "CNPq": 1
+   }
+  },
+  {
+   "programa": "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL",
+   "nivel": "mestrado",
+   "ativas": 32,
+   "canceladas": 49,
+   "por_fomento": {
+    "FACEPE": 20,
+    "CAPES-DS": 8,
+    "PFA": 2,
+    "CNPq": 1,
+    "CAPES": 1
+   }
+  },
+  {
+   "programa": "ENGENHARIA DA COMPUTAÇÃO",
+   "nivel": "mestrado",
+   "ativas": 25,
+   "canceladas": 31,
+   "por_fomento": {
+    "CAPES": 13,
+    "FACEPE": 8,
+    "PFA": 4
+   }
+  },
+  {
+   "programa": "BIOLOGIA CELULAR E MOLECULAR APLICADA",
+   "nivel": "mestrado",
+   "ativas": 23,
+   "canceladas": 42,
+   "por_fomento": {
+    "CAPES": 13,
+    "FACEPE": 6,
+    "PIBPG-CNPq": 3,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "ODONTOLOGIA",
+   "nivel": "mestrado",
+   "ativas": 18,
+   "canceladas": 44,
+   "por_fomento": {
+    "CAPES": 13,
+    "FACEPE": 4,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "PROFLETRAS UPE/CAMPUS GARANHUNS",
+   "nivel": "mestrado",
+   "ativas": 18,
+   "canceladas": 3,
+   "por_fomento": {
+    "PROEB": 16,
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "PROEF - EDUCAÇÃO FÍSICA EM REDE NACIONAL",
+   "nivel": "mestrado",
+   "ativas": 17,
+   "canceladas": 19,
+   "por_fomento": {
+    "PROEB": 15,
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "CIENCIAS DA SAUDE",
+   "nivel": "mestrado",
+   "ativas": 15,
+   "canceladas": 19,
+   "por_fomento": {
+    "CAPES": 10,
+    "FACEPE": 3,
+    "PFA": 1,
+    "CNPq": 1
+   }
+  },
+  {
+   "programa": "ENFERMAGEM",
+   "nivel": "mestrado",
+   "ativas": 13,
+   "canceladas": 47,
+   "por_fomento": {
+    "CAPES": 12,
+    "CNPq": 1
+   }
+  },
+  {
+   "programa": "ENGENHARIA DE SISTEMAS",
+   "nivel": "mestrado",
+   "ativas": 13,
+   "canceladas": 11,
+   "por_fomento": {
+    "CAPES": 9,
+    "CNPq": 2,
+    "FACEPE": 1,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "HEBIATRIA",
+   "nivel": "mestrado",
+   "ativas": 12,
+   "canceladas": 20,
+   "por_fomento": {
+    "CAPES": 11,
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "ENGENHARIA CIVIL",
+   "nivel": "mestrado",
+   "ativas": 10,
+   "canceladas": 27,
+   "por_fomento": {
+    "CAPES": 8,
+    "FACEPE": 2
+   }
+  },
+  {
+   "programa": "PERÍCIAS FORENCES",
+   "nivel": "mestrado",
+   "ativas": 10,
+   "canceladas": 19,
+   "por_fomento": {
+    "CAPES": 10
+   }
+  },
+  {
+   "programa": "PROFLETRAS UPE/CAMPUS MATA NORTE",
+   "nivel": "mestrado",
+   "ativas": 10,
+   "canceladas": 14,
+   "por_fomento": {
+    "PROEB": 8,
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "REABILITAÇÃO E DESEMPENHO FUNCIONAL",
+   "nivel": "mestrado",
+   "ativas": 10,
+   "canceladas": 37,
+   "por_fomento": {
+    "CAPES": 8,
+    "FACEPE": 2
+   }
+  },
+  {
+   "programa": "PROCESSOS E TECNOLOGIAS AMBIENTAIS",
+   "nivel": "mestrado",
+   "ativas": 7,
+   "canceladas": 0,
+   "por_fomento": {
+    "PROEB": 5,
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "PROFBIO",
+   "nivel": "mestrado",
+   "ativas": 7,
+   "canceladas": 0,
+   "por_fomento": {
+    "PROEB": 5,
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "PROFHISTÓRIA",
+   "nivel": "mestrado",
+   "ativas": 6,
+   "canceladas": 41,
+   "por_fomento": {
+    "Não informado": 6
+   }
+  },
+  {
+   "programa": "EDUCAÇÃO",
+   "nivel": "mestrado",
+   "ativas": 2,
+   "canceladas": 2,
+   "por_fomento": {
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "ETNOBIOLOGIA",
+   "nivel": "mestrado",
+   "ativas": 2,
+   "canceladas": 0,
+   "por_fomento": {
+    "FACEPE": 2
+   }
+  },
+  {
+   "programa": "SAÚDE COLETIVA",
+   "nivel": "mestrado",
+   "ativas": 2,
+   "canceladas": 0,
+   "por_fomento": {
+    "PFA": 2
+   }
+  },
+  {
+   "programa": "PPGFPPI",
+   "nivel": "mestrado",
+   "ativas": 1,
+   "canceladas": 2,
+   "por_fomento": {
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "PRÁTICAS E INOVAÇÃO EM SAÚDE MENTAL",
+   "nivel": "mestrado",
+   "ativas": 1,
+   "canceladas": 3,
+   "por_fomento": {
+    "PFA": 1
+   }
+  },
+  {
+   "programa": "CIÊNCIAS E TECNOLOGIA AMBIENTAL",
+   "nivel": "mestrado",
+   "ativas": 0,
+   "canceladas": 1,
+   "por_fomento": {}
+  },
+  {
+   "programa": "EDUCAÇÃO FÍSICA",
+   "nivel": "mestrado",
+   "ativas": 0,
+   "canceladas": 19,
+   "por_fomento": {}
+  },
+  {
+   "programa": "EDUCAÇÃO INCLUSIVA - PROFEI",
+   "nivel": "mestrado",
+   "ativas": 0,
+   "canceladas": 21,
+   "por_fomento": {}
+  },
+  {
+   "programa": "Mestrado Profissional em Gestão do Desenvolvimento Local Sustentável (GDLS)",
+   "nivel": "mestrado",
+   "ativas": 0,
+   "canceladas": 1,
+   "por_fomento": {}
+  }
+ ],
+ "qualidade": {
+  "abas_lidas": [
+   {
+    "aba": "MESTRADO",
+    "linhas_de_bolsistas": 291
+   },
+   {
+    "aba": "DOUTORADO",
+    "linhas_de_bolsistas": 231
+   },
+   {
+    "aba": "MESTRADO Cancelados",
+    "linhas_de_bolsistas": 514
+   },
+   {
+    "aba": "DOUTORADO Cancelados",
+    "linhas_de_bolsistas": 215
+   }
+  ],
+  "abas_ausentes": [],
+  "sem_fomento": 7,
+  "grafias_de_fomento_agrupadas": {
+   "CAPES-DS": [
+    "CAPES-DS",
+    "CAPES-Demanda Social"
+   ],
+   "CAPES-FAP": [
+    "CAPES FAPs I",
+    "FAP III - CAPES"
+   ],
+   "CNPq": [
+    "CNPQ",
+    "CNPq"
+   ],
+   "FACEPE": [
+    "FACEP",
+    "FACEPE"
+   ],
+   "PIBPG-CNPq": [
+    "CNPq PIBPG — Ciclo 2026",
+    "PIBGP Ciclo 2025",
+    "PIBPG Ciclo 2025",
+    "PIBPG Ciclo 2026",
+    "PIBPG-CNPq-2023",
+    "PIBPG-CNPq-2024"
+   ],
+   "PROEB": [
+    "PROEB",
+    "PROEB (Profissionais em Rede)"
+   ]
+  },
+  "cpf_repetido_nas_ativas": 6
+ }
+}
