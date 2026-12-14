@@ -1,6 +1,6 @@
 """Reúne os dados da pós-graduação da UPE em poucos JSONs estruturados para o dashboard, SÓ AGREGADOS (sem nomes).
 Entrada: 06-perfis-upe (perfis, listas da UPE por ano), 05-upe-totais (CAPES), 03-geocapes,
-         02-sucupira-api (opcional: cursos, áreas, linhas de pesquisa e disciplinas por programa).
+         02-sucupira-api (opcional: cursos, áreas, linhas de pesquisa, disciplinas e atos normativos por programa).
 Saída:   painel/anual.json, painel/programas.json, painel/pessoas.json, painel/qualidade.json
 Uso: python3 scripts/gerar_painel.py   (usa só a biblioteca padrão)
 Modo incremental: ANOS_ALVO=2025 python3 scripts/gerar_painel.py
@@ -158,6 +158,12 @@ for i, e in progs.items():
         e['areas_concentracao'] = [a.get('nome') for a in (o.get('areasConcentracao') or [])]
         e['linhas_pesquisa'] = [l.get('nome') for l in (o.get('linhasPesquisa') or [])]
         n_det += 1
+    atos = _json(API / 'atos-normativos' / f'{i}.json')
+    if isinstance(atos, list):
+        def _d(x):
+            m = re.match(r'(\d{2})/(\d{2})/(\d{4})', x.get('dataPublicacaoPortaria') or '')
+            return f'{m.group(3)}-{m.group(2)}-{m.group(1)}' if m else ''
+        e['atos_normativos'] = sorted(({'data': _d(x), 'grau': x.get('grauAcademico'), 'assunto': x.get('assuntoNormativo'), 'tipo': x.get('tipoAssuntoNormativo'), 'numero': x.get('numeroPortaria')} for x in atos), key=lambda r: (r['data'], r['grau'] or ''))
     for f in sorted(API.glob(f'disciplinas/{i}_*.json')):
         ano_d = re.search(r'_(\d{4})\.json$', f.name); L = _json(f); L = L.get('data', L) if isinstance(L, dict) else L
         if not ano_d or not isinstance(L, list): continue
