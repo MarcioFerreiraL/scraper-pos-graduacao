@@ -1418,10 +1418,10 @@
      "TITULADO": 391
     },
     "matriculados_por_grau": {
-     "Doutorado Profissional": 72,
-     "Mestrado": 674,
      "Doutorado": 488,
-     "Mestrado Profissional": 487
+     "Mestrado Profissional": 487,
+     "Mestrado": 674,
+     "Doutorado Profissional": 72
     },
     "ingressantes_perfil": 798
    },
@@ -1432,10 +1432,10 @@
      "VISITANTE": 1
     },
     "por_regime": {
+     "Integral": 109,
      "Dedicação Exclusiva": 214,
      "None": 108,
-     "Parcial": 56,
-     "Integral": 109
+     "Parcial": 56
     },
     "por_vinculo_ies": {
      "Servidor Público": 369,
@@ -1478,7 +1478,13 @@
    "custeio_por_fomento_reais": {
     "PROAP": 627692.0
    },
-   "instituicao": null
+   "instituicao": {
+    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
+    "dataHomologacao": "2026-04-01T16:53:31",
+    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
+    "endBairro": "SANTO AMARO",
+    "municipio": "Recife"
+   }
   }
  }
 }

@@ -652,18 +652,6 @@
       "PERMANENTE": 11,
       "COLABORADOR": 4
      }
-    },
-    "2025": {
-     "docentes": 13,
-     "discentes": 0,
-     "egressos": 0,
-     "matriculados": 0,
-     "titulados": 0,
-     "ingressantes": 0,
-     "docentes_por_categoria": {
-      "PERMANENTE": 9,
-      "COLABORADOR": 4
-     }
     }
    },
    "grau": "Mestrado Profissional",
@@ -1724,8 +1712,8 @@
      "titulados": 16,
      "ingressantes": 43,
      "docentes_por_categoria": {
-      "COLABORADOR": 5,
-      "PERMANENTE": 17
+      "PERMANENTE": 17,
+      "COLABORADOR": 5
      }
     }
    },
@@ -3057,8 +3045,8 @@
      "titulados": 20,
      "ingressantes": 35,
      "docentes_por_categoria": {
-      "COLABORADOR": 1,
-      "PERMANENTE": 18
+      "PERMANENTE": 18,
+      "COLABORADOR": 1
      }
     }
    },
@@ -4358,8 +4346,8 @@
      "titulados": 3,
      "ingressantes": 9,
      "docentes_por_categoria": {
-      "COLABORADOR": 2,
-      "PERMANENTE": 16
+      "PERMANENTE": 16,
+      "COLABORADOR": 2
      }
     }
    },
@@ -5169,8 +5157,8 @@
      "titulados": 21,
      "ingressantes": 34,
      "docentes_por_categoria": {
-      "PERMANENTE": 28,
-      "COLABORADOR": 6
+      "COLABORADOR": 6,
+      "PERMANENTE": 28
      }
     }
    },
