@@ -1,4 +1,13 @@
 {
+ "campi": [
+  {
+   "idIes": 1146537,
+   "sigla": "UPE-PETROLINA",
+   "nome": "UNIVERSIDADE DE PERNAMBUCO – CAMPUS PETROLINA",
+   "municipio": "Petrolina",
+   "categoriaAdministrativa": "Pública Estadual"
+  }
+ ],
  "programas": [
   {
    "idPrograma": 203535,
@@ -253,6 +262,184 @@
     "BIOLOGIA CELULAR ESTRUTURAL E FUNCIONAL"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 24,
+     "creditos": 68,
+     "por_tipo": {
+      "OPTATIVA": 24
+     },
+     "por_grau": {
+      "Mestrado": 24
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 18,
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 6
+     }
+    },
+    "2014": {
+     "total": 27,
+     "creditos": 77,
+     "por_tipo": {
+      "OPTATIVA": 26,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 27
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 6,
+      "(sem informação)": 21
+     }
+    },
+    "2015": {
+     "total": 46,
+     "creditos": 126,
+     "por_tipo": {
+      "OPTATIVA": 45,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 26,
+      "Doutorado": 16,
+      "Mestrado/Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 11,
+      "(sem informação)": 35
+     }
+    },
+    "2016": {
+     "total": 46,
+     "creditos": 126,
+     "por_tipo": {
+      "OPTATIVA": 45,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 26,
+      "Doutorado": 16,
+      "Mestrado/Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 35,
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 11
+     }
+    },
+    "2017": {
+     "total": 33,
+     "creditos": 94,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 28
+     },
+     "por_grau": {
+      "Doutorado": 6,
+      "Mestrado/Doutorado": 24,
+      "Mestrado": 3
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 24,
+      "(sem informação)": 9
+     }
+    },
+    "2018": {
+     "total": 34,
+     "creditos": 97,
+     "por_tipo": {
+      "OPTATIVA": 29,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Doutorado": 6,
+      "Mestrado/Doutorado": 26,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 8,
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 26
+     }
+    },
+    "2019": {
+     "total": 29,
+     "creditos": 84,
+     "por_tipo": {
+      "OPTATIVA": 24,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 2,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 26,
+      "(sem informação)": 3
+     }
+    },
+    "2020": {
+     "total": 26,
+     "creditos": 75,
+     "por_tipo": {
+      "OPTATIVA": 21,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Doutorado": 2
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 25,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 28,
+     "creditos": 80,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 23
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 26,
+      "Doutorado": 2
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 26,
+      "(sem informação)": 2
+     }
+    },
+    "2022": {
+     "total": 28,
+     "creditos": 80,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 26,
+      "Doutorado": 2
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 26,
+      "(sem informação)": 2
+     }
+    },
+    "2023": {
+     "total": 28,
+     "creditos": 80,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 26,
+      "Doutorado": 2
+     },
+     "por_area_concentracao": {
+      "BIOLOGIA CELULAR E MOLECULAR APLICADA": 25,
+      "(sem informação)": 3
+     }
+    },
     "2024": {
      "total": 31,
      "creditos": 84,
@@ -269,8 +456,73 @@
       "BIOLOGIA CELULAR E MOLECULAR APLICADA": 28,
       "(sem informação)": 3
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2008-01-18",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0087"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-03-10",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0326"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 202293,
@@ -520,6 +772,180 @@
     "QUALIDADE DE VIDA, DIAGNÓSTICO, TRATAMENTO E DESENVOLVIMENTO DE TECNOLOGIAS EM SAÚDE"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 8,
+     "creditos": 35,
+     "por_tipo": {
+      "OPTATIVA": 8
+     },
+     "por_grau": {
+      "Mestrado": 8
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 7,
+      "(sem informação)": 1
+     }
+    },
+    "2014": {
+     "total": 8,
+     "creditos": 35,
+     "por_tipo": {
+      "OPTATIVA": 8
+     },
+     "por_grau": {
+      "Mestrado": 8
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 7,
+      "(sem informação)": 1
+     }
+    },
+    "2015": {
+     "total": 24,
+     "creditos": 71,
+     "por_tipo": {
+      "OPTATIVA": 24
+     },
+     "por_grau": {
+      "Doutorado": 16,
+      "Mestrado": 8
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 17,
+      "CIÊNCIAS MÉDICAS": 7
+     }
+    },
+    "2016": {
+     "total": 24,
+     "creditos": 73,
+     "por_tipo": {
+      "OPTATIVA": 12,
+      "OBRIGATÓRIA": 12
+     },
+     "por_grau": {
+      "Doutorado": 16,
+      "Mestrado": 8
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 20,
+      "(sem informação)": 4
+     }
+    },
+    "2017": {
+     "total": 33,
+     "creditos": 75,
+     "por_tipo": {
+      "OBRIGATÓRIA": 13,
+      "OPTATIVA": 20
+     },
+     "por_grau": {
+      "Mestrado": 13,
+      "Doutorado": 20
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 32,
+      "(sem informação)": 1
+     }
+    },
+    "2018": {
+     "total": 36,
+     "creditos": 74,
+     "por_tipo": {
+      "OPTATIVA": 19,
+      "OBRIGATÓRIA": 17
+     },
+     "por_grau": {
+      "Doutorado": 21,
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 36,
+     "creditos": 77,
+     "por_tipo": {
+      "OBRIGATÓRIA": 16,
+      "OPTATIVA": 20
+     },
+     "por_grau": {
+      "Mestrado": 14,
+      "Doutorado": 22
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 36,
+     "creditos": 77,
+     "por_tipo": {
+      "OPTATIVA": 20,
+      "OBRIGATÓRIA": 16
+     },
+     "por_grau": {
+      "Doutorado": 22,
+      "Mestrado": 14
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 38,
+     "creditos": 80,
+     "por_tipo": {
+      "OBRIGATÓRIA": 16,
+      "OPTATIVA": 22
+     },
+     "por_grau": {
+      "Mestrado": 15,
+      "Doutorado": 22,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 3
+     }
+    },
+    "2022": {
+     "total": 38,
+     "creditos": 80,
+     "por_tipo": {
+      "OPTATIVA": 22,
+      "OBRIGATÓRIA": 16
+     },
+     "por_grau": {
+      "Doutorado": 22,
+      "Mestrado": 15,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 3
+     }
+    },
+    "2023": {
+     "total": 38,
+     "creditos": 80,
+     "por_tipo": {
+      "OBRIGATÓRIA": 16,
+      "OPTATIVA": 22
+     },
+     "por_grau": {
+      "Mestrado": 14,
+      "Doutorado": 21,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "CIÊNCIAS MÉDICAS": 35,
+      "(sem informação)": 3
+     }
+    },
     "2024": {
      "total": 37,
      "creditos": 77,
@@ -536,8 +962,73 @@
       "CIÊNCIAS MÉDICAS": 34,
       "(sem informação)": 3
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2008-04-30",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2014-09-12",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0794"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 207448,
@@ -652,6 +1143,18 @@
       "PERMANENTE": 11,
       "COLABORADOR": 4
      }
+    },
+    "2025": {
+     "docentes": 13,
+     "discentes": 0,
+     "egressos": 0,
+     "matriculados": 0,
+     "titulados": 0,
+     "ingressantes": 0,
+     "docentes_por_categoria": {
+      "COLABORADOR": 4,
+      "PERMANENTE": 9
+     }
     }
    },
    "grau": "Mestrado Profissional",
@@ -659,7 +1162,114 @@
    "grande_area": "CIÊNCIAS HUMANAS",
    "area_avaliacao": "ANTROPOLOGIA / ARQUEOLOGIA",
    "em_rede": false,
-   "situacao": "EM DESATIVACAO"
+   "situacao": "EM DESATIVACAO",
+   "disciplinas": {
+    "2018": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2022": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2024": {
+     "total": 18,
+     "creditos": 50,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado Profissional": 18
+     },
+     "por_area_concentracao": {
+      "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 17,
+      "(sem informação)": 1
+     }
+    }
+   }
   },
   {
    "idPrograma": 207145,
@@ -843,6 +1453,111 @@
     "TECNOLOGIAS AMBIENTAIS APLICADAS AO DESENVOLVIMENTO SUSTENTÁVEL"
    ],
    "disciplinas": {
+    "2017": {
+     "total": 17,
+     "creditos": 40,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 10
+     },
+     "por_grau": {
+      "Mestrado": 17
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 16,
+      "(sem informação)": 1
+     }
+    },
+    "2018": {
+     "total": 18,
+     "creditos": 41,
+     "por_tipo": {
+      "OPTATIVA": 10,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 18
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 17,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 19,
+     "creditos": 44,
+     "por_tipo": {
+      "OBRIGATÓRIA": 8,
+      "OPTATIVA": 11
+     },
+     "por_grau": {
+      "Mestrado": 19
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 18,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 19,
+     "creditos": 44,
+     "por_tipo": {
+      "OBRIGATÓRIA": 8,
+      "OPTATIVA": 11
+     },
+     "por_grau": {
+      "Mestrado": 19
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 18,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 22,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 22
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 21,
+      "(sem informação)": 1
+     }
+    },
+    "2022": {
+     "total": 24,
+     "creditos": 59,
+     "por_tipo": {
+      "OPTATIVA": 16,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 24
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 23,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 26,
+     "creditos": 65,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 26
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 1,
+      "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 25
+     }
+    },
     "2024": {
      "total": 29,
      "creditos": 72,
@@ -857,8 +1572,45 @@
       "(sem informação)": 1,
       "CIÊNCIA E TECNOLOGIA AMBIENTAL PARA O DESENVOLVIMENTO SUSTENTÁVEL": 28
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2018-02-21",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0129"
+    },
+    {
+     "data": "2020-04-20",
+     "grau": "Mestrado",
+     "assunto": "Mudança de Nomenclatura de Cursos e Programas",
+     "tipo": "Portaria",
+     "numero": "0048"
+    },
+    {
+     "data": "2025-03-21",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0213"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 203536,
@@ -1108,6 +1860,185 @@
     "ATIVIDADE FÍSICA, CONDIÇÕES DE VIDA E SAÚDE"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 39,
+     "creditos": 138,
+     "por_tipo": {
+      "OPTATIVA": 39
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Mestrado": 5,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39
+     }
+    },
+    "2014": {
+     "total": 39,
+     "creditos": 138,
+     "por_tipo": {
+      "OPTATIVA": 39
+     },
+     "por_grau": {
+      "Doutorado": 10,
+      "Mestrado/Doutorado": 24,
+      "Mestrado": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39
+     }
+    },
+    "2015": {
+     "total": 39,
+     "creditos": 138,
+     "por_tipo": {
+      "OPTATIVA": 39
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Doutorado": 10,
+      "Mestrado": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39
+     }
+    },
+    "2016": {
+     "total": 39,
+     "creditos": 138,
+     "por_tipo": {
+      "OPTATIVA": 39
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Doutorado": 10,
+      "Mestrado": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39
+     }
+    },
+    "2017": {
+     "total": 39,
+     "creditos": 138,
+     "por_tipo": {
+      "OPTATIVA": 38,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Doutorado": 10,
+      "Mestrado": 5
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 28,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 11
+     }
+    },
+    "2018": {
+     "total": 44,
+     "creditos": 158,
+     "por_tipo": {
+      "OPTATIVA": 43,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 24,
+      "Doutorado": 10,
+      "Mestrado": 10
+     },
+     "por_area_concentracao": {
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 13,
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 31
+     }
+    },
+    "2019": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 12,
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 33,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 14
+     }
+    },
+    "2020": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 25,
+      "Mestrado": 12,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 34,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 13
+     }
+    },
+    "2021": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 12,
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 33,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 14
+     }
+    },
+    "2022": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 10,
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 34,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 13
+     }
+    },
+    "2023": {
+     "total": 47,
+     "creditos": 168,
+     "por_tipo": {
+      "OPTATIVA": 46,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 12,
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 10
+     },
+     "por_area_concentracao": {
+      "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 34,
+      "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 13
+     }
+    },
     "2024": {
      "total": 47,
      "creditos": 168,
@@ -1124,8 +2055,73 @@
       "SAÚDE, DESEMPENHO E MOVIMENTO HUMANO": 33,
       "CULTURA, EDUCAÇÃO E MOVIMENTO HUMANO": 14
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2008-01-18",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0087"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2013-09-05",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0821"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 207981,
@@ -1222,6 +2218,51 @@
    ],
    "linhas_pesquisa": [],
    "disciplinas": {
+    "2021": {
+     "total": 37,
+     "creditos": 134,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 33,
+      "Educação Inclusiva": 4
+     }
+    },
+    "2022": {
+     "total": 37,
+     "creditos": 134,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 33,
+      "Educação Inclusiva": 4
+     }
+    },
+    "2023": {
+     "total": 42,
+     "creditos": 157,
+     "por_tipo": {
+      "OPTATIVA": 39,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado Profissional": 42
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 32,
+      "Educação Inclusiva": 10
+     }
+    },
     "2024": {
      "total": 49,
      "creditos": 185,
@@ -1236,8 +2277,52 @@
       "(sem informação)": 38,
       "Educação Inclusiva": 11
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2020-05-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0485"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Inclusão de IES associadas em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Forma associativa - Inclusão de IES associada em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    }
+   ]
   },
   {
    "idPrograma": 204020,
@@ -1484,6 +2569,187 @@
     "FUNDAMENTOS DO CUIDAR NA SAÚDE E ENFERMAGEM EM PROMOÇÃO À SAÚDE"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 15,
+     "creditos": 46,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 15
+     }
+    },
+    "2014": {
+     "total": 15,
+     "creditos": 46,
+     "por_tipo": {
+      "OBRIGATÓRIA": 1,
+      "OPTATIVA": 14
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 15
+     }
+    },
+    "2015": {
+     "total": 40,
+     "creditos": 126,
+     "por_tipo": {
+      "OBRIGATÓRIA": 1,
+      "OPTATIVA": 39
+     },
+     "por_grau": {
+      "Mestrado": 16,
+      "Doutorado": 23,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 39,
+      "(sem informação)": 1
+     }
+    },
+    "2016": {
+     "total": 41,
+     "creditos": 129,
+     "por_tipo": {
+      "OPTATIVA": 40,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 16,
+      "Doutorado": 24,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 40,
+      "(sem informação)": 1
+     }
+    },
+    "2017": {
+     "total": 41,
+     "creditos": 129,
+     "por_tipo": {
+      "OPTATIVA": 35,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado": 16,
+      "Doutorado": 24,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 40,
+      "(sem informação)": 1
+     }
+    },
+    "2018": {
+     "total": 41,
+     "creditos": 129,
+     "por_tipo": {
+      "OPTATIVA": 35,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado": 16,
+      "Doutorado": 24,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 40,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 41,
+     "creditos": 129,
+     "por_tipo": {
+      "OPTATIVA": 35,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Doutorado": 24,
+      "Mestrado": 16,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 40,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 41,
+     "creditos": 129,
+     "por_tipo": {
+      "OPTATIVA": 35,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Doutorado": 24,
+      "Mestrado": 16,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 40,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 39,
+     "creditos": 123,
+     "por_tipo": {
+      "OPTATIVA": 33,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Doutorado": 23,
+      "Mestrado": 15,
+      "Mestrado/Doutorado": 1
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 38,
+      "(sem informação)": 1
+     }
+    },
+    "2022": {
+     "total": 39,
+     "creditos": 123,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 33
+     },
+     "por_grau": {
+      "Doutorado": 23,
+      "Mestrado/Doutorado": 1,
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 38,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 39,
+     "creditos": 123,
+     "por_tipo": {
+      "OPTATIVA": 33,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Doutorado": 23,
+      "Mestrado/Doutorado": 1,
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 38,
+      "(sem informação)": 1
+     }
+    },
     "2024": {
      "total": 40,
      "creditos": 125,
@@ -1500,8 +2766,87 @@
       "ENFERMAGEM EM PROMOÇÃO À SAÚDE": 39,
       "(sem informação)": 1
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2009-06-19",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0590"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-03-10",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0326"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Doutorado",
+     "assunto": "Forma associativa - Mudança de Forma de Atuação",
+     "tipo": "Portaria",
+     "numero": "0376"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado",
+     "assunto": "Forma associativa - Mudança de Forma de Atuação",
+     "tipo": "Portaria",
+     "numero": "0376"
+    }
+   ]
   },
   {
    "idPrograma": 202728,
@@ -1756,6 +3101,155 @@
     "GESTÃO DA CONSTRUÇÃO"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 16,
+     "creditos": 48,
+     "por_tipo": {
+      "OPTATIVA": 16
+     },
+     "por_grau": {
+      "Mestrado": 16
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 16
+     }
+    },
+    "2014": {
+     "total": 17,
+     "creditos": 51,
+     "por_tipo": {
+      "OPTATIVA": 17
+     },
+     "por_grau": {
+      "Mestrado": 17
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 17
+     }
+    },
+    "2015": {
+     "total": 18,
+     "creditos": 54,
+     "por_tipo": {
+      "OPTATIVA": 18
+     },
+     "por_grau": {
+      "Mestrado": 18
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 18
+     }
+    },
+    "2016": {
+     "total": 20,
+     "creditos": 60,
+     "por_tipo": {
+      "OPTATIVA": 20
+     },
+     "por_grau": {
+      "Mestrado": 20
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 18,
+      "(sem informação)": 2
+     }
+    },
+    "2017": {
+     "total": 13,
+     "creditos": 39,
+     "por_tipo": {
+      "OPTATIVA": 13
+     },
+     "por_grau": {
+      "Mestrado": 13
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 13
+     }
+    },
+    "2018": {
+     "total": 13,
+     "creditos": 39,
+     "por_tipo": {
+      "OPTATIVA": 13
+     },
+     "por_grau": {
+      "Mestrado": 13
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 13
+     }
+    },
+    "2019": {
+     "total": 15,
+     "creditos": 45,
+     "por_tipo": {
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 14,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 15,
+     "creditos": 45,
+     "por_tipo": {
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 14,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 15,
+     "creditos": 45,
+     "por_tipo": {
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 1,
+      "CONSTRUÇÃO CIVIL": 14
+     }
+    },
+    "2022": {
+     "total": 15,
+     "creditos": 45,
+     "por_tipo": {
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 14,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 15,
+     "creditos": 59,
+     "por_tipo": {
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "CONSTRUÇÃO CIVIL": 14,
+      "(sem informação)": 1
+     }
+    },
     "2024": {
      "total": 30,
      "creditos": 120,
@@ -1769,8 +3263,73 @@
       "CONSTRUÇÃO CIVIL": 29,
       "(sem informação)": 1
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2007-01-19",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0073"
+    },
+    {
+     "data": "2008-09-11",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1140"
+    },
+    {
+     "data": "2008-09-11",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1141"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2020-06-17",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0543"
+    },
+    {
+     "data": "2025-03-21",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0213"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 202675,
@@ -2022,6 +3581,170 @@
     "MODELAGEM E SISTEMAS COMPUTACIONAIS"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 46,
+     "creditos": 184,
+     "por_tipo": {
+      "OPTATIVA": 46
+     },
+     "por_grau": {
+      "Mestrado": 46
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 33,
+      "ENGENHARIA DE SOFTWARE": 1,
+      "CIÊNCIA DA COMPUTAÇÃO": 12
+     }
+    },
+    "2014": {
+     "total": 49,
+     "creditos": 192,
+     "por_tipo": {
+      "OPTATIVA": 49
+     },
+     "por_grau": {
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 34,
+      "ENGENHARIA DE SOFTWARE": 1,
+      "CIÊNCIA DA COMPUTAÇÃO": 14
+     }
+    },
+    "2015": {
+     "total": 49,
+     "creditos": 192,
+     "por_tipo": {
+      "OPTATIVA": 49
+     },
+     "por_grau": {
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 34,
+      "ENGENHARIA DE SOFTWARE": 1,
+      "CIÊNCIA DA COMPUTAÇÃO": 14
+     }
+    },
+    "2016": {
+     "total": 49,
+     "creditos": 192,
+     "por_tipo": {
+      "OPTATIVA": 49
+     },
+     "por_grau": {
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 14,
+      "(sem informação)": 34,
+      "ENGENHARIA DE SOFTWARE": 1
+     }
+    },
+    "2017": {
+     "total": 49,
+     "creditos": 192,
+     "por_tipo": {
+      "OPTATIVA": 49
+     },
+     "por_grau": {
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 34,
+      "CIÊNCIA DA COMPUTAÇÃO": 12,
+      "ENGENHARIA DE SOFTWARE": 3
+     }
+    },
+    "2018": {
+     "total": 87,
+     "creditos": 343,
+     "por_tipo": {
+      "OPTATIVA": 87
+     },
+     "por_grau": {
+      "Mestrado": 49,
+      "Doutorado": 38
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 61,
+      "CIÊNCIA DA COMPUTAÇÃO": 25,
+      "ENGENHARIA DE SOFTWARE": 1
+     }
+    },
+    "2019": {
+     "total": 87,
+     "creditos": 343,
+     "por_tipo": {
+      "OPTATIVA": 87
+     },
+     "por_grau": {
+      "Mestrado": 49,
+      "Doutorado": 38
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 61,
+      "CIÊNCIA DA COMPUTAÇÃO": 25,
+      "ENGENHARIA DE SOFTWARE": 1
+     }
+    },
+    "2020": {
+     "total": 87,
+     "creditos": 343,
+     "por_tipo": {
+      "OPTATIVA": 87
+     },
+     "por_grau": {
+      "Mestrado": 49,
+      "Doutorado": 38
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 87
+     }
+    },
+    "2021": {
+     "total": 87,
+     "creditos": 343,
+     "por_tipo": {
+      "OPTATIVA": 87
+     },
+     "por_grau": {
+      "Doutorado": 38,
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 87
+     }
+    },
+    "2022": {
+     "total": 87,
+     "creditos": 343,
+     "por_tipo": {
+      "OPTATIVA": 87
+     },
+     "por_grau": {
+      "Doutorado": 38,
+      "Mestrado": 49
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 87
+     }
+    },
+    "2023": {
+     "total": 109,
+     "creditos": 431,
+     "por_tipo": {
+      "OPTATIVA": 109
+     },
+     "por_grau": {
+      "Mestrado": 58,
+      "Doutorado": 51
+     },
+     "por_area_concentracao": {
+      "CIÊNCIA DA COMPUTAÇÃO": 95,
+      "(sem informação)": 14
+     }
+    },
     "2024": {
      "total": 99,
      "creditos": 391,
@@ -2037,8 +3760,80 @@
       "CIÊNCIA DA COMPUTAÇÃO": 85,
       "(sem informação)": 14
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2002-09-06",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2530"
+    },
+    {
+     "data": "2007-06-25",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0612"
+    },
+    {
+     "data": "2008-04-30",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2020-05-18",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0486"
+    },
+    {
+     "data": "2024-09-06",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0901"
+    },
+    {
+     "data": "2024-09-06",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0901"
+    }
+   ]
   },
   {
    "idPrograma": 204913,
@@ -2178,6 +3973,184 @@
     "SÍNTESE ECOLÓGICA, CONSERVAÇÃO E MANEJO DA BIODIVERSIDADE"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 30,
+     "creditos": 90,
+     "por_tipo": {
+      "OPTATIVA": 30
+     },
+     "por_grau": {
+      "Doutorado": 27,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 29,
+      "(sem informação)": 1
+     }
+    },
+    "2014": {
+     "total": 28,
+     "creditos": 82,
+     "por_tipo": {
+      "OPTATIVA": 28
+     },
+     "por_grau": {
+      "Doutorado": 25,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 28
+     }
+    },
+    "2015": {
+     "total": 50,
+     "creditos": 148,
+     "por_tipo": {
+      "OPTATIVA": 50
+     },
+     "por_grau": {
+      "Mestrado": 22,
+      "Doutorado": 25,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 18,
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 32
+     }
+    },
+    "2016": {
+     "total": 50,
+     "creditos": 148,
+     "por_tipo": {
+      "OPTATIVA": 50
+     },
+     "por_grau": {
+      "Mestrado": 22,
+      "Doutorado": 25,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 18,
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 32
+     }
+    },
+    "2017": {
+     "total": 30,
+     "creditos": 83,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 3,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 30
+     }
+    },
+    "2018": {
+     "total": 30,
+     "creditos": 85,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 25,
+      "Doutorado": 3,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 30
+     }
+    },
+    "2019": {
+     "total": 29,
+     "creditos": 80,
+     "por_tipo": {
+      "OPTATIVA": 22,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 23,
+      "Mestrado": 2,
+      "Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 28,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 38,
+     "creditos": 114,
+     "por_tipo": {
+      "OPTATIVA": 31,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 32,
+      "Mestrado": 2,
+      "Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 37,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 42,
+     "creditos": 127,
+     "por_tipo": {
+      "OBRIGATÓRIA": 9,
+      "OPTATIVA": 33
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 36,
+      "Mestrado": 2,
+      "Doutorado": 4
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 38,
+      "(sem informação)": 4
+     }
+    },
+    "2022": {
+     "total": 43,
+     "creditos": 131,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 37,
+      "Doutorado": 4,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 39,
+      "(sem informação)": 4
+     }
+    },
+    "2023": {
+     "total": 44,
+     "creditos": 133,
+     "por_tipo": {
+      "OPTATIVA": 35,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 38,
+      "Doutorado": 4,
+      "Mestrado": 2
+     },
+     "por_area_concentracao": {
+      "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 40,
+      "(sem informação)": 4
+     }
+    },
     "2024": {
      "total": 48,
      "creditos": 371,
@@ -2194,8 +4167,66 @@
       "ETNOBIOLOGIA E CONSERVAÇÃO DA NATUREZA": 40,
       "(sem informação)": 8
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2012-11-09",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1324"
+    },
+    {
+     "data": "2017-02-16",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0260"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 205530,
@@ -2425,6 +4456,151 @@
     "FORMAÇÃO DE PROFESSORES"
    ],
    "disciplinas": {
+    "2014": {
+     "total": 13,
+     "creditos": 29,
+     "por_tipo": {
+      "OPTATIVA": 13
+     },
+     "por_grau": {
+      "Mestrado Profissional": 13
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 13
+     }
+    },
+    "2015": {
+     "total": 13,
+     "creditos": 29,
+     "por_tipo": {
+      "OPTATIVA": 13
+     },
+     "por_grau": {
+      "Mestrado Profissional": 13
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 13
+     }
+    },
+    "2016": {
+     "total": 16,
+     "creditos": 36,
+     "por_tipo": {
+      "OPTATIVA": 16
+     },
+     "por_grau": {
+      "Mestrado Profissional": 16
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 15,
+      "EDUCACÃO": 1
+     }
+    },
+    "2017": {
+     "total": 20,
+     "creditos": 44,
+     "por_tipo": {
+      "OPTATIVA": 16,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "EDUCACÃO": 19,
+      "(sem informação)": 1
+     }
+    },
+    "2018": {
+     "total": 21,
+     "creditos": 46,
+     "por_tipo": {
+      "OBRIGATÓRIA": 4,
+      "OPTATIVA": 17
+     },
+     "por_grau": {
+      "Mestrado Profissional": 21
+     },
+     "por_area_concentracao": {
+      "EDUCACÃO": 20,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 28,
+     "creditos": 70,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 22
+     },
+     "por_grau": {
+      "Mestrado Profissional": 28
+     },
+     "por_area_concentracao": {
+      "EDUCACÃO": 27,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 32,
+     "creditos": 92,
+     "por_tipo": {
+      "OPTATIVA": 24,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado Profissional": 32
+     },
+     "por_area_concentracao": {
+      "EDUCACÃO": 31,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 48,
+     "creditos": 156,
+     "por_tipo": {
+      "OPTATIVA": 39,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado Profissional": 48
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 17,
+      "EDUCACÃO": 31
+     }
+    },
+    "2022": {
+     "total": 51,
+     "creditos": 176,
+     "por_tipo": {
+      "OPTATIVA": 40,
+      "OBRIGATÓRIA": 11
+     },
+     "por_grau": {
+      "Mestrado Profissional": 51
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 19,
+      "EDUCACÃO": 32
+     }
+    },
+    "2023": {
+     "total": 57,
+     "creditos": 200,
+     "por_tipo": {
+      "OPTATIVA": 44,
+      "OBRIGATÓRIA": 13
+     },
+     "por_grau": {
+      "Mestrado Profissional": 57
+     },
+     "por_area_concentracao": {
+      "EDUCACÃO": 37,
+      "(sem informação)": 20
+     }
+    },
     "2024": {
      "total": 29,
      "creditos": 116,
@@ -2441,8 +4617,45 @@
       "(sem informação)": 13,
       "EDUCACÃO": 16
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2014-09-12",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0794"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2023-12-27",
+     "grau": "Doutorado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2149"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 204353,
@@ -2698,6 +4911,173 @@
     "PROCESSAMENTO E TRANSMISSÃO DIGITAL DA INFORMAÇÃO"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 24,
+     "creditos": 90,
+     "por_tipo": {
+      "OPTATIVA": 24
+     },
+     "por_grau": {
+      "Mestrado": 24
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 20,
+      "CIBERNÉTICA": 4
+     }
+    },
+    "2014": {
+     "total": 26,
+     "creditos": 98,
+     "por_tipo": {
+      "OPTATIVA": 26
+     },
+     "por_grau": {
+      "Mestrado": 26
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 22,
+      "CIBERNÉTICA": 4
+     }
+    },
+    "2015": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 22,
+      "CIBERNÉTICA": 7
+     }
+    },
+    "2016": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 22,
+      "CIBERNÉTICA": 7
+     }
+    },
+    "2017": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "CIBERNÉTICA": 7,
+      "(sem informação)": 21,
+      "TELEMÁTICA": 1
+     }
+    },
+    "2018": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "CIBERNÉTICA": 8,
+      "(sem informação)": 21
+     }
+    },
+    "2019": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "TELEMÁTICA": 2,
+      "CIBERNÉTICA": 6
+     }
+    },
+    "2020": {
+     "total": 29,
+     "creditos": 106,
+     "por_tipo": {
+      "OPTATIVA": 28,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "CIBERNÉTICA": 8
+     }
+    },
+    "2021": {
+     "total": 30,
+     "creditos": 110,
+     "por_tipo": {
+      "OPTATIVA": 29,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 30
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "CIBERNÉTICA": 9
+     }
+    },
+    "2022": {
+     "total": 34,
+     "creditos": 124,
+     "por_tipo": {
+      "OBRIGATÓRIA": 3,
+      "OPTATIVA": 31
+     },
+     "por_grau": {
+      "Mestrado": 34
+     },
+     "por_area_concentracao": {
+      "CIBERNÉTICA": 10,
+      "(sem informação)": 23,
+      "TELEMÁTICA": 1
+     }
+    },
+    "2023": {
+     "total": 33,
+     "creditos": 120,
+     "por_tipo": {
+      "OPTATIVA": 30,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado": 33
+     },
+     "por_area_concentracao": {
+      "CIBERNÉTICA": 8,
+      "(sem informação)": 23,
+      "TELEMÁTICA": 2
+     }
+    },
     "2024": {
      "total": 34,
      "creditos": 122,
@@ -2713,8 +5093,52 @@
      "por_area_concentracao": {
       "(sem informação)": 34
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2010-08-19",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1045"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2023-12-27",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2149"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 205437,
@@ -2858,6 +5282,155 @@
     "SABERES HISTÓRICOS EM DIFERENTES ESPAÇOS DE MEMÓRIA"
    ],
    "disciplinas": {
+    "2014": {
+     "total": 20,
+     "creditos": 78,
+     "por_tipo": {
+      "OPTATIVA": 20
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "ENSINO DE HISTÓRIA": 3,
+      "(sem informação)": 17
+     }
+    },
+    "2015": {
+     "total": 29,
+     "creditos": 114,
+     "por_tipo": {
+      "OPTATIVA": 27,
+      "OBRIGATÓRIA": 2
+     },
+     "por_grau": {
+      "Mestrado Profissional": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 26,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2016": {
+     "total": 30,
+     "creditos": 117,
+     "por_tipo": {
+      "OPTATIVA": 25,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 30
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 27,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2017": {
+     "total": 39,
+     "creditos": 153,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 39
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 36,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2018": {
+     "total": 39,
+     "creditos": 153,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 39
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 36,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2019": {
+     "total": 42,
+     "creditos": 165,
+     "por_tipo": {
+      "OPTATIVA": 37,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 42
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2020": {
+     "total": 42,
+     "creditos": 165,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 37
+     },
+     "por_grau": {
+      "Mestrado Profissional": 42
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2021": {
+     "total": 42,
+     "creditos": 165,
+     "por_tipo": {
+      "OPTATIVA": 37,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 42
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 39,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2022": {
+     "total": 46,
+     "creditos": 181,
+     "por_tipo": {
+      "OPTATIVA": 41,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 46
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 43,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
+    "2023": {
+     "total": 46,
+     "creditos": 181,
+     "por_tipo": {
+      "OPTATIVA": 41,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 46
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 43,
+      "ENSINO DE HISTÓRIA": 3
+     }
+    },
     "2024": {
      "total": 74,
      "creditos": 385,
@@ -2872,8 +5445,59 @@
       "(sem informação)": 59,
       "ENSINO DE HISTÓRIA": 15
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2017-05-23",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0652"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2023-12-27",
+     "grau": "Doutorado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2149"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Doutorado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 206364,
@@ -3087,6 +5711,140 @@
     "LINHA 2: EDUCAÇÃO, MEIO AMBIENTE E SAÚDE"
    ],
    "disciplinas": {
+    "2015": {
+     "total": 16,
+     "creditos": 64,
+     "por_tipo": {
+      "OBRIGATÓRIA": 4,
+      "OPTATIVA": 12
+     },
+     "por_grau": {
+      "Mestrado Profissional": 16
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 12,
+      "(sem informação)": 4
+     }
+    },
+    "2016": {
+     "total": 19,
+     "creditos": 74,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 14
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 9,
+      "EDUCAÇÃO": 10
+     }
+    },
+    "2017": {
+     "total": 21,
+     "creditos": 84,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 21
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 21
+     }
+    },
+    "2018": {
+     "total": 22,
+     "creditos": 88,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 21,
+      "(sem informação)": 1
+     }
+    },
+    "2019": {
+     "total": 21,
+     "creditos": 84,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 21
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 20,
+      "(sem informação)": 1
+     }
+    },
+    "2020": {
+     "total": 21,
+     "creditos": 84,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 21
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 20,
+      "(sem informação)": 1
+     }
+    },
+    "2021": {
+     "total": 26,
+     "creditos": 104,
+     "por_tipo": {
+      "OPTATIVA": 22,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 26
+     },
+     "por_area_concentracao": {
+      "EDUCAÇÃO": 19,
+      "(sem informação)": 7
+     }
+    },
+    "2022": {
+     "total": 22,
+     "creditos": 88,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 7,
+      "EDUCAÇÃO": 15
+     }
+    },
+    "2023": {
+     "total": 20,
+     "creditos": 80,
+     "por_tipo": {
+      "OPTATIVA": 16,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 7,
+      "EDUCAÇÃO": 13
+     }
+    },
     "2024": {
      "total": 35,
      "creditos": 136,
@@ -3103,8 +5861,45 @@
       "EDUCAÇÃO": 32,
       "(sem informação)": 3
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2017-03-10",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0326"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2023-12-27",
+     "grau": "Doutorado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2149"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 202672,
@@ -3343,6 +6138,171 @@
     "ASPECTOS AMBIENTAIS E SOCIAIS DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 20,
+     "creditos": 60,
+     "por_tipo": {
+      "OPTATIVA": 15,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 14,
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6
+     }
+    },
+    "2014": {
+     "total": 20,
+     "creditos": 60,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 14,
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6
+     }
+    },
+    "2015": {
+     "total": 20,
+     "creditos": 60,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6,
+      "(sem informação)": 14
+     }
+    },
+    "2016": {
+     "total": 20,
+     "creditos": 61,
+     "por_tipo": {
+      "OPTATIVA": 15,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 20
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 14,
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6
+     }
+    },
+    "2017": {
+     "total": 16,
+     "creditos": 49,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 11
+     },
+     "por_grau": {
+      "Mestrado Profissional": 16
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6,
+      "(sem informação)": 10
+     }
+    },
+    "2018": {
+     "total": 16,
+     "creditos": 49,
+     "por_tipo": {
+      "OPTATIVA": 11,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 16
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 10,
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 6
+     }
+    },
+    "2019": {
+     "total": 14,
+     "creditos": 43,
+     "por_tipo": {
+      "OPTATIVA": 9,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 14
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 7,
+      "(sem informação)": 7
+     }
+    },
+    "2020": {
+     "total": 14,
+     "creditos": 42,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado Profissional": 14
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 9,
+      "(sem informação)": 5
+     }
+    },
+    "2021": {
+     "total": 30,
+     "creditos": 103,
+     "por_tipo": {
+      "OPTATIVA": 21,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado Profissional": 30
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 27,
+      "(sem informação)": 3
+     }
+    },
+    "2022": {
+     "total": 15,
+     "creditos": 59,
+     "por_tipo": {
+      "OPTATIVA": 11,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 15
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 13,
+      "(sem informação)": 2
+     }
+    },
+    "2023": {
+     "total": 15,
+     "creditos": 59,
+     "por_tipo": {
+      "OPTATIVA": 11,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 15
+     },
+     "por_area_concentracao": {
+      "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 13,
+      "(sem informação)": 2
+     }
+    },
     "2024": {
      "total": 17,
      "creditos": 67,
@@ -3357,8 +6317,59 @@
       "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 15,
       "(sem informação)": 2
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2006-12-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2000"
+    },
+    {
+     "data": "2008-04-30",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 52229,
@@ -3607,6 +6618,175 @@
     "2 PROMOÇÃO, PROTEÇÃO E RECUPERAÇÃO DA SAÚDE NA ADOLESCÊNCIA"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 11,
+     "creditos": 35,
+     "por_tipo": {
+      "OPTATIVA": 10,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 11
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 7,
+      "(sem informação)": 4
+     }
+    },
+    "2014": {
+     "total": 12,
+     "creditos": 37,
+     "por_tipo": {
+      "OPTATIVA": 11,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 7,
+      "(sem informação)": 5
+     }
+    },
+    "2015": {
+     "total": 13,
+     "creditos": 39,
+     "por_tipo": {
+      "OPTATIVA": 12,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 13
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 8,
+      "(sem informação)": 5
+     }
+    },
+    "2016": {
+     "total": 11,
+     "creditos": 36,
+     "por_tipo": {
+      "OPTATIVA": 9,
+      "OBRIGATÓRIA": 2
+     },
+     "por_grau": {
+      "Mestrado": 11
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 8,
+      "(sem informação)": 3
+     }
+    },
+    "2017": {
+     "total": 10,
+     "creditos": 34,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 4
+     },
+     "por_grau": {
+      "Mestrado": 10
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 10
+     }
+    },
+    "2018": {
+     "total": 12,
+     "creditos": 42,
+     "por_tipo": {
+      "OPTATIVA": 7,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 12
+     }
+    },
+    "2019": {
+     "total": 12,
+     "creditos": 40,
+     "por_tipo": {
+      "OPTATIVA": 9,
+      "OBRIGATÓRIA": 3
+     },
+     "por_grau": {
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 12
+     }
+    },
+    "2020": {
+     "total": 22,
+     "creditos": 75,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 15
+     },
+     "por_grau": {
+      "Mestrado": 11,
+      "Doutorado": 11
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 12,
+      "(sem informação)": 10
+     }
+    },
+    "2021": {
+     "total": 25,
+     "creditos": 82,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Doutorado": 12,
+      "Mestrado": 8,
+      "Mestrado/Doutorado": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 11,
+      "HEBIATRIA": 14
+     }
+    },
+    "2022": {
+     "total": 25,
+     "creditos": 86,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 7,
+      "Doutorado": 12,
+      "Mestrado/Doutorado": 6
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 15,
+      "(sem informação)": 10
+     }
+    },
+    "2023": {
+     "total": 28,
+     "creditos": 95,
+     "por_tipo": {
+      "OPTATIVA": 19,
+      "OBRIGATÓRIA": 9
+     },
+     "por_grau": {
+      "Mestrado": 9,
+      "Mestrado/Doutorado": 7,
+      "Doutorado": 12
+     },
+     "por_area_concentracao": {
+      "HEBIATRIA": 18,
+      "(sem informação)": 10
+     }
+    },
     "2024": {
      "total": 15,
      "creditos": 53,
@@ -3623,8 +6803,73 @@
       "HEBIATRIA": 9,
       "(sem informação)": 6
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2005-06-06",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1919"
+    },
+    {
+     "data": "2008-04-30",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2020-11-24",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0997"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 205242,
@@ -3850,6 +7095,165 @@
     "ESTUDOS DA LINGUAGEM E PRÁTICAS SOCIAIS"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 5,
+     "creditos": 13,
+     "por_tipo": {
+      "OPTATIVA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 5
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 4,
+      "(sem informação)": 1
+     }
+    },
+    "2014": {
+     "total": 19,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 12,
+      "LINGUAGENS E LETRAMENTOS": 7
+     }
+    },
+    "2015": {
+     "total": 19,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 12,
+      "LINGUAGENS E LETRAMENTOS": 7
+     }
+    },
+    "2016": {
+     "total": 19,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 7,
+      "(sem informação)": 12
+     }
+    },
+    "2017": {
+     "total": 19,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 7,
+      "(sem informação)": 12
+     }
+    },
+    "2018": {
+     "total": 19,
+     "creditos": 55,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 12,
+      "LINGUAGENS E LETRAMENTOS": 7
+     }
+    },
+    "2019": {
+     "total": 37,
+     "creditos": 127,
+     "por_tipo": {
+      "OPTATIVA": 33,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 13,
+      "LINGUAGENS E LETRAMENTOS": 24
+     }
+    },
+    "2020": {
+     "total": 37,
+     "creditos": 127,
+     "por_tipo": {
+      "OBRIGATÓRIA": 4,
+      "OPTATIVA": 33
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 24,
+      "(sem informação)": 13
+     }
+    },
+    "2021": {
+     "total": 37,
+     "creditos": 127,
+     "por_tipo": {
+      "OPTATIVA": 33,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 13,
+      "LINGUAGENS E LETRAMENTOS": 24
+     }
+    },
+    "2022": {
+     "total": 37,
+     "creditos": 127,
+     "por_tipo": {
+      "OPTATIVA": 33,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 24,
+      "(sem informação)": 13
+     }
+    },
+    "2023": {
+     "total": 37,
+     "creditos": 127,
+     "por_tipo": {
+      "OBRIGATÓRIA": 4,
+      "OPTATIVA": 33
+     },
+     "por_grau": {
+      "Mestrado Profissional": 37
+     },
+     "por_area_concentracao": {
+      "LINGUAGENS E LETRAMENTOS": 24,
+      "(sem informação)": 13
+     }
+    },
     "2024": {
      "total": 45,
      "creditos": 222,
@@ -3864,8 +7268,67 @@
       "LINGUAGENS E LETRAMENTOS": 31,
       "(sem informação)": 14
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "campus": "UPE-Petrolina",
+   "atos_normativos": [
+    {
+     "data": "2005-08-26",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "2878"
+    },
+    {
+     "data": "2013-10-11",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1009"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Inclusão de IES associadas em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Forma associativa - Inclusão de IES associada em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    }
+   ]
   },
   {
    "idPrograma": 328,
@@ -4124,6 +7587,211 @@
     "ESTUDO DA BIOCOMPATIBILIDADE, BIOFUNCIONALIDADE E BIOMECÂNICA DE MATERIAIS UTILIZADOS EM SAÚDE (CTBMF)"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 31,
+     "creditos": 379,
+     "por_tipo": {
+      "OPTATIVA": 25,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Doutorado": 12,
+      "Mestrado": 10,
+      "Mestrado/Doutorado": 9
+     },
+     "por_area_concentracao": {
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2,
+      "ENDODONTIA": 5,
+      "DENTÍSTICA": 8,
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 12,
+      "ODONTOPEDIATRIA": 4
+     }
+    },
+    "2014": {
+     "total": 31,
+     "creditos": 391,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 24
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 8,
+      "Mestrado": 11,
+      "Doutorado": 12
+     },
+     "por_area_concentracao": {
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 12,
+      "ODONTOPEDIATRIA": 4,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2,
+      "DENTÍSTICA": 8,
+      "(sem informação)": 1,
+      "ENDODONTIA": 4
+     }
+    },
+    "2015": {
+     "total": 31,
+     "creditos": 385,
+     "por_tipo": {
+      "OPTATIVA": 25,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 8,
+      "Doutorado": 13,
+      "Mestrado": 10
+     },
+     "por_area_concentracao": {
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 12,
+      "DENTÍSTICA": 9,
+      "ENDODONTIA": 4,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2,
+      "ODONTOPEDIATRIA": 4
+     }
+    },
+    "2016": {
+     "total": 20,
+     "creditos": 329,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 8,
+      "Mestrado": 5,
+      "Doutorado": 7
+     },
+     "por_area_concentracao": {
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 12,
+      "ODONTOPEDIATRIA": 3,
+      "DENTÍSTICA": 3,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2
+     }
+    },
+    "2017": {
+     "total": 19,
+     "creditos": 250,
+     "por_tipo": {
+      "OBRIGATÓRIA": 18,
+      "OPTATIVA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 3,
+      "Mestrado": 9,
+      "Doutorado": 7
+     },
+     "por_area_concentracao": {
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 15,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2,
+      "ODONTOPEDIATRIA": 2
+     }
+    },
+    "2018": {
+     "total": 28,
+     "creditos": 396,
+     "por_tipo": {
+      "OBRIGATÓRIA": 27,
+      "OPTATIVA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 3,
+      "Doutorado": 13,
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 21,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 4,
+      "ODONTOPEDIATRIA": 3
+     }
+    },
+    "2019": {
+     "total": 28,
+     "creditos": 474,
+     "por_tipo": {
+      "OBRIGATÓRIA": 28
+     },
+     "por_grau": {
+      "Mestrado": 11,
+      "Doutorado": 14,
+      "Mestrado/Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 19,
+      "ODONTOPEDIATRIA": 1,
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 7,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 1
+     }
+    },
+    "2020": {
+     "total": 27,
+     "creditos": 470,
+     "por_tipo": {
+      "OBRIGATÓRIA": 26,
+      "OPTATIVA": 1
+     },
+     "por_grau": {
+      "Mestrado": 9,
+      "Doutorado": 13,
+      "Mestrado/Doutorado": 5
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 24,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 1,
+      "CLÍNICAS ODONTOLÓGICAS": 1,
+      "TODAS AS ÁREAS DE CONCENTRAÇÃO": 1
+     }
+    },
+    "2021": {
+     "total": 15,
+     "creditos": 151,
+     "por_tipo": {
+      "OBRIGATÓRIA": 14,
+      "OPTATIVA": 1
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 5,
+      "Doutorado": 4,
+      "Mestrado": 6
+     },
+     "por_area_concentracao": {
+      "CLÍNICAS ODONTOLÓGICAS": 10,
+      "(sem informação)": 2,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 3
+     }
+    },
+    "2022": {
+     "total": 13,
+     "creditos": 113,
+     "por_tipo": {
+      "OBRIGATÓRIA": 12,
+      "OPTATIVA": 1
+     },
+     "por_grau": {
+      "Mestrado": 5,
+      "Doutorado": 3,
+      "Mestrado/Doutorado": 5
+     },
+     "por_area_concentracao": {
+      "CLÍNICAS ODONTOLÓGICAS": 11,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2
+     }
+    },
+    "2023": {
+     "total": 14,
+     "creditos": 117,
+     "por_tipo": {
+      "OBRIGATÓRIA": 12,
+      "OPTATIVA": 2
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 6,
+      "Mestrado": 5,
+      "Doutorado": 3
+     },
+     "por_area_concentracao": {
+      "CLÍNICAS ODONTOLÓGICAS": 12,
+      "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 2
+     }
+    },
     "2024": {
      "total": 21,
      "creditos": 139,
@@ -4140,8 +7808,101 @@
       "CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAL": 15,
       "CLÍNICAS ODONTOLÓGICAS": 6
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2002-09-06",
+     "grau": "Doutorado",
+     "assunto": "Descredenciamento de Programas de Pós-Graduação em decorrência de Avaliação de Permanência",
+     "tipo": "Portaria",
+     "numero": "2530"
+    },
+    {
+     "data": "2002-09-06",
+     "grau": "Mestrado",
+     "assunto": "Descredenciamento de Programas de Pós-Graduação em decorrência de Avaliação de Permanência",
+     "tipo": "Portaria",
+     "numero": "2530"
+    },
+    {
+     "data": "2008-04-30",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2008-04-30",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0524"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 204162,
@@ -4391,6 +8152,171 @@
     "PERICIA. RISCOS OCUPACIONAIS/SAÚDE DO TRABALHADOR, AUDITORIA EM GESTÃO"
    ],
    "disciplinas": {
+    "2013": {
+     "total": 15,
+     "creditos": 50,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 10,
+      "PERÍCIAS FORENSES": 5
+     }
+    },
+    "2014": {
+     "total": 16,
+     "creditos": 52,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 16
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 11,
+      "PERÍCIAS FORENSES": 5
+     }
+    },
+    "2015": {
+     "total": 16,
+     "creditos": 52,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 16
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 11,
+      "PERÍCIAS FORENSES": 5
+     }
+    },
+    "2016": {
+     "total": 16,
+     "creditos": 52,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 16
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 11,
+      "PERÍCIAS FORENSES": 5
+     }
+    },
+    "2017": {
+     "total": 15,
+     "creditos": 51,
+     "por_tipo": {
+      "OPTATIVA": 8,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado": 15
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 8,
+      "PERÍCIAS FORENSES": 7
+     }
+    },
+    "2018": {
+     "total": 16,
+     "creditos": 54,
+     "por_tipo": {
+      "OBRIGATÓRIA": 7,
+      "OPTATIVA": 9
+     },
+     "por_grau": {
+      "Mestrado": 16
+     },
+     "por_area_concentracao": {
+      "PERÍCIAS FORENSES": 8,
+      "(sem informação)": 8
+     }
+    },
+    "2019": {
+     "total": 21,
+     "creditos": 93,
+     "por_tipo": {
+      "OBRIGATÓRIA": 10,
+      "OPTATIVA": 11
+     },
+     "por_grau": {
+      "Mestrado": 21
+     },
+     "por_area_concentracao": {
+      "PERÍCIAS FORENSES": 12,
+      "(sem informação)": 9
+     }
+    },
+    "2020": {
+     "total": 11,
+     "creditos": 66,
+     "por_tipo": {
+      "OBRIGATÓRIA": 9,
+      "OPTATIVA": 2
+     },
+     "por_grau": {
+      "Mestrado": 11
+     },
+     "por_area_concentracao": {
+      "PERÍCIAS FORENSES": 9,
+      "(sem informação)": 2
+     }
+    },
+    "2021": {
+     "total": 12,
+     "creditos": 68,
+     "por_tipo": {
+      "OBRIGATÓRIA": 8,
+      "OPTATIVA": 4
+     },
+     "por_grau": {
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "PERÍCIAS FORENSES": 9,
+      "(sem informação)": 3
+     }
+    },
+    "2022": {
+     "total": 12,
+     "creditos": 68,
+     "por_tipo": {
+      "OPTATIVA": 4,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 12
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 3,
+      "PERÍCIAS FORENSES": 9
+     }
+    },
+    "2023": {
+     "total": 13,
+     "creditos": 71,
+     "por_tipo": {
+      "OPTATIVA": 5,
+      "OBRIGATÓRIA": 8
+     },
+     "por_grau": {
+      "Mestrado": 13
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 3,
+      "PERÍCIAS FORENSES": 10
+     }
+    },
     "2024": {
      "total": 14,
      "creditos": 75,
@@ -4406,8 +8332,59 @@
       "PERÍCIAS FORENSES": 10,
       "(sem informação)": 4
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2009-06-19",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0590"
+    },
+    {
+     "data": "2012-09-13",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1077"
+    },
+    {
+     "data": "2017-07-27",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0656"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2024-07-24",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0674"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 206611,
@@ -4544,6 +8521,96 @@
     "FORMAÇÃO, INTERVENÇÃO E PROFISSIONALIDADE DOCENTE"
    ],
    "disciplinas": {
+    "2018": {
+     "total": 27,
+     "creditos": 70,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 27
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 20,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 7
+     }
+    },
+    "2019": {
+     "total": 27,
+     "creditos": 70,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 27
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 20,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 7
+     }
+    },
+    "2020": {
+     "total": 27,
+     "creditos": 70,
+     "por_tipo": {
+      "OBRIGATÓRIA": 4,
+      "OPTATIVA": 23
+     },
+     "por_grau": {
+      "Mestrado Profissional": 27
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 20,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 7
+     }
+    },
+    "2021": {
+     "total": 29,
+     "creditos": 74,
+     "por_tipo": {
+      "OPTATIVA": 25,
+      "OBRIGATÓRIA": 4
+     },
+     "por_grau": {
+      "Mestrado Profissional": 29
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 8
+     }
+    },
+    "2022": {
+     "total": 41,
+     "creditos": 105,
+     "por_tipo": {
+      "OPTATIVA": 34,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado Profissional": 41
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 20
+     }
+    },
+    "2023": {
+     "total": 49,
+     "creditos": 127,
+     "por_tipo": {
+      "OPTATIVA": 42,
+      "OBRIGATÓRIA": 7
+     },
+     "por_grau": {
+      "Mestrado Profissional": 49
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 21,
+      "EDUCAÇÃO FÍSICA ESCOLAR": 28
+     }
+    },
     "2024": {
      "total": 71,
      "creditos": 255,
@@ -4558,8 +8625,38 @@
       "EDUCAÇÃO FÍSICA ESCOLAR": 41,
       "(sem informação)": 30
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2016-09-12",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1041"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 207231,
@@ -4632,6 +8729,104 @@
     "ORGANIZAÇÃO E FUNCIONAMENTO DOS ORGANISMOS"
    ],
    "disciplinas": {
+    "2017": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2018": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 18
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2019": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2020": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2021": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OPTATIVA": 18,
+      "OBRIGATÓRIA": 6
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2022": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 18
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
+    "2023": {
+     "total": 24,
+     "creditos": 64,
+     "por_tipo": {
+      "OBRIGATÓRIA": 6,
+      "OPTATIVA": 18
+     },
+     "por_grau": {
+      "Mestrado Profissional": 24
+     },
+     "por_area_concentracao": {
+      "Ensino de Biologia": 24
+     }
+    },
     "2024": {
      "total": 30,
      "creditos": 88,
@@ -4646,8 +8841,52 @@
       "Ensino de Biologia": 28,
       "(sem informação)": 2
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2017-10-23",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "1338"
+    },
+    {
+     "data": "2024-08-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Mudança de Área de Avaliação",
+     "tipo": "Portaria Capes",
+     "numero": "0253"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Forma associativa - Inclusão de IES associada em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    },
+    {
+     "data": "2026-05-07",
+     "grau": "Mestrado Profissional",
+     "assunto": "Inclusão de IES associadas em Programas em Funcionamento",
+     "tipo": "Portaria",
+     "numero": "0376"
+    }
+   ]
   },
   {
    "idPrograma": 206467,
@@ -4859,6 +9098,133 @@
     "PREVENÇÃO EM SAÚDE MENTAL"
    ],
    "disciplinas": {
+    "2015": {
+     "total": 19,
+     "creditos": 54,
+     "por_tipo": {
+      "OPTATIVA": 19
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "PRÁTICAS E INOVAÇÃO EM SAÚDE MENTAL": 19
+     }
+    },
+    "2016": {
+     "total": 13,
+     "creditos": 42,
+     "por_tipo": {
+      "OPTATIVA": 13
+     },
+     "por_grau": {
+      "Mestrado Profissional": 13
+     },
+     "por_area_concentracao": {
+      "PRÁTICAS E INOVAÇÃO EM SAÚDE MENTAL": 13
+     }
+    },
+    "2017": {
+     "total": 19,
+     "creditos": 54,
+     "por_tipo": {
+      "OBRIGATÓRIA": 5,
+      "OPTATIVA": 14
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 19
+     }
+    },
+    "2018": {
+     "total": 19,
+     "creditos": 54,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 19
+     }
+    },
+    "2019": {
+     "total": 19,
+     "creditos": 54,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 19
+     }
+    },
+    "2020": {
+     "total": 19,
+     "creditos": 54,
+     "por_tipo": {
+      "OPTATIVA": 14,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 19
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 19
+     }
+    },
+    "2021": {
+     "total": 22,
+     "creditos": 60,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 21,
+      "(sem informação)": 1
+     }
+    },
+    "2022": {
+     "total": 22,
+     "creditos": 60,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 21,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 22,
+     "creditos": 60,
+     "por_tipo": {
+      "OPTATIVA": 17,
+      "OBRIGATÓRIA": 5
+     },
+     "por_grau": {
+      "Mestrado Profissional": 22
+     },
+     "por_area_concentracao": {
+      "Práticas e inovações em saúde mental": 21,
+      "(sem informação)": 1
+     }
+    },
     "2024": {
      "total": 22,
      "creditos": 58,
@@ -4873,8 +9239,38 @@
       "Práticas e inovações em saúde mental": 21,
       "(sem informação)": 1
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2016-08-19",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0919"
+    },
+    {
+     "data": "2019-03-18",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0609"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado Profissional",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 209118,
@@ -5007,6 +9403,65 @@
     "AVALIAÇÃO E INTERVENÇÃO NOS SISTEMAS CARDIORRESPIRATÓRIO, VASCULAR E METABÓLICO."
    ],
    "disciplinas": {
+    "2020": {
+     "total": 32,
+     "creditos": 108,
+     "por_tipo": {
+      "OPTATIVA": 32
+     },
+     "por_grau": {
+      "Doutorado": 19,
+      "Mestrado": 13
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 25,
+      "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 7
+     }
+    },
+    "2021": {
+     "total": 24,
+     "creditos": 78,
+     "por_tipo": {
+      "OPTATIVA": 24
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 13,
+      "Doutorado": 11
+     },
+     "por_area_concentracao": {
+      "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 23,
+      "(sem informação)": 1
+     }
+    },
+    "2022": {
+     "total": 25,
+     "creditos": 82,
+     "por_tipo": {
+      "OPTATIVA": 25
+     },
+     "por_grau": {
+      "Doutorado": 11,
+      "Mestrado/Doutorado": 14
+     },
+     "por_area_concentracao": {
+      "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 24,
+      "(sem informação)": 1
+     }
+    },
+    "2023": {
+     "total": 21,
+     "creditos": 68,
+     "por_tipo": {
+      "OPTATIVA": 21
+     },
+     "por_grau": {
+      "Mestrado/Doutorado": 14,
+      "Doutorado": 7
+     },
+     "por_area_concentracao": {
+      "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 21
+     }
+    },
     "2024": {
      "total": 21,
      "creditos": 68,
@@ -5020,8 +9475,45 @@
      "por_area_concentracao": {
       "Avaliação e Intervenção em Reabilitação e Desempenho Funcional": 21
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2020-06-17",
+     "grau": "Doutorado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0540"
+    },
+    {
+     "data": "2020-06-17",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0540"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Doutorado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 210767,
@@ -5077,8 +9569,24 @@
      "por_tipo": {},
      "por_grau": {},
      "por_area_concentracao": {}
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2025-03-21",
+     "grau": "Mestrado Profissional",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0213"
+    }
+   ]
   },
   {
    "idPrograma": 209331,
@@ -5190,6 +9698,51 @@
     "ESTUDOS INTERDISCIPLINARES APLICADOS À PROMOÇÃO DA SAÚDE, PREVENÇÃO E CONTROLE DE DOENÇAS"
    ],
    "disciplinas": {
+    "2021": {
+     "total": 21,
+     "creditos": 69,
+     "por_tipo": {
+      "OPTATIVA": 20,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 21
+     },
+     "por_area_concentracao": {
+      "(sem informação)": 3,
+      "Determinantes biológicos, sociais e ambientais da saúde": 18
+     }
+    },
+    "2022": {
+     "total": 21,
+     "creditos": 69,
+     "por_tipo": {
+      "OPTATIVA": 20,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 21
+     },
+     "por_area_concentracao": {
+      "Determinantes biológicos, sociais e ambientais da saúde": 18,
+      "(sem informação)": 3
+     }
+    },
+    "2023": {
+     "total": 24,
+     "creditos": 78,
+     "por_tipo": {
+      "OPTATIVA": 23,
+      "OBRIGATÓRIA": 1
+     },
+     "por_grau": {
+      "Mestrado": 24
+     },
+     "por_area_concentracao": {
+      "Determinantes biológicos, sociais e ambientais da saúde": 21,
+      "(sem informação)": 3
+     }
+    },
     "2024": {
      "total": 24,
      "creditos": 78,
@@ -5204,8 +9757,31 @@
       "Determinantes biológicos, sociais e ambientais da saúde": 21,
       "(sem informação)": 3
      }
+    },
+    "2025": {
+     "total": 0,
+     "creditos": 0,
+     "por_tipo": {},
+     "por_grau": {},
+     "por_area_concentracao": {}
     }
-   }
+   },
+   "atos_normativos": [
+    {
+     "data": "2020-11-24",
+     "grau": "Mestrado",
+     "assunto": "Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0997"
+    },
+    {
+     "data": "2025-06-02",
+     "grau": "Mestrado",
+     "assunto": "Renovação de Reconhecimento",
+     "tipo": "Portaria",
+     "numero": "0398"
+    }
+   ]
   },
   {
    "idPrograma": 204163,

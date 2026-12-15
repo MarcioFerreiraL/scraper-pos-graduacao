@@ -1478,13 +1478,7 @@
    "custeio_por_fomento_reais": {
     "PROAP": 627692.0
    },
-   "instituicao": {
-    "contatoDirigente": "CARMELO JOSE ALBANEZ BASTOS FILHO",
-    "dataHomologacao": "2026-04-01T16:53:31",
-    "endLogradouro": "AV. AGAMENON MAGALHÃES, S/Nº",
-    "endBairro": "SANTO AMARO",
-    "municipio": "Recife"
-   }
+   "instituicao": null
   }
  }
 }
