@@ -173,7 +173,7 @@ for i, e in progs.items():
         def _d(x):
             m = re.match(r'(\d{2})/(\d{2})/(\d{4})', x.get('dataPublicacaoPortaria') or '')
             return f'{m.group(3)}-{m.group(2)}-{m.group(1)}' if m else ''
-        e['atos_normativos'] = sorted(({'data': _d(x), 'grau': x.get('grauAcademico'), 'assunto': x.get('assuntoNormativo'), 'tipo': x.get('tipoAssuntoNormativo'), 'numero': x.get('numeroPortaria')} for x in atos), key=lambda r: (r['data'], r['grau'] or ''))
+        e['atos_normativos'] = sorted(({'data': _d(x), 'grau': x.get('grauAcademico'), 'assunto': x.get('assuntoNormativo'), 'tipo': x.get('tipoAssuntoNormativo'), 'numero': x.get('numeroPortaria'), 'url': x.get('urlPortaria') or None, 'descricao': x.get('descricao') or None} for x in atos), key=lambda r: (r['data'], r['grau'] or ''))
     for f in sorted(API.glob(f'disciplinas/{i}_*.json')):
         ano_d = re.search(r'_(\d{4})\.json$', f.name); L = _json(f); L = L.get('data', L) if isinstance(L, dict) else L
         if not ano_d or not isinstance(L, list): continue
