@@ -134,6 +134,10 @@ for a, L in listas.items():
         for r in lista:
             i = nome2id.get(norm(r.get('nomePrograma')))
             if i in progs: progs[i]['anos'].setdefault(a, {})[chave] = progs[i]['anos'].get(a, {}).get(chave, 0) + 1
+if C_PROG:   # incremental: só há a lista de programas do(s) ano(s)-alvo; programa com vínculo no ano mas fora dessa lista não pode perder o ano
+    for e in C_PROG['programas']:
+        if e['idPrograma'] in prog_pessoas and e['idPrograma'] not in progs:
+            progs[e['idPrograma']] = {**{k: v for k, v in e.items() if k != 'anos'}, 'anos': {}}
 for i, e in progs.items():
     for a, pp in prog_pessoas.get(i, {}).items():
         d = e['anos'].setdefault(a, {})
@@ -148,6 +152,12 @@ API = RAIZ / '02-sucupira-api'
 def _json(p):
     try: return json.loads(p.read_text(encoding='utf-8'))
     except Exception: return None
+# campus da UPE com cadastro próprio no Observatório (UPE-Petrolina, id 1146537): os programas dele já vêm na lista da UPE (5133); aqui só marcamos o campus
+_pet = _json(API / 'programas' / 'programas_petrolina.json'); _pet = (_pet.get('data', _pet) if isinstance(_pet, dict) else _pet) or []
+_pet_ies = _json(API / 'instituicao' / 'upe-petrolina_observatorio.json'); _pet_ies = (_pet_ies or {}).get('observatorio') or _pet_ies or {}
+CAMPI = [{k: _pet_ies.get(k) for k in ('idIes', 'sigla', 'nome', 'municipio', 'categoriaAdministrativa')}] if _pet_ies else (C_PROG or {}).get('campi', [])
+for e in progs.values():
+    if e['idPrograma'] in {p.get('idPrograma') for p in _pet}: e['campus'] = 'UPE-Petrolina'
 n_det = n_disc = 0
 for i, e in progs.items():
     det = _json(API / 'programas-detalhe' / f'{i}.json')
@@ -188,7 +198,7 @@ if C_PROG:    # incremental: junta os anos recalculados ao que já estava gravad
             if i not in progs or str(a) not in progs[i]['anos']: m['anos'].pop(str(a), None)
         m['anos'] = {k: m['anos'][k] for k in sorted(m['anos'], key=int)}
     progs = {i: m for i, m in antigos.items() if m['anos']}
-(OUT / 'programas.json').write_text(json.dumps({'programas': sorted(progs.values(), key=lambda e: e['nome'])}, ensure_ascii=False, indent=1), encoding='utf-8')
+(OUT / 'programas.json').write_text(json.dumps({'campi': CAMPI, 'programas': sorted(progs.values(), key=lambda e: e['nome'])}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # ---------- 4. pessoas (agregado) ----------
 if not C_PESS: (OUT / 'pessoas.json').write_text(json.dumps({

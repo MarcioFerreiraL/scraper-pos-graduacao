@@ -17,6 +17,7 @@ CKAN = "https://dadosabertos.capes.gov.br/api/3/action/"
 SUC = "https://apigw-proxy.capes.gov.br/observatorio"
 GEO = "https://geocapes.capes.gov.br/geocapes/rest/"
 IES_UPE = "5133"
+IES_PETROLINA = "1146537"   # UPE – Campus Petrolina (UPE-PETROLINA): cadastro próprio no Observatório
 HOJE = dt.date.today().isoformat()
 FALHAS = []
 
@@ -143,6 +144,8 @@ def sucupira(base):
 
     tentar("instituicao", lambda: [gravar("instituicao", f"upe_{o}.json", pedir_json(f"{SUC}/data/{o}/ies/{IES_UPE}"),
                                           f"{SUC}/data/{o}/ies/{IES_UPE}") for o in ("online", "observatorio")])
+    tentar("instituicao petrolina", lambda: [gravar("instituicao", f"upe-petrolina_{o}.json", pedir_json(f"{SUC}/data/{o}/ies/{IES_PETROLINA}"),
+                                                    f"{SUC}/data/{o}/ies/{IES_PETROLINA}") for o in ("online", "observatorio")])
     atuais = []
 
     def programas():
@@ -154,6 +157,9 @@ def sucupira(base):
             gravar("programas", f"programas_{ano}.json", d, f"{SUC}/data/observatorio/ppg?query=ano-base:({ano});id-ies:({IES_UPE})")
 
     tentar("programas", programas)
+    tentar("programas petrolina", lambda: gravar("programas", "programas_petrolina.json",
+           consulta("/data/observatorio/ppg", [("ano-base", 2025), ("id-ies", IES_PETROLINA)], tamanho=500),
+           f"{SUC}/data/observatorio/ppg?query=ano-base:(2025);id-ies:({IES_PETROLINA})"))
     for p in atuais:
         i = p["idPrograma"]
         tentar(f"detalhe {i}", lambda: gravar("programas-detalhe", f"{i}.json", pedir_json(f"{SUC}/data/online/ppg/{i}"),

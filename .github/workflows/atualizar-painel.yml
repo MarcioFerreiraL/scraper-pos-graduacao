@@ -11,6 +11,10 @@ on:
         description: 'Anos a recalcular (ex.: 2025 ou 2025,2026). Vazio = anos em aberto do painel.'
         required: false
         default: ''
+      fontes:
+        description: 'Refazer também CAPES Dados Abertos, Geocapes e API da Sucupira (marcado)? Nas execuções agendadas isso acontece só em jan, abr, jul e out.'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,6 +33,7 @@ jobs:
     timeout-minutes: 60
     outputs:
       anos: ${{ steps.anos.outputs.anos }}
+      fontes: ${{ steps.fontes.outputs.fontes }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,6 +47,16 @@ jobs:
           [ -z "$ANOS" ] && ANOS="$(python scripts/perfis_upe.py anos-alvo)"
           echo "anos=$ANOS" >> "$GITHUB_OUTPUT"
           echo "Anos-alvo: $ANOS" >> "$GITHUB_STEP_SUMMARY"
+      - id: fontes
+        env:
+          PEDIDO: ${{ github.event.inputs.fontes }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          F=nao
+          [ "$PEDIDO" = "true" ] && F=sim
+          [ "$EVENTO" = "schedule" ] && [ $((10#$(date +%m) % 3)) -eq 1 ] && F=sim
+          echo "fontes=$F" >> "$GITHUB_OUTPUT"
+          echo "Refazer fontes abertas (CAPES, Geocapes, API Sucupira): $F" >> "$GITHUB_STEP_SUMMARY"
       - run: python scripts/perfis_upe.py listar-alvo "${{ steps.anos.outputs.anos }}"
       - uses: actions/upload-artifact@v4
         with:
@@ -71,8 +86,53 @@ jobs:
           path: 06-perfis-upe/detalhes      # só vínculos (sem nome nem Lattes/ORCID)
           retention-days: 2
 
+  # Fontes abertas: CAPES Dados Abertos (1 GB de CSV, só baixado e agregado aqui; nada disso vai para o git), Geocapes e API da Sucupira.
+  # Só os agregados (05-upe-totais, 03-geocapes/discentes_upe.json) são versionados; a pasta 02-sucupira-api segue como artefato para o painel.
+  # Se uma fonte estiver fora do ar, este job falha e o painel é gerado com os agregados que já estão no repositório.
+  fontes:
+    needs: listar
+    if: needs.listar.outputs.fontes == 'sim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: CAPES Dados Abertos
+        run: python3 -I scripts/baixar.py "$DADOS_POS" capes
+      - name: Conferir falhas da CAPES (não pode ter nenhuma)
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          f = json.load(open('scripts/falhas_capes.json', encoding='utf-8'))
+          for x in f: print('FALHA', x)
+          sys.exit(1 if f else 0)
+          PY
+      - name: Geocapes (se o site estiver fora do ar, mantém o arquivo já versionado)
+        run: |
+          python3 -I scripts/baixar.py "$DADOS_POS" geocapes || true
+          if [ ! -s scripts/falhas_geocapes.json ] || [ "$(python3 -I -c "import json;print(len(json.load(open('scripts/falhas_geocapes.json'))))")" != "0" ]; then
+            echo "::warning::Geocapes com falhas: mantido 03-geocapes/discentes_upe.json do repositório"
+            git checkout -- 03-geocapes/discentes_upe.json
+          fi
+      - name: Totais da UPE (sem nomes)
+        run: python3 -I scripts/agregar.py "$DADOS_POS"
+      - name: API da Sucupira (programas, cursos, disciplinas, atos normativos)
+        run: |
+          python3 -I scripts/baixar.py "$DADOS_POS" sucupira || true
+          python3 -I scripts/baixar_complemento_api.py "$DADOS_POS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fontes
+          path: |
+            05-upe-totais
+            03-geocapes/discentes_upe.json
+            02-sucupira-api
+          retention-days: 2
+
   painel:
-    needs: [listar, detalhar]
+    needs: [listar, detalhar, fontes]
+    if: ${{ !cancelled() && needs.listar.result == 'success' && needs.detalhar.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -84,6 +144,10 @@ jobs:
         with: { name: alvo, path: 06-perfis-upe }
       - uses: actions/download-artifact@v4
         with: { pattern: 'detalhes-*', path: 06-perfis-upe/detalhes, merge-multiple: true }
+      - name: Fontes abertas atualizadas (se o job rodou e deu certo)
+        if: needs.fontes.result == 'success'
+        uses: actions/download-artifact@v4
+        with: { name: fontes, path: . }
       - name: Página e listas da UPE nos anos-alvo
         run: python scripts/perfis_upe.py referencias-alvo "${{ needs.listar.outputs.anos }}"
       - name: Conferir (lista do site x perfis lidos)
@@ -98,7 +162,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add painel/
+          git add painel/ 05-upe-totais 03-geocapes/discentes_upe.json
           if git diff --cached --quiet; then echo "Sem mudanças no painel." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git commit -m "chore: atualiza o painel (anos ${{ needs.listar.outputs.anos }})"
           git push

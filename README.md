@@ -63,7 +63,7 @@ O workflow [`.github/workflows/atualizar-painel.yml`](.github/workflows/atualiza
 Limites e cuidados:
 - `painel/pessoas.json` (nacionalidade, titulação etc. de **todas** as pessoas) só é refeito na coleta completa, local. A atualização mensal o mantém.
 - Anos fechados podem ser revistos pela CAPES: **uma vez por ano** (depois que a CAPES fechar o ano, perto de dezembro) rode a coleta completa local e envie o `painel/` novo, ou chame o workflow com `anos` de vários anos (ex.: `2023,2024,2025`; leva mais horas).
-- `05-upe-totais/` não é atualizado pelo workflow: quando a CAPES publicar um ano novo, rode `baixar.py`, `filtrar_upe.py` e `agregar.py` localmente e copie os totais.
+- **Fontes abertas (trimestral)**: em janeiro, abril, julho e outubro (ou marcando `fontes` no disparo manual) um job `fontes` baixa a CAPES Dados Abertos (~1 GB, só em memória do runner), agrega com `agregar.py` e baixa o Geocapes e a API da Sucupira (programas, cursos, disciplinas e atos normativos). Só `05-upe-totais/` e `03-geocapes/discentes_upe.json` são commitados; a pasta da API segue como artefato para o `painel`. Se a CAPES tiver qualquer falha, o job falha, nada é gravado e o painel usa os agregados já versionados. O Geocapes fora do ar só mantém o arquivo anterior. `filtrar_upe.py` não entra: ele gera CSVs com nomes e não é necessário para os totais.
 - Cada job tem limite de 6 h no GitHub; com 2.700 pessoas por ano em aberto, cada um dos 4 jobs deve levar bem menos (não medido no Actions).
 
 Local, sem Actions: `python scripts/perfis_upe.py atualizar` (anos-alvo automáticos) ou `atualizar 2025`.
