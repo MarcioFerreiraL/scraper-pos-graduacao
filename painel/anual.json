@@ -43,18 +43,18 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 141,
-     "COLABORADOR": 42,
+     "COLABORADOR": 36,
      "VISITANTE": 1
     },
     "por_regime": {
-     "Integral": 146,
+     "Integral": 139,
      "Dedicação Exclusiva": 19,
-     "Parcial": 22
+     "Parcial": 20
     },
     "por_vinculo_ies": {
      "Servidor Público": 162,
-     "Aposentado": 3,
-     "Colaborador": 8,
+     "Aposentado": 2,
+     "Colaborador": 7,
      "CLT": 7
     }
    },
@@ -150,18 +150,18 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 150,
-     "COLABORADOR": 44,
+     "COLABORADOR": 40,
      "VISITANTE": 2
     },
     "por_regime": {
-     "Integral": 153,
+     "Integral": 146,
      "Dedicação Exclusiva": 21,
-     "Parcial": 29
+     "Parcial": 25
     },
     "por_vinculo_ies": {
      "Servidor Público": 171,
-     "Aposentado": 3,
-     "Colaborador": 12,
+     "Aposentado": 2,
+     "Colaborador": 10,
      "Bolsa de Fixação": 2,
      "CLT": 7
     }
@@ -257,19 +257,19 @@
    },
    "docentes": {
     "por_categoria": {
-     "COLABORADOR": 51,
+     "COLABORADOR": 50,
      "PERMANENTE": 180,
      "VISITANTE": 6
     },
     "por_regime": {
-     "Parcial": 45,
-     "Integral": 163,
+     "Parcial": 38,
+     "Integral": 155,
      "Dedicação Exclusiva": 43
     },
     "por_vinculo_ies": {
      "Servidor Público": 205,
-     "Aposentado": 3,
-     "Colaborador": 23,
+     "Aposentado": 2,
+     "Colaborador": 19,
      "Bolsa de Fixação": 4,
      "CLT": 6
     }
@@ -368,19 +368,19 @@
    },
    "docentes": {
     "por_categoria": {
-     "COLABORADOR": 51,
+     "COLABORADOR": 47,
      "PERMANENTE": 191,
      "VISITANTE": 5
     },
     "por_regime": {
-     "Parcial": 46,
-     "Integral": 158,
+     "Parcial": 38,
+     "Integral": 149,
      "Dedicação Exclusiva": 56
     },
     "por_vinculo_ies": {
      "Servidor Público": 212,
-     "Aposentado": 3,
-     "Colaborador": 23,
+     "Aposentado": 2,
+     "Colaborador": 20,
      "Bolsa de Fixação": 3,
      "CLT": 6
     }
@@ -479,18 +479,18 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 214,
-     "COLABORADOR": 56,
+     "COLABORADOR": 51,
      "VISITANTE": 4
     },
     "por_regime": {
-     "Integral": 132,
+     "Integral": 121,
      "Dedicação Exclusiva": 106,
-     "Parcial": 47
+     "Parcial": 42
     },
     "por_vinculo_ies": {
      "Servidor Público": 234,
-     "Colaborador": 25,
-     "Aposentado": 5,
+     "Colaborador": 23,
+     "Aposentado": 4,
      "Bolsa de Fixação": 4,
      "CLT": 4
     }
@@ -591,19 +591,19 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 228,
-     "COLABORADOR": 59,
+     "COLABORADOR": 52,
      "VISITANTE": 3
     },
     "por_regime": {
-     "Integral": 122,
+     "Integral": 109,
      "Dedicação Exclusiva": 129,
-     "Parcial": 52
+     "Parcial": 45
     },
     "por_vinculo_ies": {
      "Servidor Público": 245,
-     "Colaborador": 26,
+     "Colaborador": 24,
      "Bolsa de Fixação": 6,
-     "Aposentado": 5,
+     "Aposentado": 4,
      "CLT": 4
     }
    },
@@ -705,19 +705,19 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 239,
-     "COLABORADOR": 57,
+     "COLABORADOR": 50,
      "VISITANTE": 2
     },
     "por_regime": {
-     "Integral": 121,
+     "Integral": 107,
      "Dedicação Exclusiva": 139,
-     "Parcial": 52
+     "Parcial": 45
     },
     "por_vinculo_ies": {
      "Servidor Público": 253,
-     "Colaborador": 28,
+     "Colaborador": 26,
      "Bolsa de Fixação": 5,
-     "Aposentado": 5,
+     "Aposentado": 4,
      "CLT": 3
     }
    },
@@ -820,19 +820,19 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 237,
-     "COLABORADOR": 55,
+     "COLABORADOR": 48,
      "VISITANTE": 2
     },
     "por_regime": {
-     "Integral": 90,
+     "Integral": 77,
      "Dedicação Exclusiva": 160,
-     "Parcial": 55
+     "Parcial": 50
     },
     "por_vinculo_ies": {
      "Servidor Público": 248,
-     "Colaborador": 33,
+     "Colaborador": 32,
      "Bolsa de Fixação": 5,
-     "Aposentado": 2,
+     "Aposentado": 1,
      "CLT": 1
     }
    },
@@ -928,23 +928,23 @@
     "matriculados_por_grau": {
      "Mestrado Profissional": 317,
      "Doutorado": 278,
-     "Mestrado": 458
+     "Mestrado": 457
     },
     "ingressantes_perfil": 535
    },
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 274,
-     "COLABORADOR": 61
+     "COLABORADOR": 48
     },
     "por_regime": {
-     "Integral": 95,
+     "Integral": 81,
      "Dedicação Exclusiva": 188,
-     "Parcial": 66
+     "Parcial": 53
     },
     "por_vinculo_ies": {
      "Servidor Público": 283,
-     "Colaborador": 34,
+     "Colaborador": 32,
      "Bolsa de Fixação": 5,
      "Aposentado": 1,
      "CLT": 1
@@ -1040,7 +1040,7 @@
     },
     "matriculados_por_grau": {
      "Mestrado Profissional": 374,
-     "Mestrado": 478,
+     "Mestrado": 477,
      "Doutorado": 310
     },
     "ingressantes_perfil": 487
@@ -1048,17 +1048,17 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 283,
-     "COLABORADOR": 57,
+     "COLABORADOR": 39,
      "VISITANTE": 1
     },
     "por_regime": {
-     "Integral": 103,
+     "Integral": 81,
      "Dedicação Exclusiva": 190,
-     "Parcial": 65
+     "Parcial": 52
     },
     "por_vinculo_ies": {
      "Servidor Público": 285,
-     "Colaborador": 36,
+     "Colaborador": 34,
      "Aposentado": 1,
      "Bolsa de Fixação": 2,
      "CLT": 1
@@ -1159,25 +1159,25 @@
     },
     "matriculados_por_grau": {
      "Mestrado Profissional": 368,
-     "Mestrado": 498,
+     "Mestrado": 497,
      "Doutorado": 350
     },
     "ingressantes_perfil": 506
    },
    "docentes": {
     "por_categoria": {
-     "COLABORADOR": 64,
+     "COLABORADOR": 50,
      "PERMANENTE": 311,
      "VISITANTE": 1
     },
     "por_regime": {
      "Dedicação Exclusiva": 203,
-     "Integral": 119,
-     "Parcial": 76
+     "Integral": 97,
+     "Parcial": 62
     },
     "por_vinculo_ies": {
      "Servidor Público": 315,
-     "Colaborador": 45,
+     "Colaborador": 43,
      "Aposentado": 1,
      "Bolsa de Fixação": 2,
      "CLT": 1
@@ -1287,18 +1287,18 @@
    },
    "docentes": {
     "por_categoria": {
-     "COLABORADOR": 53,
+     "COLABORADOR": 41,
      "PERMANENTE": 330,
      "VISITANTE": 1
     },
     "por_regime": {
      "Dedicação Exclusiva": 207,
-     "Integral": 124,
-     "Parcial": 69
+     "Integral": 106,
+     "Parcial": 59
     },
     "por_vinculo_ies": {
      "Servidor Público": 326,
-     "Colaborador": 43,
+     "Colaborador": 41,
      "Aposentado": 1,
      "Bolsa de Fixação": 3,
      "CLT": 1
@@ -1411,19 +1411,19 @@
    "docentes": {
     "por_categoria": {
      "PERMANENTE": 392,
-     "COLABORADOR": 58,
+     "COLABORADOR": 45,
      "VISITANTE": 1
     },
     "por_regime": {
      "Dedicação Exclusiva": 214,
-     "None": 108,
-     "Parcial": 56,
-     "Integral": 109
+     "None": 84,
+     "Parcial": 49,
+     "Integral": 91
     },
     "por_vinculo_ies": {
      "Servidor Público": 369,
-     "Colaborador": 41,
-     "None": 37,
+     "Colaborador": 39,
+     "None": 26,
      "Bolsa de Fixação": 3,
      "CLT": 1
     }

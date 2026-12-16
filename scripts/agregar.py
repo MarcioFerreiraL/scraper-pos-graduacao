@@ -130,6 +130,7 @@ def faixa_meses(m):
 
 # Discentes: faixa etária, nacionalidade, país, ano de matrícula e tempo até a titulação (sem nome, documento, ano de nascimento nem orientador)
 perfil = C.defaultdict(set)
+pessoa_disc = C.defaultdict(set)   # (ano, dimensão, pessoa) -> valores nos vínculos de matriculado
 tempo = C.defaultdict(list)
 for r in ler("discentes", "SG_ENTIDADE_ENSINO"):
     chave = (r["AN_BASE"], r["CD_PROGRAMA_IES"], r["NM_PROGRAMA_IES"], r["DS_GRAU_ACADEMICO_DISCENTE"], r["NM_SITUACAO_DISCENTE"])
@@ -138,6 +139,8 @@ for r in ler("discentes", "SG_ENTIDADE_ENSINO"):
                      ("pais_nacionalidade", g(r, "NM_PAIS_NACIONALIDADE_DISCENTE")), ("ano_matricula", data_iso(g(r, "DT_MATRICULA_DISCENTE"))[:4]),
                      ("ano_situacao", data_iso(g(r, "DT_SITUACAO_DISCENTE"))[:4]), ("regiao_programa", g(r, "NM_REGIAO")), ("uf_programa", g(r, "SG_UF_PROGRAMA"))):
         perfil[(*chave, dim, vazio(val))].add(pid)
+        if r["NM_SITUACAO_DISCENTE"] == "MATRICULADO":
+            pessoa_disc[(r["AN_BASE"], dim, pid)].add(vazio(val))
     if r["NM_SITUACAO_DISCENTE"] == "TITULADO":
         m = g(r, "QT_MES_TITULACAO")
         perfil[(*chave, "tempo_titulacao", faixa_meses(m))].add(pid)
@@ -145,11 +148,30 @@ for r in ler("discentes", "SG_ENTIDADE_ENSINO"):
             tempo[chave].append(int(m))
 gravar("discentes_perfil.csv", ["ano", "codigo_programa", "programa", "grau", "situacao", "dimensao", "valor", "pessoas"],
        [[*k, len(v)] for k, v in sorted(perfil.items())])
+
+
+def unica(valores):
+    """Uma pessoa em dois programas pode ter dois valores; conta uma vez, no primeiro em ordem alfabética (a faixa etária e a bolsa não mudam no ano)."""
+    return sorted(valores)[0]
+
+
+def total_pessoas(por_pessoa, ordens=None):
+    """(ano, dimensão, pessoa) -> valores  =>  linhas (ano, dimensão, valor, pessoas distintas na UPE)."""
+    cont = C.Counter()
+    for (ano, dim, _), vals in por_pessoa.items():
+        ordem = (ordens or {}).get(dim)
+        v = next((o for o in ordem if o in vals), None) if ordem else None
+        cont[(ano, dim, v if v is not None else unica(vals))] += 1
+    return [[*k, n] for k, n in sorted(cont.items())]
+
+
+gravar("discentes_perfil_upe.csv", ["ano", "dimensao", "valor", "pessoas"], total_pessoas(pessoa_disc))
 gravar("tempo_titulacao.csv", ["ano", "codigo_programa", "programa", "grau", "titulados", "meses_media", "meses_mediana", "meses_min", "meses_max"],
        [[k[0], k[1], k[2], k[3], len(m), f"{sum(m) / len(m):.1f}", sorted(m)[len(m) // 2], min(m), max(m)] for k, m in sorted(tempo.items())])
 
 # Docentes: regime, vínculo, faixa etária, nacionalidade, titulação, bolsa de produtividade (sem nome, documento nem ano de nascimento)
 doc = C.defaultdict(set)
+pessoa_doc = C.defaultdict(set)
 for r in ler("docentes", "SG_ENTIDADE_ENSINO"):
     chave = (r["AN_BASE"], r["CD_PROGRAMA_IES"], r["NM_PROGRAMA_IES"])
     for dim, val in (("categoria", g(r, "DS_CATEGORIA_DOCENTE")), ("regime_trabalho", g(r, "DS_REGIME_TRABALHO")),
@@ -160,7 +182,11 @@ for r in ler("docentes", "SG_ENTIDADE_ENSINO"):
                      ("ies_titulacao", g(r, "SG_IES_TITULACAO", "NM_IES_TITULACAO")), ("pais_ies_titulacao", g(r, "NM_PAIS_IES_TITULACAO")),
                      ("ano_titulacao", g(r, "AN_TITULACAO"))):
         doc[(*chave, dim, vazio(val))].add(r["ID_PESSOA"])
+        pessoa_doc[(r["AN_BASE"], dim, r["ID_PESSOA"])].add(vazio(val))
 gravar("docentes_perfil.csv", ["ano", "codigo_programa", "programa", "dimensao", "valor", "pessoas"], [[*k, len(v)] for k, v in sorted(doc.items())])
+gravar("docentes_perfil_upe.csv", ["ano", "dimensao", "valor", "pessoas"],
+       total_pessoas(pessoa_doc, {"categoria": ["PERMANENTE", "COLABORADOR", "VISITANTE"], "regime_trabalho": ["DEDICAÇÃO EXCLUSIVA", "INTEGRAL", "PARCIAL"],
+                                  "vinculo_ies": ["SERVIDOR PÚBLICO", "COLABORADOR"]}))
 
 # Cursos de cada programa
 cur = {}

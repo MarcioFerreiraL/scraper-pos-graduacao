@@ -57,10 +57,17 @@ if T5.exists():
         for l in t['linhas']:
             if nome == 'discentes_perfil' and l[col['situacao']] != 'MATRICULADO' and l[col['dimensao']] != 'tempo_titulacao': continue
             agg[l[col['ano']]][l[col['dimensao']]][l[col['valor']]] += l[col[rotulo_pessoas]]
+        u = tabelas.get(nome + '_upe')   # cada pessoa uma vez em todos os programas: substitui as dimensões que ele traz
+        if u:
+            cu = {c: i for i, c in enumerate(u['colunas'])}
+            novo = C.defaultdict(lambda: C.defaultdict(C.Counter))
+            for l in u['linhas']: novo[l[cu['ano']]][l[cu['dimensao']]][l[cu['valor']]] += l[cu['pessoas']]
+            for ano, dims in novo.items():
+                for dim, cont in dims.items(): agg[ano][dim] = cont
         totais[nome] = {str(a): {d: dict(v.most_common()) for d, v in sorted(dims.items())} for a, dims in sorted(agg.items())}
     gravar(OUT / 'capes.json', {
         'fonte': 'CAPES Dados Abertos (Plataforma Sucupira), só linhas da UPE, agregadas por 01-capes-dados-abertos -> scripts/agregar.py',
-        'nota': 'tabelas[nome] = {colunas, linhas}. Contagens por programa; uma pessoa em dois programas conta nos dois, por isso os totais abaixo somam vínculos, não pessoas distintas. Discentes: totais só de matriculados (e do tempo de titulação dos titulados). Sem nomes, documentos nem datas de nascimento.',
+        'nota': 'tabelas[nome] = {colunas, linhas}. As tabelas por programa contam por programa (uma pessoa em dois programas conta nos dois); os totais abaixo vêm de *_perfil_upe e contam cada pessoa uma vez na UPE. Discentes: totais só de matriculados (e do tempo de titulação dos titulados). Sem nomes, documentos nem datas de nascimento.',
         'tabelas': tabelas, 'totais_upe': totais})
 
 # ---------- 2. geocapes.json ----------

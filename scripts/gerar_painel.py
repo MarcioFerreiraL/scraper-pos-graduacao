@@ -35,8 +35,10 @@ def ler_csv(nome):
 # ---------- 1. perfis ----------
 pessoas_ano = C.defaultdict(lambda: C.defaultdict(set))          # ano -> tipo -> ids
 disc_sit = C.defaultdict(lambda: C.defaultdict(set))             # ano -> situação -> ids
+grau_pessoa = C.defaultdict(lambda: C.defaultdict(set))          # ano -> pessoa -> graus dos vínculos de matriculado
 disc_grau = C.defaultdict(lambda: C.defaultdict(set))            # ano -> grau (matriculados) -> ids
 ingress = C.defaultdict(set)                                     # ano -> discentes com matrícula no ano
+doc_vals = C.defaultdict(lambda: C.defaultdict(lambda: C.defaultdict(set)))   # ano -> pessoa -> dimensão -> valores nos vínculos do ano
 doc_cat = C.defaultdict(lambda: C.defaultdict(set)); doc_reg = C.defaultdict(lambda: C.defaultdict(set)); doc_vinc = C.defaultdict(lambda: C.defaultdict(set))
 egr_ano = C.defaultdict(set)                                     # ano de egresso -> ids
 prog_pessoas = C.defaultdict(lambda: C.defaultdict(lambda: C.defaultdict(set)))   # idPrograma -> ano -> chave -> ids
@@ -64,13 +66,31 @@ for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
             pp[t].add(pid)
             if t == 'Discente':
                 sit = x.get('situacaoDiscente'); disc_sit[a][sit].add(pid); pp['sit:' + str(sit)].add(pid)
-                if sit == 'MATRICULADO': disc_grau[a][x.get('grauAcademico')].add(pid)
+                if sit == 'MATRICULADO': grau_pessoa[a][pid].add(x.get('grauAcademico'))
                 if ano_de(x.get('dataMatricula')) == a: ingress[a].add(pid); pp['ingressante'].add(pid)
             elif t == 'Docente':
                 cats = x.get('categorias') or []; cat = (cats[0].get('tipoCategoria') if cats else None) or 'SEM CATEGORIA'
-                doc_cat[a][cat].add(pid); doc_reg[a][x.get('tipoRegimeTrabalho')].add(pid); doc_vinc[a][x.get('tipoVinculoIes')].add(pid); pp['cat:' + cat].add(pid)
+                doc_vals[a][pid]['cat'].add(cat); doc_vals[a][pid]['reg'].add(x.get('tipoRegimeTrabalho')); doc_vals[a][pid]['vinc'].add(x.get('tipoVinculoIes')); pp['cat:' + cat].add(pid)
             elif t == 'Egresso': egr_ano[x.get('anoEgresso')].add(pid)
             elif t == 'Pós-doc': origem_pd[x.get('nomePaisIesOrigem')] += 1
+
+# Docente com vínculos em mais de um programa pode ter categoria, regime ou vínculo diferentes em cada um.
+# Cada gráfico de docentes conta a pessoa uma vez, pelo valor de maior precedência, para somar os docentes distintos.
+PRECEDENCIA = {'grau': ['Doutorado Profissional', 'Doutorado', 'Mestrado Profissional', 'Mestrado'],
+               'cat': ['PERMANENTE', 'COLABORADOR', 'VISITANTE'],
+               'reg': ['Dedicação Exclusiva', 'Integral', 'Parcial'],
+               'vinc': ['Servidor Público', 'Colaborador']}
+def principal(valores, ordem):
+    for v in ordem:
+        if v in valores: return v
+    return sorted(valores, key=str)[0]
+for a, por_pessoa in grau_pessoa.items():   # quem mudou de nível no ano conta uma vez, no nível mais alto
+    for pid, graus in por_pessoa.items(): disc_grau[a][principal(graus, PRECEDENCIA['grau'])].add(pid)
+for a, por_pessoa in doc_vals.items():
+    for pid, dims in por_pessoa.items():
+        doc_cat[a][principal(dims['cat'], PRECEDENCIA['cat'])].add(pid)
+        doc_reg[a][principal(dims['reg'], PRECEDENCIA['reg'])].add(pid)
+        doc_vinc[a][principal(dims['vinc'], PRECEDENCIA['vinc'])].add(pid)
 
 # ---------- 2. listas da UPE por ano ----------
 listas = {a: json.load(open(P6 / 'instituicao' / f'listas_{a}.json', encoding='utf-8')) for a in ANOS if (P6 / 'instituicao' / f'listas_{a}.json').exists()}
