@@ -69,21 +69,6 @@
     "até 2 anos": 57,
     "6 a 10 anos": 38,
     "11 a 20 anos": 9
-   },
-   "externo_duracao_meses": {
-    "25 a 48 meses": 49,
-    "49 a 96 meses": 7,
-    "até 12 meses": 346,
-    "(sem informação)": 626,
-    "13 a 24 meses": 85,
-    "mais de 96 meses": 1
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 760,
-    "EXAMINADOR EXTERNO": 208,
-    "OUTRO": 137,
-    "COORIENTADOR": 3,
-    "PÓS-DOC": 6
    }
   },
   "2014": {
@@ -154,21 +139,6 @@
     "até 2 anos": 78,
     "3 a 5 anos": 64,
     "11 a 20 anos": 9
-   },
-   "externo_duracao_meses": {
-    "25 a 48 meses": 22,
-    "13 a 24 meses": 80,
-    "(sem informação)": 853,
-    "49 a 96 meses": 4,
-    "até 12 meses": 398,
-    "mais de 96 meses": 3
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 958,
-    "EXAMINADOR EXTERNO": 238,
-    "OUTRO": 153,
-    "COORIENTADOR": 4,
-    "PÓS-DOC": 7
    }
   },
   "2015": {
@@ -244,21 +214,6 @@
     "6 a 10 anos": 89,
     "3 a 5 anos": 42,
     "11 a 20 anos": 7
-   },
-   "externo_duracao_meses": {
-    "25 a 48 meses": 23,
-    "13 a 24 meses": 19,
-    "(sem informação)": 1193,
-    "49 a 96 meses": 4,
-    "até 12 meses": 233,
-    "mais de 96 meses": 3
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1058,
-    "EXAMINADOR EXTERNO": 267,
-    "OUTRO": 137,
-    "COORIENTADOR": 9,
-    "PÓS-DOC": 4
    }
   },
   "2016": {
@@ -334,20 +289,6 @@
     "6 a 10 anos": 94,
     "3 a 5 anos": 53,
     "11 a 20 anos": 19
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 1416,
-    "até 12 meses": 137,
-    "25 a 48 meses": 8,
-    "mais de 96 meses": 1,
-    "13 a 24 meses": 2
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1131,
-    "EXAMINADOR EXTERNO": 260,
-    "OUTRO": 155,
-    "COORIENTADOR": 7,
-    "PÓS-DOC": 11
    }
   },
   "2017": {
@@ -431,20 +372,6 @@
     "Mestrado Profissional": 87,
     "Mestrado": 138,
     "Doutorado": 18
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 1194,
-    "25 a 48 meses": 143,
-    "49 a 96 meses": 73,
-    "mais de 96 meses": 20,
-    "até 12 meses": 560,
-    "13 a 24 meses": 233
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1698,
-    "EXAMINADOR EXTERNO": 298,
-    "OUTRO": 199,
-    "COORIENTADOR": 28
    },
    "posdoc_ano_inicio": {
     "2014": 1,
@@ -543,20 +470,6 @@
     "Mestrado": 153,
     "Mestrado Profissional": 119,
     "Doutorado": 34
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 1489,
-    "25 a 48 meses": 75,
-    "49 a 96 meses": 68,
-    "mais de 96 meses": 11,
-    "até 12 meses": 471,
-    "13 a 24 meses": 133
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1692,
-    "EXAMINADOR EXTERNO": 316,
-    "OUTRO": 204,
-    "COORIENTADOR": 35
    },
    "posdoc_ano_inicio": {
     "2018": 8,
@@ -658,20 +571,6 @@
     "Mestrado": 255,
     "Doutorado": 56
    },
-   "externo_duracao_meses": {
-    "(sem informação)": 1983,
-    "49 a 96 meses": 16,
-    "até 12 meses": 293,
-    "13 a 24 meses": 29,
-    "25 a 48 meses": 30,
-    "mais de 96 meses": 1
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1719,
-    "OUTRO": 185,
-    "EXAMINADOR EXTERNO": 404,
-    "COORIENTADOR": 44
-   },
    "posdoc_ano_inicio": {
     "2018": 8,
     "2019": 11,
@@ -771,20 +670,6 @@
     "Mestrado": 507,
     "Doutorado": 102
    },
-   "externo_duracao_meses": {
-    "25 a 48 meses": 17,
-    "49 a 96 meses": 19,
-    "(sem informação)": 2207,
-    "até 12 meses": 193,
-    "13 a 24 meses": 15,
-    "mais de 96 meses": 2
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1876,
-    "EXAMINADOR EXTERNO": 341,
-    "OUTRO": 185,
-    "COORIENTADOR": 51
-   },
    "posdoc_ano_inicio": {
     "2020": 2,
     "2018": 7,
@@ -882,20 +767,6 @@
     "Mestrado": 331,
     "Mestrado Profissional": 183,
     "Doutorado": 96
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 2469,
-    "13 a 24 meses": 42,
-    "49 a 96 meses": 54,
-    "25 a 48 meses": 84,
-    "até 12 meses": 132,
-    "mais de 96 meses": 5
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 2167,
-    "EXAMINADOR EXTERNO": 419,
-    "OUTRO": 121,
-    "COORIENTADOR": 79
    },
    "posdoc_ano_inicio": {
     "2021": 11,
@@ -997,20 +868,6 @@
     "Mestrado": 320,
     "Doutorado": 93,
     "Mestrado Profissional": 91
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 2180,
-    "até 12 meses": 89,
-    "25 a 48 meses": 49,
-    "49 a 96 meses": 32,
-    "mais de 96 meses": 3,
-    "13 a 24 meses": 21
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1741,
-    "EXAMINADOR EXTERNO": 434,
-    "OUTRO": 116,
-    "COORIENTADOR": 83
    },
    "posdoc_ano_inicio": {
     "2021": 11,
@@ -1115,20 +972,6 @@
     "Mestrado Profissional": 106,
     "Mestrado": 345,
     "Doutorado": 100
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 2310,
-    "49 a 96 meses": 12,
-    "mais de 96 meses": 5,
-    "25 a 48 meses": 29,
-    "até 12 meses": 62,
-    "13 a 24 meses": 24
-   },
-   "externo_tipo_participacao": {
-    "COORIENTADOR": 97,
-    "EXAMINADOR EXTERNO": 468,
-    "CO-AUTOR": 1781,
-    "OUTRO": 96
    },
    "posdoc_ano_inicio": {
     "2023": 12,
@@ -1241,20 +1084,6 @@
     "Mestrado Profissional": 164,
     "Mestrado": 371,
     "Doutorado": 137
-   },
-   "externo_duracao_meses": {
-    "(sem informação)": 2184,
-    "49 a 96 meses": 17,
-    "até 12 meses": 92,
-    "mais de 96 meses": 6,
-    "25 a 48 meses": 28,
-    "13 a 24 meses": 23
-   },
-   "externo_tipo_participacao": {
-    "CO-AUTOR": 1576,
-    "EXAMINADOR EXTERNO": 556,
-    "OUTRO": 119,
-    "COORIENTADOR": 99
    },
    "posdoc_ano_inicio": {
     "2024": 18,
@@ -1380,31 +1209,31 @@
   }
  },
  "geral": {
-  "perfis": 14287,
+  "perfis": 6364,
   "anos_de_atuacao": {
-   "4 a 5 anos": 2000,
-   "até 1 anos": 1882,
-   "3 a 3 anos": 1721,
-   "mais de 12 anos": 2394,
-   "9 a 12 anos": 3070,
-   "2 a 2 anos": 1183,
-   "6 a 8 anos": 2037
+   "4 a 5 anos": 1333,
+   "até 1 anos": 699,
+   "9 a 12 anos": 790,
+   "2 a 2 anos": 779,
+   "3 a 3 anos": 1407,
+   "6 a 8 anos": 985,
+   "mais de 12 anos": 371
   },
   "com_identificador_lattes": {
-   "True": 13526,
-   "False": 761
+   "True": 6310,
+   "False": 54
   },
   "com_identificador_orcid": {
-   "False": 11000,
-   "True": 3287
+   "False": 5137,
+   "True": 1227
   },
   "com_identificador_researcherid": {
-   "False": 13355,
-   "True": 932
+   "False": 6105,
+   "True": 259
   },
   "com_identificador_scopus": {
-   "False": 13439,
-   "True": 848
+   "False": 6147,
+   "True": 217
   }
  }
 }

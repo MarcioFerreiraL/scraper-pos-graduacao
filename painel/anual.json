@@ -18,13 +18,12 @@
   "2013": {
    "ano": 2013,
    "fechado": true,
-   "pessoas_distintas": 1670,
+   "pessoas_distintas": 808,
    "vinculos": {
     "docentes": 178,
     "discentes": 630,
     "egressos": 0,
-    "posdoc": 0,
-    "participantes_externos": 956
+    "posdoc": 0
    },
    "discentes": {
     "por_situacao": {
@@ -126,13 +125,12 @@
   "2014": {
    "ano": 2014,
    "fechado": true,
-   "pessoas_distintas": 1923,
+   "pessoas_distintas": 908,
    "vinculos": {
     "docentes": 192,
     "discentes": 716,
     "egressos": 0,
-    "posdoc": 0,
-    "participantes_externos": 1130
+    "posdoc": 0
    },
    "discentes": {
     "por_situacao": {
@@ -235,13 +233,12 @@
   "2015": {
    "ano": 2015,
    "fechado": true,
-   "pessoas_distintas": 2219,
+   "pessoas_distintas": 1134,
    "vinculos": {
     "docentes": 236,
     "discentes": 898,
     "egressos": 0,
-    "posdoc": 0,
-    "participantes_externos": 1223
+    "posdoc": 0
    },
    "discentes": {
     "por_situacao": {
@@ -347,13 +344,12 @@
   "2016": {
    "ano": 2016,
    "fechado": true,
-   "pessoas_distintas": 2451,
+   "pessoas_distintas": 1281,
    "vinculos": {
     "docentes": 243,
     "discentes": 1038,
     "egressos": 0,
-    "posdoc": 0,
-    "participantes_externos": 1296
+    "posdoc": 0
    },
    "discentes": {
     "por_situacao": {
@@ -458,13 +454,12 @@
   "2017": {
    "ano": 2017,
    "fechado": true,
-   "pessoas_distintas": 3204,
+   "pessoas_distintas": 1579,
    "vinculos": {
     "docentes": 269,
     "discentes": 1191,
     "egressos": 240,
-    "posdoc": 11,
-    "participantes_externos": 1820
+    "posdoc": 11
    },
    "discentes": {
     "por_situacao": {
@@ -572,13 +567,12 @@
   "2018": {
    "ano": 2018,
    "fechado": true,
-   "pessoas_distintas": 3379,
+   "pessoas_distintas": 1725,
    "vinculos": {
     "docentes": 283,
     "discentes": 1295,
     "egressos": 300,
-    "posdoc": 15,
-    "participantes_externos": 1862
+    "posdoc": 15
    },
    "discentes": {
     "por_situacao": {
@@ -687,13 +681,12 @@
   "2019": {
    "ano": 2019,
    "fechado": true,
-   "pessoas_distintas": 3653,
+   "pessoas_distintas": 1903,
    "vinculos": {
     "docentes": 291,
     "discentes": 1294,
     "egressos": 489,
-    "posdoc": 20,
-    "participantes_externos": 1979
+    "posdoc": 20
    },
    "discentes": {
     "por_situacao": {
@@ -803,13 +796,12 @@
   "2020": {
    "ano": 2020,
    "fechado": true,
-   "pessoas_distintas": 4048,
+   "pessoas_distintas": 2235,
    "vinculos": {
     "docentes": 287,
     "discentes": 1226,
     "egressos": 861,
-    "posdoc": 18,
-    "participantes_externos": 2089
+    "posdoc": 18
    },
    "discentes": {
     "por_situacao": {
@@ -919,13 +911,12 @@
   "2021": {
    "ano": 2021,
    "fechado": true,
-   "pessoas_distintas": 4267,
+   "pessoas_distintas": 2137,
    "vinculos": {
     "docentes": 322,
     "discentes": 1380,
     "egressos": 554,
-    "posdoc": 24,
-    "participantes_externos": 2372
+    "posdoc": 24
    },
    "discentes": {
     "por_situacao": {
@@ -1034,13 +1025,12 @@
   "2022": {
    "ano": 2022,
    "fechado": true,
-   "pessoas_distintas": 3996,
+   "pessoas_distintas": 2208,
    "vinculos": {
     "docentes": 323,
     "discentes": 1518,
     "egressos": 451,
-    "posdoc": 32,
-    "participantes_externos": 2020
+    "posdoc": 32
    },
    "discentes": {
     "por_situacao": {
@@ -1156,13 +1146,12 @@
   "2023": {
    "ano": 2023,
    "fechado": true,
-   "pessoas_distintas": 4226,
+   "pessoas_distintas": 2387,
    "vinculos": {
     "docentes": 362,
     "discentes": 1638,
     "egressos": 491,
-    "posdoc": 39,
-    "participantes_externos": 2081
+    "posdoc": 39
    },
    "discentes": {
     "por_situacao": {
@@ -1277,13 +1266,12 @@
   "2024": {
    "ano": 2024,
    "fechado": true,
-   "pessoas_distintas": 4458,
+   "pessoas_distintas": 2758,
    "vinculos": {
     "docentes": 372,
     "discentes": 1892,
     "egressos": 598,
-    "posdoc": 43,
-    "participantes_externos": 1981
+    "posdoc": 43
    },
    "discentes": {
     "por_situacao": {
@@ -1406,8 +1394,7 @@
     "docentes": 438,
     "discentes": 2154,
     "egressos": 0,
-    "posdoc": 46,
-    "participantes_externos": 0
+    "posdoc": 46
    },
    "discentes": {
     "por_situacao": {
@@ -1418,10 +1405,10 @@
      "TITULADO": 391
     },
     "matriculados_por_grau": {
-     "Doutorado": 488,
-     "Mestrado Profissional": 487,
+     "Doutorado Profissional": 72,
      "Mestrado": 674,
-     "Doutorado Profissional": 72
+     "Doutorado": 488,
+     "Mestrado Profissional": 487
     },
     "ingressantes_perfil": 798
    },
@@ -1432,10 +1419,10 @@
      "VISITANTE": 1
     },
     "por_regime": {
-     "Integral": 109,
      "Dedicação Exclusiva": 214,
      "None": 108,
-     "Parcial": 56
+     "Parcial": 56,
+     "Integral": 109
     },
     "por_vinculo_ies": {
      "Servidor Público": 369,

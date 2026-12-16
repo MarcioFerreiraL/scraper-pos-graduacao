@@ -18,7 +18,9 @@ C_ANUAL = _cache('anual.json'); C_PROG = _cache('programas.json'); C_PESS = _cac
 _anos_dados = [int(m.group(1)) for f in glob.glob(str(P6 / 'instituicao' / 'listas_*.json')) if (m := re.search(r'listas_(\d{4})\.json$', f))]
 _anos_dados += [int(a) for a in (C_ANUAL or {}).get('series', {})] + ALVO + [2025]
 ANOS = list(range(2013, max(_anos_dados) + 1))
-TIPOS = {'Docente': 'docentes', 'Discente': 'discentes', 'Egresso': 'egressos', 'Pós-doc': 'posdoc', 'Participante externo': 'participantes_externos'}
+TIPOS = {'Docente': 'docentes', 'Discente': 'discentes', 'Egresso': 'egressos', 'Pós-doc': 'posdoc'}
+
+PROPRIOS = {'Docente', 'Discente', 'Egresso', 'Pós-doc'}   # vínculos de gente da UPE; participante externo é de outra instituição e fica de fora
 
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').upper()) if unicodedata.category(c) != 'Mn').strip()
 def top(c, n=15): return [{'nome': k if k is not None else '(sem informação)', 'total': v} for k, v in c.most_common(n)]
@@ -43,7 +45,9 @@ todas = set(); nacion = C.Counter(); grau_tit = C.Counter(); ies_tit = C.Counter
 n_perfis = 0; n_vinc = 0
 prod_pessoa = C.Counter(); proj_pessoa = C.Counter()
 for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
-    d = json.load(open(f, encoding='utf-8')); n_perfis += 1; pid = d['idPessoa']; todas.add(pid)
+    d = json.load(open(f, encoding='utf-8')); pid = d['idPessoa']
+    if not any(x.get('idIes') == 5133 and x.get('tipoVinculo') in PROPRIOS for vs in d['vinculos_por_ano'].values() for x in vs or []): continue   # só participante externo (outra instituição): não entra
+    n_perfis += 1; todas.add(pid)
     nacion[d.get('nomePaisPessoa')] += 1; grau_tit[d.get('grauAcademico')] += 1
     sig = d.get('siglaIesTitulacao') or d.get('nomeIesTitulacao'); ies_tit[sig] += 1
     area_tit[d.get('nomeAreaTitulacao')] += 1; ano_tit[d.get('anoTitulacao')] += 1
@@ -52,7 +56,7 @@ for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
     for a, vs in d['vinculos_por_ano'].items():
         a = int(a)
         for x in vs or []:
-            if x.get('idIes') != 5133: continue
+            if x.get('idIes') != 5133 or x.get('tipoVinculo') not in PROPRIOS: continue
             n_vinc += 1; t = x['tipoVinculo']; pessoas_ano[a][t].add(pid)
             idp = x.get('idPrograma'); prog_nome.setdefault(idp, x.get('nomePrograma')); pp = prog_pessoas[idp][a]
             pp[t].add(pid)
@@ -64,7 +68,6 @@ for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
                 cats = x.get('categorias') or []; cat = (cats[0].get('tipoCategoria') if cats else None) or 'SEM CATEGORIA'
                 doc_cat[a][cat].add(pid); doc_reg[a][x.get('tipoRegimeTrabalho')].add(pid); doc_vinc[a][x.get('tipoVinculoIes')].add(pid); pp['cat:' + cat].add(pid)
             elif t == 'Egresso': egr_ano[x.get('anoEgresso')].add(pid)
-            elif t == 'Participante externo': origem_ext[a][x.get('siglaIesOrigem') or x.get('sigleIesOrigem') or x.get('nomeIesOrigem')] += 1
             elif t == 'Pós-doc': origem_pd[x.get('nomePaisIesOrigem')] += 1
 
 # ---------- 2. listas da UPE por ano ----------
@@ -207,9 +210,8 @@ if not C_PESS: (OUT / 'pessoas.json').write_text(json.dumps({
     'ano_titulacao': {str(k): v for k, v in sorted(ano_tit.items(), key=lambda kv: str(kv[0]))},
     'egressos_por_ano_de_egresso': {str(k): len(v) for k, v in sorted(egr_ano.items(), key=lambda kv: str(kv[0]))},
     'posdoc_pais_de_origem': top(origem_pd, 10),
-    'participantes_externos_origem_por_ano': {str(a): top(c, 10) for a, c in sorted(origem_ext.items())},
     'distribuicao_producoes_por_pessoa': {str(k): v for k, v in sorted(prod_pessoa.items())},
-    'nota': 'Sem nomes nem identificadores. Contagens de pessoas distintas por categoria.'}, ensure_ascii=False, indent=1), encoding='utf-8')
+    'nota': 'Sem nomes nem identificadores. Contagens de pessoas distintas por categoria, só de quem tem vínculo próprio com a UPE (docente, discente, egresso ou pós-doc); participantes externos, de outras instituições, ficam de fora.'}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # ---------- 5. qualidade ----------
 dif = []

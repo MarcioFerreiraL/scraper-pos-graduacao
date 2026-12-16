@@ -38,3 +38,6 @@ Tudo o que as fontes públicas trazem e o painel antigo descartava, **sem CPF, d
 
 Limites: contagens de `capes.json` por programa não somam pessoas distintas (quem está em dois programas conta nos dois). `listas/2025.json` está vazio até a CAPES fechar o ano.
 
+
+## Só gente da UPE
+`pessoas.json`, `pessoas_extra.json` e `anual.json` contam só quem tem vínculo próprio com a UPE (docente, discente, egresso ou pós-doc, `idIes` 5133). Participantes externos, que são de outras instituições, não entram em nenhuma contagem, e `participantes_externos` e `participantes_externos_origem_por_ano` deixaram de ser gravados.

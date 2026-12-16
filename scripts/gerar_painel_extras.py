@@ -13,6 +13,7 @@ import os, re, csv, json, glob, collections as C, pathlib
 RAIZ = pathlib.Path(os.environ.get('DADOS_POS') or pathlib.Path.cwd() / 'dados').resolve()
 P6 = RAIZ / '06-perfis-upe'; API = RAIZ / '02-sucupira-api'; OUT = RAIZ / 'painel'; OUT.mkdir(exist_ok=True)
 ALVO = sorted({int(x) for x in os.environ.get('ANOS_ALVO', '').replace(' ', '').split(',') if x})
+PROPRIOS = {'Docente', 'Discente', 'Egresso', 'Pós-doc'}
 IES = 5133
 
 
@@ -139,7 +140,9 @@ if (P6 / 'detalhes').exists():
     novo = C.defaultdict(lambda: C.defaultdict(C.Counter))
     geral = C.defaultdict(C.Counter); n_perfis = 0
     for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
-        d = json.load(open(f, encoding='utf-8')); n_perfis += 1
+        d = json.load(open(f, encoding='utf-8'))
+        if not any(x.get('idIes') == IES and x.get('tipoVinculo') in PROPRIOS for vs in d['vinculos_por_ano'].values() for x in vs or []): continue   # só participante externo: outra instituição
+        n_perfis += 1
         ident = d.get('identificadores') or {}
         for k in ('orcid', 'lattes', 'scopus', 'researcherid'): geral['com_identificador_' + k][bool(ident.get(k))] += 1
         geral['anos_de_atuacao'][faixa(len(d.get('anos_disponiveis') or []), [1, 2, 3, 5, 8, 12], ' anos')] += 1
@@ -149,6 +152,7 @@ if (P6 / 'detalhes').exists():
             for x in vs or []:
                 if x.get('idIes') != IES: continue
                 t = x.get('tipoVinculo'); N = novo[a]
+                if t not in PROPRIOS: continue
                 if t == 'Docente':
                     N['docente_carga_horaria_ies'][faixa(x.get('cargaHorariaVinculoIes'), [10, 20, 30, 40], 'h')] += 1
                     ini, fim = ano_de(x.get('inicioVinculoIes')), ano_de(x.get('fimVinculoIes'))
@@ -169,10 +173,6 @@ if (P6 / 'detalhes').exists():
                 elif t == 'Pós-doc':
                     N['posdoc_duracao_meses'][faixa(meses(x.get('inicio'), x.get('fim')), [6, 12, 24, 36], ' meses')] += 1
                     N['posdoc_ano_inicio'][str(ano_de(x.get('inicio')) or '(sem informação)')] += 1
-                elif t == 'Participante externo':
-                    for p in x.get('participacoes') or []:
-                        N['externo_tipo_participacao'][p.get('tipoParticipacao') or '(sem informação)'] += 1
-                        N['externo_duracao_meses'][faixa(meses(p.get('inicio'), p.get('fim')), [12, 24, 48, 96], ' meses')] += 1
                 elif t == 'Egresso':
                     N['egresso_por_grau'][x.get('grauAcademico') or '(sem informação)'] += 1
     for a, dims in novo.items():
