@@ -124,6 +124,12 @@ def dedup(regs):
     vistos = set(); res = []
     for r in regs:
         if not isinstance(r, dict) or '_erro_item' in r: res.append(r); continue
+        # Cada registro da Sucupira tem id próprio: o mesmo trabalho ligado a dois programas são dois registros e os dois contam.
+        # Só o mesmo id repetido (páginas que se sobrepõem) é duplicata.
+        if r.get('id') is not None:
+            k = f"id:{r['id']}"
+            if k in vistos: continue
+            vistos.add(k); res.append(r); continue
         aut = ';'.join(sorted(str(a.get('nomePessoa') or a.get('nome') or a) for a in (r.get('autores') or [])))
         k = hashlib.sha1(f"{r.get('titulo') or r.get('nomeProducao') or r.get('id')}|{aut}".encode()).hexdigest()
         if k in vistos: continue
