@@ -136,7 +136,7 @@ for r in ler("discentes", "SG_ENTIDADE_ENSINO"):
     pid = r["ID_PESSOA"]
     for dim, val in (("faixa_etaria", g(r, "DS_FAIXA_ETARIA")), ("tipo_nacionalidade", g(r, "DS_TIPO_NACIONALIDADE_DISCENTE")),
                      ("pais_nacionalidade", g(r, "NM_PAIS_NACIONALIDADE_DISCENTE")), ("ano_matricula", data_iso(g(r, "DT_MATRICULA_DISCENTE"))[:4]),
-                     ("regiao_programa", g(r, "NM_REGIAO")), ("uf_programa", g(r, "SG_UF_PROGRAMA"))):
+                     ("ano_situacao", data_iso(g(r, "DT_SITUACAO_DISCENTE"))[:4]), ("regiao_programa", g(r, "NM_REGIAO")), ("uf_programa", g(r, "SG_UF_PROGRAMA"))):
         perfil[(*chave, dim, vazio(val))].add(pid)
     if r["NM_SITUACAO_DISCENTE"] == "TITULADO":
         m = g(r, "QT_MES_TITULACAO")
@@ -215,7 +215,7 @@ for arq in sorted((capes / "bolsistas-dpb").glob("*.csv")):
                 continue
             k = (g(r, "AN_REFERENCIA"), g(r, "SG_PROGRAMA_CAPES"), g(r, "DS_NIVEL"), g(r, "CD_PROGRAMA_PPG"), g(r, "NM_PROGRAMA_PPG"),
                  g(r, "CD_CONCEITO_PROGRAMA", "CONCEITO_ANO"), g(r, "NM_GRANDE_AREA_ANO", "NM_GRANDE_AREA"), g(r, "NM_AREA_AVALIACAO_ANO", "NM_AREA_AVALIACAO"),
-                 g(r, "SG_IES_ORIGEM"), g(r, "SG_UF_IES_ORIGEM"), g(r, "NM_MUNICIPIO_PPG", "NM_MUNICIPIO_IES_ESTUDO"), arq.name.split("-")[3])
+                 g(r, "SG_IES_ORIGEM"), g(r, "SG_UF_IES_ORIGEM"), g(r, "NM_REGIAO_IES_ORIGEM"), g(r, "CS_STATUS_JURIDICO_IES_ORIGEM"), g(r, "NM_MUNICIPIO_IES_ORIGEM"), g(r, "NM_MUNICIPIO_PPG", "NM_MUNICIPIO_IES_ESTUDO"), arq.name.split("-")[3])
             a = bd[k]
             a[0] += 1
             a[1] += numero(g(r, "QT_BOLSA_ANO"))
@@ -223,5 +223,5 @@ for arq in sorted((capes / "bolsistas-dpb").glob("*.csv")):
             a[3] += numero(g(r, "QT_TAXA_ANO"))
             a[4] += numero(g(r, "VL_TAXA_ANO"))
 gravar("bolsistas_dpb.csv", ["ano", "programa_capes", "nivel", "codigo_programa", "programa", "conceito", "grande_area", "area_avaliacao", "ies_origem",
-                             "uf_origem", "municipio_programa", "conjunto", "linhas", "qt_bolsa_ano", "valor_bolsa_ano_reais", "qt_taxa_ano", "valor_taxa_ano_reais"],
+                             "uf_origem", "regiao_origem", "status_juridico_origem", "municipio_origem", "municipio_programa", "conjunto", "linhas", "qt_bolsa_ano", "valor_bolsa_ano_reais", "qt_taxa_ano", "valor_taxa_ano_reais"],
        [[*k, a[0], f"{a[1]:.0f}", f"{a[2]:.2f}", f"{a[3]:.0f}", f"{a[4]:.2f}"] for k, a in sorted(bd.items())])
