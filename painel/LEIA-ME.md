@@ -22,3 +22,19 @@ Gerado em 05/12/2026 por `scripts/gerar_painel.py` (JSONs) e `scripts/gerar_apre
 
 ## bolsas.json (planilha de bolsas da PROPEGI)
 Gerado por `scripts/bolsas_planilha.py` a partir da planilha "Acompanhamento de bolsas" (baixada como `.xlsx`; a planilha tem nomes e CPF e **não vai para o git**). Só agregados: `totais` (ativas e canceladas por nível), `por_fomento` (CAPES, FACEPE, CNPq, PFA, PIBPG-CNPq, PROEB etc., com as grafias agrupadas) e `por_programa` (nível, ativas, canceladas e bolsas por fomento). `qualidade` lista abas lidas, linhas sem fomento, grafias agrupadas e quantos CPFs aparecem repetidos. Não é atualizado pelo workflow do GitHub Actions (a planilha é privada): rode no computador e comite o arquivo.
+
+## Campos públicos extras (scripts/gerar_painel_extras.py)
+Tudo o que as fontes públicas trazem e o painel antigo descartava, **sem CPF, documento, nome de discente/docente/bolsista, data de nascimento, orientador, Lattes nem ORCID**.
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `capes.json` | Todas as tabelas de `05-upe-totais` (`tabelas[nome] = {colunas, linhas}`) e `totais_upe` por ano. Discentes: faixa etária, nacionalidade, país, ano de matrícula, tempo até a titulação (faixas, média e mediana por programa). Docentes: categoria, regime, vínculo, faixa etária, nacionalidade, doutor, bolsa de produtividade, titulação (grau, área, IES, país, ano). Cursos, áreas e especialidades dos programas, concessão de bolsas e custeio com área e município, e **bolsistas da DPB** (quantidade e valor em reais por programa, nível, fonte e IES de origem; a UPE aparece como `FESP/UPE` em 2023 e 2024) |
+| `geocapes.json` | Geocapes da UPE: discentes, docentes (permanentes, colaboradores, visitantes), programas por nível e bolsas por tipo |
+| `programas_extra.json` | Por `idPrograma`: coordenador e contato institucional, endereço, cursos completos, áreas e linhas com início e fim, instituições e **lista de disciplinas por ano** |
+| `pessoas_extra.json` | `por_ano`: carga horária, tempo na IES, admissões e saídas de docentes, atividades quantitativas, discentes por curso e orientação, duração de pós-doc, participações de externos, egressos por grau. `geral`: anos de atuação e quantos perfis têm Lattes, ORCID, Scopus (só a contagem) |
+| `listas/AAAA.json` | Produções, projetos de pesquisa e teses/dissertações do ano com título, tipo, programa e data (produção também com o número de autores). Sem autores nem responsáveis |
+| `bolsas.json` → `cronograma` | Da planilha da PROPEGI: início do curso e da bolsa por ano, término previsto por mês, duração prevista e quantas linhas têm observação (o texto não é guardado) |
+| `programas.json` → `atos_normativos[].url/descricao` | Link da portaria no Diário Oficial e descrição do ato |
+
+Limites: contagens de `capes.json` por programa não somam pessoas distintas (quem está em dois programas conta nos dois). `listas/2025.json` está vazio até a CAPES fechar o ano.
+

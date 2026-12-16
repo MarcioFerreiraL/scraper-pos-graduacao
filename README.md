@@ -16,6 +16,7 @@ Irmão do [scraper-dgp](../scraper-dgp), que faz o mesmo para os grupos de pesqu
 | 5 | `scripts/gerar_readmes.py <dataset>` | Escreve o README de cada pasta do dataset | só Python |
 | 6 | `scripts/perfis_upe.py <modo>` | Coleta no Observatório (Playwright) | Playwright |
 | 7 | `scripts/gerar_painel.py` | Gera `painel/*.json` (agregados para o dashboard) | só Python |
+| 7b | `scripts/gerar_painel_extras.py` | Gera `painel/capes.json`, `geocapes.json`, `programas_extra.json`, `pessoas_extra.json` e `listas/AAAA.json` (campos públicos que antes se perdiam; sem CPF, nomes de pessoas nem Lattes) | só Python |
 | 8 | `scripts/gerar_apresentacao.py` | Gera `painel/apresentacao.html` (arquivo único) | só Python |
 | 9 | `scripts/bolsas_planilha.py [planilha.xlsx]` | Lê a planilha de acompanhamento de bolsas da PROPEGI e grava `painel/bolsas.json` (só agregados: bolsas por programa e órgão de fomento, ativas e canceladas) | só Python + a planilha baixada como `.xlsx` |
 

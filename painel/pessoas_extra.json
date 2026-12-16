@@ -1,0 +1,1410 @@
+{
+ "nota": "Contagens agregadas dos perfis do Observatório (vínculos com a UPE). Sem nomes, ids, Lattes, ORCID nem datas de nascimento.",
+ "por_ano": {
+  "2013": {
+   "discente_ano_matricula": {
+    "2013": 258,
+    "2011": 178,
+    "2012": 168,
+    "2009": 25,
+    "2010": 7,
+    "2005": 1
+   },
+   "discente_com_orientador_principal": {
+    "True": 626,
+    "False": 11
+   },
+   "discente_orientadores": {
+    "1 a 1": 591,
+    "2 a 2": 36,
+    "até 0": 10
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 56,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 42,
+    "CIENCIAS DA SAUDE": 69,
+    "ENGENHARIA CIVIL": 47,
+    "EDUCAÇÃO FÍSICA": 48,
+    "Enfermagem": 31,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 38,
+    "ENGENHARIA DA COMPUTAÇÃO": 56,
+    "ODONTOLOGIA": 107,
+    "Engenharia de Sistemas": 44,
+    "Letras": 20,
+    "Tecnologia da Energia": 43,
+    "PERICIAS FORENSES": 36
+   },
+   "docente_admitidos_no_ano": {
+    "total": 36
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 426,
+    "doutoradoAcademico": 77,
+    "mestradoProfissional": 112,
+    "disciplinaGraduacao": 248,
+    "cargaHorariaGraduacao": 22987,
+    "projetoFinal": 145,
+    "iniciacaoCientifica": 99,
+    "tutoria": 5
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 169,
+    "11 a 20h": 16,
+    "21 a 30h": 6,
+    "(sem informação)": 6,
+    "até 10h": 5
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 15,
+    "11 a 20h": 102,
+    "31 a 40h": 49,
+    "até 10h": 40
+   },
+   "docente_saidas_no_ano": {
+    "total": 7
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 15,
+    "3 a 5 anos": 83,
+    "até 2 anos": 57,
+    "6 a 10 anos": 38,
+    "11 a 20 anos": 9
+   },
+   "externo_duracao_meses": {
+    "25 a 48 meses": 49,
+    "49 a 96 meses": 7,
+    "até 12 meses": 346,
+    "(sem informação)": 626,
+    "13 a 24 meses": 85,
+    "mais de 96 meses": 1
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 760,
+    "EXAMINADOR EXTERNO": 208,
+    "OUTRO": 137,
+    "COORIENTADOR": 3,
+    "PÓS-DOC": 6
+   }
+  },
+  "2014": {
+   "discente_ano_matricula": {
+    "2013": 249,
+    "2014": 290,
+    "2011": 41,
+    "2012": 146
+   },
+   "discente_com_orientador_principal": {
+    "True": 710,
+    "False": 16
+   },
+   "discente_orientadores": {
+    "1 a 1": 673,
+    "2 a 2": 39,
+    "até 0": 14
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 66,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 40,
+    "Tecnologia da Energia": 62,
+    "ENGENHARIA CIVIL": 48,
+    "EDUCAÇÃO FÍSICA": 52,
+    "Enfermagem": 42,
+    "CIENCIAS DA SAUDE": 64,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 37,
+    "ENGENHARIA DA COMPUTAÇÃO": 64,
+    "Engenharia de Sistemas": 56,
+    "PERICIAS FORENSES": 31,
+    "Letras": 39,
+    "Ciências da Saúde": 15,
+    "ODONTOLOGIA": 90,
+    "Mestrado Profissional em Educação": 20
+   },
+   "docente_admitidos_no_ano": {
+    "total": 24
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 438,
+    "doutoradoAcademico": 90,
+    "disciplinaGraduacao": 287,
+    "cargaHorariaGraduacao": 23640,
+    "projetoFinal": 214,
+    "iniciacaoCientifica": 119,
+    "mestradoProfissional": 174,
+    "tutoria": 10
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 177,
+    "11 a 20h": 17,
+    "(sem informação)": 10,
+    "21 a 30h": 7,
+    "até 10h": 7
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 17,
+    "11 a 20h": 121,
+    "31 a 40h": 53,
+    "até 10h": 42
+   },
+   "docente_saidas_no_ano": {
+    "total": 5
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 12,
+    "6 a 10 anos": 55,
+    "até 2 anos": 78,
+    "3 a 5 anos": 64,
+    "11 a 20 anos": 9
+   },
+   "externo_duracao_meses": {
+    "25 a 48 meses": 22,
+    "13 a 24 meses": 80,
+    "(sem informação)": 853,
+    "49 a 96 meses": 4,
+    "até 12 meses": 398,
+    "mais de 96 meses": 3
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 958,
+    "EXAMINADOR EXTERNO": 238,
+    "OUTRO": 153,
+    "COORIENTADOR": 4,
+    "PÓS-DOC": 7
+   }
+  },
+  "2015": {
+   "discente_ano_matricula": {
+    "2013": 198,
+    "2014": 279,
+    "2015": 386,
+    "2012": 17,
+    "2011": 22
+   },
+   "discente_com_orientador_principal": {
+    "True": 859,
+    "False": 43
+   },
+   "discente_orientadores": {
+    "1 a 1": 815,
+    "2 a 2": 43,
+    "até 0": 42,
+    "mais de 2": 2
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 67,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 41,
+    "Tecnologia da Energia": 77,
+    "ENGENHARIA DA COMPUTAÇÃO": 71,
+    "ODONTOLOGIA": 102,
+    "Engenharia de Sistemas": 58,
+    "Mestrado Profissional em Educação": 45,
+    "Enfermagem": 44,
+    "CIENCIAS DA SAUDE": 59,
+    "ENFERMAGEM": 10,
+    "PERICIAS FORENSES": 27,
+    "EDUCAÇÃO FÍSICA": 67,
+    "Letras": 67,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 40,
+    "ENGENHARIA CIVIL": 61,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 15,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 26,
+    "Ciências da Saúde": 25
+   },
+   "docente_admitidos_no_ano": {
+    "total": 51
+   },
+   "docente_atividades_quantitativo": {
+    "projetoFinal": 141,
+    "mestradoAcademico": 455,
+    "doutoradoAcademico": 135,
+    "disciplinaGraduacao": 256,
+    "iniciacaoCientifica": 125,
+    "cargaHorariaGraduacao": 21268,
+    "mestradoProfissional": 260,
+    "tutoria": 9
+   },
+   "docente_carga_horaria_ies": {
+    "(sem informação)": 20,
+    "31 a 40h": 216,
+    "11 a 20h": 17,
+    "21 a 30h": 7,
+    "até 10h": 7
+   },
+   "docente_carga_horaria_programa": {
+    "até 10h": 44,
+    "21 a 30h": 16,
+    "11 a 20h": 154,
+    "31 a 40h": 63
+   },
+   "docente_saidas_no_ano": {
+    "total": 6
+   },
+   "docente_tempo_na_ies": {
+    "até 2 anos": 114,
+    "mais de 20 anos": 15,
+    "6 a 10 anos": 89,
+    "3 a 5 anos": 42,
+    "11 a 20 anos": 7
+   },
+   "externo_duracao_meses": {
+    "25 a 48 meses": 23,
+    "13 a 24 meses": 19,
+    "(sem informação)": 1193,
+    "49 a 96 meses": 4,
+    "até 12 meses": 233,
+    "mais de 96 meses": 3
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1058,
+    "EXAMINADOR EXTERNO": 267,
+    "OUTRO": 137,
+    "COORIENTADOR": 9,
+    "PÓS-DOC": 4
+   }
+  },
+  "2016": {
+   "discente_ano_matricula": {
+    "2015": 369,
+    "2016": 396,
+    "2013": 31,
+    "2014": 247,
+    "2012": 6,
+    "2011": 3
+   },
+   "discente_com_orientador_principal": {
+    "True": 1046,
+    "False": 6
+   },
+   "discente_orientadores": {
+    "2 a 2": 44,
+    "1 a 1": 1003,
+    "até 0": 5
+   },
+   "discente_por_curso": {
+    "ENGENHARIA DA COMPUTAÇÃO": 90,
+    "ODONTOLOGIA": 94,
+    "Engenharia de Sistemas": 66,
+    "Mestrado Profissional em Educação": 69,
+    "EDUCAÇÃO FÍSICA": 73,
+    "CIENCIAS DA SAUDE": 57,
+    "ENFERMAGEM": 20,
+    "Letras": 61,
+    "PERICIAS FORENSES": 41,
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 62,
+    "Enfermagem": 47,
+    "Tecnologia da Energia": 101,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 50,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 38,
+    "ENGENHARIA CIVIL": 70,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 30,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 48,
+    "Ciências da Saúde": 35
+   },
+   "docente_admitidos_no_ano": {
+    "total": 23
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 508,
+    "doutoradoAcademico": 162,
+    "disciplinaGraduacao": 301,
+    "mestradoProfissional": 364,
+    "cargaHorariaGraduacao": 20726,
+    "tutoria": 33,
+    "projetoFinal": 152,
+    "iniciacaoCientifica": 134
+   },
+   "docente_carga_horaria_ies": {
+    "(sem informação)": 26,
+    "31 a 40h": 224,
+    "11 a 20h": 15,
+    "21 a 30h": 7,
+    "até 10h": 6
+   },
+   "docente_carga_horaria_programa": {
+    "até 10h": 47,
+    "21 a 30h": 12,
+    "11 a 20h": 166,
+    "31 a 40h": 59
+   },
+   "docente_saidas_no_ano": {
+    "total": 6
+   },
+   "docente_tempo_na_ies": {
+    "até 2 anos": 98,
+    "mais de 20 anos": 14,
+    "6 a 10 anos": 94,
+    "3 a 5 anos": 53,
+    "11 a 20 anos": 19
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 1416,
+    "até 12 meses": 137,
+    "25 a 48 meses": 8,
+    "mais de 96 meses": 1,
+    "13 a 24 meses": 2
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1131,
+    "EXAMINADOR EXTERNO": 260,
+    "OUTRO": 155,
+    "COORIENTADOR": 7,
+    "PÓS-DOC": 11
+   }
+  },
+  "2017": {
+   "discente_ano_matricula": {
+    "2017": 416,
+    "2015": 327,
+    "2016": 392,
+    "2014": 52,
+    "2013": 21,
+    "2012": 2
+   },
+   "discente_com_orientador_principal": {
+    "True": 1177,
+    "False": 33
+   },
+   "discente_orientadores": {
+    "1 a 1": 1079,
+    "2 a 2": 106,
+    "até 0": 21,
+    "mais de 2": 4
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 63,
+    "ENGENHARIA DA COMPUTAÇÃO": 86,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 70,
+    "ODONTOLOGIA": 122,
+    "Engenharia de Sistemas": 69,
+    "Mestrado Profissional em Educação": 98,
+    "Tecnologia da Energia": 119,
+    "EDUCAÇÃO FÍSICA": 83,
+    "CIENCIAS DA SAUDE": 54,
+    "ENFERMAGEM": 31,
+    "ENGENHARIA CIVIL": 76,
+    "Letras": 63,
+    "PERICIAS FORENSES": 36,
+    "Enfermagem": 49,
+    "Ciência e Tecnologia Ambiental": 12,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 49,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 47,
+    "Ciências da Saúde": 49,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 34
+   },
+   "docente_admitidos_no_ano": {
+    "total": 46
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 530,
+    "doutoradoAcademico": 205,
+    "disciplinaGraduacao": 612,
+    "cargaHorariaGraduacao": 53523,
+    "projetoFinal": 294,
+    "mestradoProfissional": 441,
+    "iniciacaoCientifica": 266,
+    "tutoria": 49
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 259,
+    "(sem informação)": 23,
+    "21 a 30h": 6,
+    "11 a 20h": 14,
+    "até 10h": 6
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 12,
+    "11 a 20h": 195,
+    "até 10h": 69,
+    "31 a 40h": 41,
+    "mais de 40h": 1
+   },
+   "docente_saidas_no_ano": {
+    "total": 18
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 11,
+    "6 a 10 anos": 85,
+    "3 a 5 anos": 60,
+    "até 2 anos": 124,
+    "11 a 20 anos": 28
+   },
+   "egresso_por_grau": {
+    "Mestrado Profissional": 87,
+    "Mestrado": 138,
+    "Doutorado": 18
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 1194,
+    "25 a 48 meses": 143,
+    "49 a 96 meses": 73,
+    "mais de 96 meses": 20,
+    "até 12 meses": 560,
+    "13 a 24 meses": 233
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1698,
+    "EXAMINADOR EXTERNO": 298,
+    "OUTRO": 199,
+    "COORIENTADOR": 28
+   },
+   "posdoc_ano_inicio": {
+    "2014": 1,
+    "2015": 2,
+    "2013": 2,
+    "2017": 2,
+    "2016": 4
+   },
+   "posdoc_duracao_meses": {
+    "mais de 36 meses": 3,
+    "13 a 24 meses": 1,
+    "25 a 36 meses": 4,
+    "7 a 12 meses": 3
+   }
+  },
+  "2018": {
+   "discente_ano_matricula": {
+    "2017": 398,
+    "2018": 425,
+    "2016": 353,
+    "2015": 86,
+    "2014": 34,
+    "2012": 1,
+    "2013": 6
+   },
+   "discente_com_orientador_principal": {
+    "True": 1273,
+    "False": 30
+   },
+   "discente_orientadores": {
+    "1 a 1": 1167,
+    "até 0": 24,
+    "2 a 2": 107,
+    "mais de 2": 5
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 62,
+    "CIENCIAS DA SAUDE": 61,
+    "ENGENHARIA DA COMPUTAÇÃO": 80,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 84,
+    "ODONTOLOGIA": 119,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 40,
+    "Tecnologia da Energia": 88,
+    "EDUCAÇÃO FÍSICA": 102,
+    "ENFERMAGEM": 42,
+    "ENGENHARIA CIVIL": 76,
+    "PERICIAS FORENSES": 53,
+    "Letras": 91,
+    "Mestrado Profissional em Educação": 95,
+    "Engenharia de Sistemas": 65,
+    "Ciência e Tecnologia Ambiental": 30,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 52,
+    "Ciências da Saúde": 58,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 14,
+    "Enfermagem": 44,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 47
+   },
+   "docente_admitidos_no_ano": {
+    "total": 35
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 549,
+    "doutoradoAcademico": 225,
+    "disciplinaGraduacao": 700,
+    "cargaHorariaGraduacao": 60938,
+    "projetoFinal": 404,
+    "mestradoProfissional": 487,
+    "iniciacaoCientifica": 308,
+    "tutoria": 65
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 273,
+    "(sem informação)": 26,
+    "21 a 30h": 6,
+    "11 a 20h": 14,
+    "até 10h": 6
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 12,
+    "11 a 20h": 198,
+    "até 10h": 75,
+    "31 a 40h": 42,
+    "mais de 40h": 1
+   },
+   "docente_saidas_no_ano": {
+    "total": 13
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 12,
+    "6 a 10 anos": 76,
+    "3 a 5 anos": 93,
+    "até 2 anos": 108,
+    "11 a 20 anos": 36
+   },
+   "egresso_por_grau": {
+    "Mestrado": 153,
+    "Mestrado Profissional": 119,
+    "Doutorado": 34
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 1489,
+    "25 a 48 meses": 75,
+    "49 a 96 meses": 68,
+    "mais de 96 meses": 11,
+    "até 12 meses": 471,
+    "13 a 24 meses": 133
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1692,
+    "EXAMINADOR EXTERNO": 316,
+    "OUTRO": 204,
+    "COORIENTADOR": 35
+   },
+   "posdoc_ano_inicio": {
+    "2018": 8,
+    "2014": 1,
+    "2013": 2,
+    "2017": 1,
+    "2016": 2,
+    "2015": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 7,
+    "mais de 36 meses": 3,
+    "25 a 36 meses": 4,
+    "13 a 24 meses": 1
+   }
+  },
+  "2019": {
+   "discente_ano_matricula": {
+    "2017": 368,
+    "2018": 404,
+    "2019": 386,
+    "2016": 84,
+    "2015": 56,
+    "2014": 7,
+    "2012": 1,
+    "2013": 1
+   },
+   "discente_com_orientador_principal": {
+    "True": 1279,
+    "False": 28
+   },
+   "discente_orientadores": {
+    "1 a 1": 1149,
+    "2 a 2": 128,
+    "até 0": 24,
+    "mais de 2": 6
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 61,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 79,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 51,
+    "ODONTOLOGIA": 113,
+    "EDUCAÇÃO FÍSICA": 100,
+    "ENFERMAGEM": 51,
+    "ENGENHARIA CIVIL": 64,
+    "PERICIAS FORENSES": 50,
+    "Letras": 89,
+    "CIENCIAS DA SAUDE": 53,
+    "ENGENHARIA DA COMPUTAÇÃO": 105,
+    "Tecnologia da Energia": 58,
+    "Mestrado Profissional em Educação": 94,
+    "Engenharia de Sistemas": 63,
+    "Ciência e Tecnologia Ambiental": 44,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 53,
+    "Enfermagem": 47,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 51,
+    "Ciências da Saúde": 55,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 26
+   },
+   "docente_admitidos_no_ano": {
+    "total": 21
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 551,
+    "doutoradoAcademico": 247,
+    "disciplinaGraduacao": 726,
+    "cargaHorariaGraduacao": 63780,
+    "projetoFinal": 393,
+    "iniciacaoCientifica": 351,
+    "mestradoProfissional": 489,
+    "tutoria": 41
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 280,
+    "(sem informação)": 27,
+    "21 a 30h": 6,
+    "11 a 20h": 14,
+    "até 10h": 6
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 12,
+    "11 a 20h": 203,
+    "até 10h": 94,
+    "31 a 40h": 34,
+    "mais de 40h": 1
+   },
+   "docente_saidas_no_ano": {
+    "total": 16
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 12,
+    "11 a 20 anos": 49,
+    "3 a 5 anos": 84,
+    "6 a 10 anos": 84,
+    "até 2 anos": 104
+   },
+   "egresso_por_grau": {
+    "Mestrado Profissional": 206,
+    "Mestrado": 255,
+    "Doutorado": 56
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 1983,
+    "49 a 96 meses": 16,
+    "até 12 meses": 293,
+    "13 a 24 meses": 29,
+    "25 a 48 meses": 30,
+    "mais de 96 meses": 1
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1719,
+    "OUTRO": 185,
+    "EXAMINADOR EXTERNO": 404,
+    "COORIENTADOR": 44
+   },
+   "posdoc_ano_inicio": {
+    "2018": 8,
+    "2019": 11,
+    "2017": 1,
+    "2016": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 15,
+    "25 a 36 meses": 2,
+    "13 a 24 meses": 1,
+    "até 6 meses": 1,
+    "7 a 12 meses": 1,
+    "mais de 36 meses": 1
+   }
+  },
+  "2020": {
+   "discente_ano_matricula": {
+    "2018": 367,
+    "2019": 377,
+    "2017": 60,
+    "2020": 375,
+    "2016": 40,
+    "2015": 15,
+    "2013": 1
+   },
+   "discente_com_orientador_principal": {
+    "True": 1207,
+    "False": 28
+   },
+   "discente_orientadores": {
+    "1 a 1": 1061,
+    "2 a 2": 142,
+    "até 0": 23,
+    "mais de 2": 9
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 64,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 51,
+    "ODONTOLOGIA": 103,
+    "EDUCAÇÃO FÍSICA": 85,
+    "PERICIAS FORENSES": 64,
+    "CIENCIAS DA SAUDE": 43,
+    "Letras": 65,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 49,
+    "ENFERMAGEM": 50,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 78,
+    "ENGENHARIA DA COMPUTAÇÃO": 129,
+    "Mestrado Profissional em Educação": 42,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 57,
+    "Enfermagem": 43,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 58,
+    "Ensino de História": 20,
+    "Ciência e Tecnologia Ambiental": 43,
+    "Ciências da Saúde": 47,
+    "Engenharia de Sistemas": 57,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 22,
+    "ENGENHARIA CIVIL": 65
+   },
+   "docente_admitidos_no_ano": {
+    "total": 32
+   },
+   "docente_atividades_quantitativo": {
+    "projetoFinal": 318,
+    "mestradoAcademico": 596,
+    "doutoradoAcademico": 247,
+    "disciplinaGraduacao": 628,
+    "iniciacaoCientifica": 411,
+    "cargaHorariaGraduacao": 53025,
+    "mestradoProfissional": 374,
+    "tutoria": 64
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 282,
+    "(sem informação)": 28,
+    "11 a 20h": 14,
+    "até 10h": 6,
+    "21 a 30h": 3
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 13,
+    "11 a 20h": 224,
+    "até 10h": 81,
+    "31 a 40h": 26
+   },
+   "docente_saidas_no_ano": {
+    "total": 12
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 13,
+    "11 a 20 anos": 61,
+    "6 a 10 anos": 62,
+    "3 a 5 anos": 109,
+    "até 2 anos": 88
+   },
+   "egresso_por_grau": {
+    "Mestrado Profissional": 303,
+    "Mestrado": 507,
+    "Doutorado": 102
+   },
+   "externo_duracao_meses": {
+    "25 a 48 meses": 17,
+    "49 a 96 meses": 19,
+    "(sem informação)": 2207,
+    "até 12 meses": 193,
+    "13 a 24 meses": 15,
+    "mais de 96 meses": 2
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1876,
+    "EXAMINADOR EXTERNO": 341,
+    "OUTRO": 185,
+    "COORIENTADOR": 51
+   },
+   "posdoc_ano_inicio": {
+    "2020": 2,
+    "2018": 7,
+    "2019": 9
+   },
+   "posdoc_duracao_meses": {
+    "7 a 12 meses": 2,
+    "mais de 36 meses": 1,
+    "(sem informação)": 12,
+    "13 a 24 meses": 3
+   }
+  },
+  "2021": {
+   "discente_ano_matricula": {
+    "2021": 535,
+    "2019": 344,
+    "2020": 369,
+    "2016": 13,
+    "2018": 85,
+    "2017": 49,
+    "2015": 4
+   },
+   "discente_com_orientador_principal": {
+    "True": 1365,
+    "False": 34
+   },
+   "discente_orientadores": {
+    "1 a 1": 1141,
+    "2 a 2": 194,
+    "até 0": 31,
+    "mais de 2": 33
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 72,
+    "Mestrado Profissional em Educação": 57,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 54,
+    "ODONTOLOGIA": 110,
+    "EDUCAÇÃO FÍSICA": 71,
+    "ENGENHARIA CIVIL": 66,
+    "Engenharia de Sistemas": 62,
+    "PERICIAS FORENSES": 76,
+    "Ciências da Saúde": 48,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 46,
+    "ENFERMAGEM": 60,
+    "ENGENHARIA DA COMPUTAÇÃO": 155,
+    "Letras": 62,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 79,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 89,
+    "HEBIATRIA": 11,
+    "Enfermagem": 40,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 73,
+    "Ensino de História": 18,
+    "Ciência e Tecnologia Ambiental": 53,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 45,
+    "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL": 19,
+    "CIENCIAS DA SAUDE": 33
+   },
+   "docente_admitidos_no_ano": {
+    "total": 47
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 655,
+    "doutoradoAcademico": 323,
+    "disciplinaGraduacao": 722,
+    "mestradoProfissional": 425,
+    "cargaHorariaGraduacao": 66389,
+    "projetoFinal": 462,
+    "iniciacaoCientifica": 467,
+    "tutoria": 72
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 336,
+    "(sem informação)": 25,
+    "11 a 20h": 14,
+    "até 10h": 6,
+    "21 a 30h": 2
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 16,
+    "11 a 20h": 243,
+    "até 10h": 107,
+    "31 a 40h": 25
+   },
+   "docente_saidas_no_ano": {
+    "total": 10
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 13,
+    "11 a 20 anos": 74,
+    "6 a 10 anos": 85,
+    "3 a 5 anos": 96,
+    "até 2 anos": 115
+   },
+   "egresso_por_grau": {
+    "Mestrado": 331,
+    "Mestrado Profissional": 183,
+    "Doutorado": 96
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 2469,
+    "13 a 24 meses": 42,
+    "49 a 96 meses": 54,
+    "25 a 48 meses": 84,
+    "até 12 meses": 132,
+    "mais de 96 meses": 5
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 2167,
+    "EXAMINADOR EXTERNO": 419,
+    "OUTRO": 121,
+    "COORIENTADOR": 79
+   },
+   "posdoc_ano_inicio": {
+    "2021": 11,
+    "2018": 7,
+    "2019": 6,
+    "2020": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 12,
+    "mais de 36 meses": 6,
+    "13 a 24 meses": 3,
+    "25 a 36 meses": 4
+   }
+  },
+  "2022": {
+   "discente_ano_matricula": {
+    "2021": 524,
+    "2022": 487,
+    "2019": 112,
+    "2020": 343,
+    "2018": 48,
+    "2017": 23,
+    "2015": 1,
+    "2016": 1
+   },
+   "discente_com_orientador_principal": {
+    "True": 1506,
+    "False": 33
+   },
+   "discente_orientadores": {
+    "1 a 1": 1291,
+    "2 a 2": 190,
+    "até 0": 28,
+    "mais de 2": 30
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 78,
+    "Mestrado Profissional em Educação": 66,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 45,
+    "ODONTOLOGIA": 102,
+    "ENGENHARIA CIVIL": 84,
+    "Engenharia de Sistemas": 53,
+    "PERICIAS FORENSES": 83,
+    "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL": 36,
+    "Ciências da Saúde": 45,
+    "Ensino de História": 38,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 32,
+    "ENFERMAGEM": 69,
+    "ENGENHARIA DA COMPUTAÇÃO": 171,
+    "Letras": 68,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 83,
+    "EDUCAÇÃO FÍSICA": 101,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 81,
+    "HEBIATRIA": 18,
+    "Enfermagem": 48,
+    "Ciência e Tecnologia Ambiental": 61,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 58,
+    "CIENCIAS DA SAUDE": 30,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 81,
+    "EDUCAÇÃO INCLUSIVA": 8
+   },
+   "docente_admitidos_no_ano": {
+    "total": 28
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 712,
+    "doutoradoAcademico": 367,
+    "disciplinaGraduacao": 836,
+    "cargaHorariaGraduacao": 72796,
+    "projetoFinal": 639,
+    "mestradoProfissional": 476,
+    "iniciacaoCientifica": 531,
+    "tutoria": 96
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 346,
+    "(sem informação)": 26,
+    "11 a 20h": 14,
+    "até 10h": 6,
+    "21 a 30h": 2
+   },
+   "docente_carga_horaria_programa": {
+    "21 a 30h": 16,
+    "11 a 20h": 257,
+    "até 10h": 103,
+    "31 a 40h": 28
+   },
+   "docente_saidas_no_ano": {
+    "total": 8
+   },
+   "docente_tempo_na_ies": {
+    "mais de 20 anos": 13,
+    "11 a 20 anos": 75,
+    "6 a 10 anos": 94,
+    "3 a 5 anos": 90,
+    "até 2 anos": 122
+   },
+   "egresso_por_grau": {
+    "Mestrado": 320,
+    "Doutorado": 93,
+    "Mestrado Profissional": 91
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 2180,
+    "até 12 meses": 89,
+    "25 a 48 meses": 49,
+    "49 a 96 meses": 32,
+    "mais de 96 meses": 3,
+    "13 a 24 meses": 21
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1741,
+    "EXAMINADOR EXTERNO": 434,
+    "OUTRO": 116,
+    "COORIENTADOR": 83
+   },
+   "posdoc_ano_inicio": {
+    "2021": 11,
+    "2018": 6,
+    "2022": 11,
+    "2019": 4,
+    "2020": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 21,
+    "mais de 36 meses": 5,
+    "13 a 24 meses": 3,
+    "25 a 36 meses": 2,
+    "7 a 12 meses": 2
+   }
+  },
+  "2023": {
+   "discente_ano_matricula": {
+    "2023": 507,
+    "2021": 473,
+    "2022": 471,
+    "2020": 111,
+    "2019": 70,
+    "2018": 23,
+    "2015": 1,
+    "2017": 4
+   },
+   "discente_com_orientador_principal": {
+    "True": 1634,
+    "False": 26
+   },
+   "discente_orientadores": {
+    "1 a 1": 1405,
+    "2 a 2": 198,
+    "mais de 2": 35,
+    "até 0": 22
+   },
+   "discente_por_curso": {
+    "ENGENHARIA DA COMPUTAÇÃO": 209,
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 76,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 40,
+    "ODONTOLOGIA": 102,
+    "ENGENHARIA CIVIL": 74,
+    "EDUCAÇÃO INCLUSIVA": 16,
+    "Engenharia de Sistemas": 48,
+    "Ciência e Tecnologia Ambiental": 67,
+    "Mestrado Profissional em Educação": 88,
+    "PERICIAS FORENSES": 80,
+    "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL": 55,
+    "Ciências da Saúde": 47,
+    "Ensino de História": 34,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 78,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 20,
+    "Letras": 87,
+    "EDUCAÇÃO FÍSICA": 85,
+    "HEBIATRIA": 26,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 77,
+    "Enfermagem": 61,
+    "ENFERMAGEM": 60,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 65,
+    "PROEF - Educação Física em Rede Nacional": 43,
+    "CIENCIAS DA SAUDE": 39,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 83
+   },
+   "docente_admitidos_no_ano": {
+    "total": 55
+   },
+   "docente_atividades_quantitativo": {
+    "projetoFinal": 772,
+    "mestradoAcademico": 742,
+    "doutoradoAcademico": 417,
+    "disciplinaGraduacao": 1014,
+    "iniciacaoCientifica": 701,
+    "cargaHorariaGraduacao": 67041,
+    "mestradoProfissional": 522,
+    "tutoria": 127
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 381,
+    "(sem informação)": 32,
+    "11 a 20h": 14,
+    "até 10h": 6,
+    "21 a 30h": 2
+   },
+   "docente_carga_horaria_programa": {
+    "até 10h": 111,
+    "21 a 30h": 20,
+    "11 a 20h": 290,
+    "31 a 40h": 27
+   },
+   "docente_saidas_no_ano": {
+    "total": 9
+   },
+   "docente_tempo_na_ies": {
+    "até 2 anos": 128,
+    "mais de 20 anos": 12,
+    "11 a 20 anos": 81,
+    "6 a 10 anos": 123,
+    "3 a 5 anos": 91
+   },
+   "egresso_por_grau": {
+    "Mestrado Profissional": 106,
+    "Mestrado": 345,
+    "Doutorado": 100
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 2310,
+    "49 a 96 meses": 12,
+    "mais de 96 meses": 5,
+    "25 a 48 meses": 29,
+    "até 12 meses": 62,
+    "13 a 24 meses": 24
+   },
+   "externo_tipo_participacao": {
+    "COORIENTADOR": 97,
+    "EXAMINADOR EXTERNO": 468,
+    "CO-AUTOR": 1781,
+    "OUTRO": 96
+   },
+   "posdoc_ano_inicio": {
+    "2023": 12,
+    "2021": 11,
+    "2018": 3,
+    "2022": 11,
+    "2019": 2,
+    "2020": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 30,
+    "mais de 36 meses": 2,
+    "até 6 meses": 1,
+    "13 a 24 meses": 2,
+    "25 a 36 meses": 1,
+    "7 a 12 meses": 4
+   }
+  },
+  "2024": {
+   "discente_ano_matricula": {
+    "2022": 434,
+    "2023": 506,
+    "2021": 172,
+    "2024": 730,
+    "2020": 51,
+    "2019": 28,
+    "2015": 1,
+    "2018": 3,
+    "2017": 2
+   },
+   "discente_com_orientador_principal": {
+    "True": 1896,
+    "False": 31
+   },
+   "discente_orientadores": {
+    "1 a 1": 1687,
+    "2 a 2": 193,
+    "mais de 2": 22,
+    "até 0": 25
+   },
+   "discente_por_curso": {
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 76,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 34,
+    "ODONTOLOGIA": 106,
+    "ENGENHARIA CIVIL": 90,
+    "EDUCAÇÃO INCLUSIVA": 31,
+    "Ciência e Tecnologia Ambiental": 66,
+    "PERICIAS FORENSES": 79,
+    "PERÍCIAS FORENSES": 17,
+    "Engenharia de Sistemas": 63,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 76,
+    "DOUTORADO PROFISSIONAL DE EDUCAÇÃO": 15,
+    "Ensino de História": 49,
+    "ENGENHARIA DA COMPUTAÇÃO": 264,
+    "Letras": 91,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 78,
+    "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL": 71,
+    "Ciências da Saúde": 49,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 103,
+    "Mestrado Profissional em Educação": 90,
+    "EDUCAÇÃO FÍSICA": 86,
+    "ENFERMAGEM": 53,
+    "Enfermagem": 61,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 102,
+    "DOUTORADO EM ENGENHARIA DE SISTEMAS": 23,
+    "HEBIATRIA": 34,
+    "PROEF - Educação Física em Rede Nacional": 54,
+    "CIENCIAS DA SAUDE": 45,
+    "PROGRAMA DE PÓS-GRADUAÇÃO EM FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES (PPGFPPI)": 13,
+    "CULTURAS AFRICANAS, DA DIÁSPORA, E DOS POVOS INDÍGENAS": 8
+   },
+   "docente_admitidos_no_ano": {
+    "total": 17
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 842,
+    "doutoradoAcademico": 508,
+    "projetoFinal": 659,
+    "disciplinaGraduacao": 1118,
+    "iniciacaoCientifica": 766,
+    "cargaHorariaGraduacao": 81530,
+    "mestradoProfissional": 578,
+    "doutoradoProfissional": 27,
+    "tutoria": 109
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 387,
+    "(sem informação)": 32,
+    "11 a 20h": 13,
+    "até 10h": 6,
+    "21 a 30h": 2
+   },
+   "docente_carga_horaria_programa": {
+    "até 10h": 115,
+    "21 a 30h": 17,
+    "11 a 20h": 291,
+    "31 a 40h": 18
+   },
+   "docente_saidas_no_ano": {
+    "total": 7
+   },
+   "docente_tempo_na_ies": {
+    "até 2 anos": 101,
+    "mais de 20 anos": 12,
+    "11 a 20 anos": 100,
+    "6 a 10 anos": 118,
+    "3 a 5 anos": 109
+   },
+   "egresso_por_grau": {
+    "Mestrado Profissional": 164,
+    "Mestrado": 371,
+    "Doutorado": 137
+   },
+   "externo_duracao_meses": {
+    "(sem informação)": 2184,
+    "49 a 96 meses": 17,
+    "até 12 meses": 92,
+    "mais de 96 meses": 6,
+    "25 a 48 meses": 28,
+    "13 a 24 meses": 23
+   },
+   "externo_tipo_participacao": {
+    "CO-AUTOR": 1576,
+    "EXAMINADOR EXTERNO": 556,
+    "OUTRO": 119,
+    "COORIENTADOR": 99
+   },
+   "posdoc_ano_inicio": {
+    "2024": 18,
+    "2023": 11,
+    "2022": 8,
+    "2021": 5,
+    "2019": 1
+   },
+   "posdoc_duracao_meses": {
+    "(sem informação)": 29,
+    "13 a 24 meses": 9,
+    "25 a 36 meses": 3,
+    "mais de 36 meses": 1,
+    "7 a 12 meses": 1
+   }
+  },
+  "2025": {
+   "discente_ano_matricula": {
+    "2025": 798,
+    "2023": 467,
+    "2024": 710,
+    "2022": 121,
+    "2021": 76,
+    "2020": 8,
+    "2019": 7,
+    "2018": 2,
+    "2017": 1
+   },
+   "discente_com_orientador_principal": {
+    "True": 2072,
+    "False": 118
+   },
+   "discente_orientadores": {
+    "1 a 1": 1972,
+    "2 a 2": 100,
+    "mais de 2": 5,
+    "até 0": 113
+   },
+   "discente_por_curso": {
+    "DOUTORADO PROFISSIONAL DE EDUCAÇÃO": 43,
+    "ODONTOLOGIA": 105,
+    "ENGENHARIA DA COMPUTAÇÃO": 313,
+    "EDUCAÇÃO INCLUSIVA": 45,
+    "Ciência e Tecnologia Ambiental": 70,
+    "PERÍCIAS FORENSES": 17,
+    "PERICIAS FORENSES": 71,
+    "Engenharia de Sistemas": 89,
+    "ENGENHARIA CIVIL": 96,
+    "REABILITAÇÃO E DESEMPENHO FUNCIONAL": 78,
+    "Ensino de História": 51,
+    "Mestrado Profissional em Educação": 96,
+    "Letras": 107,
+    "EDUCAÇÃO FÍSICA": 93,
+    "FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES": 79,
+    "Ciências da Saúde": 52,
+    "PRÁTICAS E INOVAÇAO EM SAÚDE MENTAL": 105,
+    "HEBIATRIA - DETERMINANTES DE SAÚDE NA ADOLESCENCIA": 30,
+    "SAÚDE E DESENVOLVIMENTO SOCIOAMBIENTAL": 87,
+    "GESTÃO DO DESENVOLVIMENTO LOCAL SUSTENTÁVEL": 79,
+    "BIOLOGIA CELULAR E MOLECULAR APLICADA": 118,
+    "DOUTORADO EM ENGENHARIA DE SISTEMAS": 35,
+    "ENFERMAGEM": 51,
+    "Enfermagem": 69,
+    "CIENCIAS DA SAUDE": 49,
+    "HEBIATRIA": 39,
+    "PROEF - Educação Física em Rede Nacional": 62,
+    "PROGRAMA DE PÓS-GRADUAÇÃO EM FORMAÇÃO DE PROFESSORES E PRÁTICAS INTERDISCIPLINARES (PPGFPPI)": 26,
+    "SAÚDE COLETIVA": 20,
+    "CIÊNCIA E TECNOLOGIA AMBIENTAL": 12,
+    "DOUTORADO PROFISSIONAL EM ENSINO DE HISTÓRIA": 3
+   },
+   "docente_admitidos_no_ano": {
+    "total": 70
+   },
+   "docente_atividades_quantitativo": {
+    "mestradoAcademico": 860,
+    "doutoradoAcademico": 536,
+    "mestradoProfissional": 650,
+    "doutoradoProfissional": 72,
+    "disciplinaGraduacao": 168,
+    "cargaHorariaGraduacao": 12345,
+    "projetoFinal": 39,
+    "iniciacaoCientifica": 57,
+    "tutoria": 9
+   },
+   "docente_carga_horaria_ies": {
+    "31 a 40h": 363,
+    "(sem informação)": 139,
+    "11 a 20h": 13,
+    "até 10h": 7,
+    "21 a 30h": 1
+   },
+   "docente_carga_horaria_programa": {
+    "11 a 20h": 373,
+    "até 10h": 140,
+    "21 a 30h": 10,
+    "31 a 40h": 15
+   },
+   "docente_saidas_no_ano": {
+    "total": 16
+   },
+   "docente_tempo_na_ies": {
+    "até 2 anos": 139,
+    "(sem informação)": 86,
+    "11 a 20 anos": 93,
+    "6 a 10 anos": 97,
+    "3 a 5 anos": 102,
+    "mais de 20 anos": 6
+   },
+   "posdoc_ano_inicio": {
+    "2024": 19,
+    "2025": 14,
+    "2023": 7,
+    "2022": 4,
+    "2021": 2
+   },
+   "posdoc_duracao_meses": {
+    "13 a 24 meses": 9,
+    "(sem informação)": 27,
+    "7 a 12 meses": 8,
+    "25 a 36 meses": 2
+   }
+  }
+ },
+ "geral": {
+  "perfis": 14287,
+  "anos_de_atuacao": {
+   "4 a 5 anos": 2000,
+   "até 1 anos": 1882,
+   "3 a 3 anos": 1721,
+   "mais de 12 anos": 2394,
+   "9 a 12 anos": 3070,
+   "2 a 2 anos": 1183,
+   "6 a 8 anos": 2037
+  },
+  "com_identificador_lattes": {
+   "True": 13526,
+   "False": 761
+  },
+  "com_identificador_orcid": {
+   "False": 11000,
+   "True": 3287
+  },
+  "com_identificador_researcherid": {
+   "False": 13355,
+   "True": 932
+  },
+  "com_identificador_scopus": {
+   "False": 13439,
+   "True": 848
+  }
+ }
+}

@@ -70,6 +70,13 @@ def fomento(bruto):
 ABAS = {'MESTRADO': ('mestrado', 'ativas'), 'DOUTORADO': ('doutorado', 'ativas'),
         'MESTRADO CANCELADOS': ('mestrado', 'canceladas'), 'DOUTORADO CANCELADOS': ('doutorado', 'canceladas')}
 
+def data_serial(v):   # a planilha guarda datas como número de série do Excel (ex.: 46082.0)
+    try: return datetime.date(1899, 12, 30) + datetime.timedelta(days=int(float(v)))
+    except Exception: return None
+
+def meses_entre(a, b):
+    return (b.year - a.year) * 12 + b.month - a.month if a and b else None
+
 def processar(abas):
     por_nome = {norm(k): (k, v) for k, v in abas.items()}
     prog = {}                                           # (nivel, programa normalizado) -> dados
@@ -77,6 +84,7 @@ def processar(abas):
     tot = {n: {'ativas': 0, 'canceladas': 0} for n in ('mestrado', 'doutorado')}
     q = {'abas_lidas': [], 'abas_ausentes': [], 'sem_fomento': 0, 'grafias_de_fomento_agrupadas': {}, 'cpf_repetido_nas_ativas': 0}
     graf = C.defaultdict(set); cpfs = C.Counter()
+    crono = {}
     for chave, (nivel, situacao) in ABAS.items():
         if chave not in por_nome: q['abas_ausentes'].append(chave); continue
         nome_aba, linhas = por_nome[chave]
@@ -85,10 +93,20 @@ def processar(abas):
         idx = {norm(c): i for i, c in enumerate(linhas[cab]) if norm(c)}
         ip, ifo, ino, icpf = idx.get('PROGRAMA'), idx.get('ORGAO DE FOMENTO'), idx.get('NOME DO BOLSISTA'), idx.get('CPF')
         lidas = 0
+        ic, ib, it, io = idx.get('DATA DE INICIO DO CURSO'), idx.get('DATA DE INICIO DA BOLSA'), idx.get('PREVISAO DE TERMINO DA BOLSA'), idx.get('OBSERVACAO')
+        cr = crono.setdefault(f'{nivel}_{situacao}', {'inicio_do_curso_por_ano': C.Counter(), 'inicio_da_bolsa_por_ano': C.Counter(), 'termino_previsto_por_mes': C.Counter(),
+                                                       'duracao_prevista_em_meses': C.Counter(), 'com_observacao': 0})
         for l in linhas[cab + 1:]:
             pega = lambda i: limpa(l[i]) if i is not None and i < len(l) else ''
             if not pega(ino) or not pega(ip): continue            # linha de bolsista = tem nome e programa
             lidas += 1
+            d_c, d_b, d_t = (data_serial(pega(i)) if i is not None else None for i in (ic, ib, it))
+            if d_c: cr['inicio_do_curso_por_ano'][str(d_c.year)] += 1
+            if d_b: cr['inicio_da_bolsa_por_ano'][str(d_b.year)] += 1
+            if d_t: cr['termino_previsto_por_mes'][d_t.strftime('%Y-%m')] += 1
+            dur = meses_entre(d_b, d_t)
+            if dur is not None: cr['duracao_prevista_em_meses'][str(dur)] += 1
+            if io is not None and pega(io): cr['com_observacao'] += 1   # o texto da observação não é guardado (pode citar pessoas)
             p = prog.setdefault((nivel, norm(pega(ip))), {'programa': pega(ip), 'nivel': nivel, 'ativas': 0, 'canceladas': 0, 'por_fomento': C.Counter()})
             p[situacao] += 1; tot[nivel][situacao] += 1
             if situacao == 'ativas':
@@ -101,19 +119,20 @@ def processar(abas):
     q['grafias_de_fomento_agrupadas'] = {k: sorted(v) for k, v in sorted(graf.items()) if len(v) > 1}
     progs = sorted(({**p, 'por_fomento': dict(p['por_fomento'].most_common())} for p in prog.values()), key=lambda e: (e['nivel'], -e['ativas'], e['programa']))
     fomentos = sorted(({'fomento': f, 'mestrado': c['mestrado'], 'doutorado': c['doutorado'], 'total': c['mestrado'] + c['doutorado']} for f, c in fom.items()), key=lambda e: -e['total'])
-    return tot, fomentos, progs, q
+    crono = {k: {c: (dict(sorted(v.items())) if isinstance(v, C.Counter) else v) for c, v in d.items()} for k, d in sorted(crono.items())}
+    return tot, fomentos, progs, q, crono
 
 def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('BOLSAS_PLANILHA') or str(RAIZ / '07-bolsas' / 'planilha.xlsx')
     p = pathlib.Path(arg).expanduser()
     if not p.exists(): sys.exit(f'Planilha não encontrada: {p}\nBaixe a planilha como .xlsx e passe o caminho (ou use $BOLSAS_PLANILHA).')
     abas = ler_pasta(p) if p.is_dir() else ler_xlsx(p)
-    tot, fomentos, progs, q = processar(abas)
+    tot, fomentos, progs, q, crono = processar(abas)
     if not q['abas_lidas']: sys.exit('Nenhuma aba de bolsistas encontrada (esperado: MESTRADO, DOUTORADO e as de Cancelados).')
     OUT.mkdir(exist_ok=True)
     saida = {'fonte': {'planilha': 'Acompanhamento de bolsas (PROPEGI)', 'arquivo': p.name, 'lido_em': datetime.date.today().isoformat(),
-                       'observacao': 'Só agregados. Contagem de linhas com nome de bolsista e programa em cada aba; a aba "Resumo dos dados" da planilha não é usada (fórmulas com #REF!). A planilha não traz ano de referência por linha.'},
-             'totais': tot, 'por_fomento': fomentos, 'por_programa': progs, 'qualidade': q}
+                       'observacao': 'Só agregados. Contagem de linhas com nome de bolsista e programa em cada aba; a aba "Resumo dos dados" da planilha não é usada (fórmulas com #REF!). A planilha não traz ano de referência por linha; o cronograma usa as datas de início do curso, início e término previsto da bolsa. CPF, nome e texto das observações não são guardados.'},
+             'totais': tot, 'por_fomento': fomentos, 'por_programa': progs, 'cronograma': crono, 'qualidade': q}
     (OUT / 'bolsas.json').write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f"painel/bolsas.json: {sum(t['ativas'] for t in tot.values())} bolsas ativas, {sum(t['canceladas'] for t in tot.values())} canceladas, {len(progs)} programa(s) x nível")
     if q['abas_ausentes']: print('Atenção, abas ausentes:', q['abas_ausentes'])

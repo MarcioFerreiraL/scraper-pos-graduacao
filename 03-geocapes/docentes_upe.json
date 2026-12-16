@@ -1,0 +1,82 @@
+[
+ {
+  "IES": "UPE",
+  "Ano": 2024,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 52,
+  "Permanente": 387,
+  "Visitante": 1,
+  "Total Linha": 440
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2023,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 64,
+  "Permanente": 370,
+  "Visitante": 1,
+  "Total Linha": 435
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2022,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 54,
+  "Permanente": 339,
+  "Visitante": 1,
+  "Total Linha": 394
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2021,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 62,
+  "Permanente": 321,
+  "Visitante": 0,
+  "Total Linha": 383
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2020,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 55,
+  "Permanente": 276,
+  "Visitante": 2,
+  "Total Linha": 333
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2019,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 64,
+  "Permanente": 267,
+  "Visitante": 2,
+  "Total Linha": 333
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2018,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 58,
+  "Permanente": 264,
+  "Visitante": 3,
+  "Total Linha": 325
+ },
+ {
+  "IES": "UPE",
+  "Ano": 2017,
+  "Região": "NORDESTE",
+  "UF": "PE",
+  "Colaborador": 60,
+  "Permanente": 244,
+  "Visitante": 4,
+  "Total Linha": 308
+ }
+]
