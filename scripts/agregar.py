@@ -5,6 +5,7 @@ Uso: python3 -I scripts/agregar.py <pasta-do-dataset>
 """
 import collections as C
 import csv
+import re
 import sys
 from pathlib import Path
 
@@ -103,6 +104,15 @@ def g(r, *nomes):
     return ""
 
 
+MESES = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"], 1)}
+
+
+def data_iso(v):
+    """A CAPES grava datas como 18SEP2012:00:00:00; devolve 2012-09-18 (ou o texto original se não reconhecer)."""
+    m = re.match(r"(\d{2})([A-Z]{3})(\d{4})", v or "")
+    return f"{m.group(3)}-{MESES[m.group(2)]:02d}-{m.group(1)}" if m and m.group(2) in MESES else (v or "")
+
+
 def vazio(v):
     return v or "(sem informação)"
 
@@ -125,7 +135,7 @@ for r in ler("discentes", "SG_ENTIDADE_ENSINO"):
     chave = (r["AN_BASE"], r["CD_PROGRAMA_IES"], r["NM_PROGRAMA_IES"], r["DS_GRAU_ACADEMICO_DISCENTE"], r["NM_SITUACAO_DISCENTE"])
     pid = r["ID_PESSOA"]
     for dim, val in (("faixa_etaria", g(r, "DS_FAIXA_ETARIA")), ("tipo_nacionalidade", g(r, "DS_TIPO_NACIONALIDADE_DISCENTE")),
-                     ("pais_nacionalidade", g(r, "NM_PAIS_NACIONALIDADE_DISCENTE")), ("ano_matricula", g(r, "DT_MATRICULA_DISCENTE")[:4]),
+                     ("pais_nacionalidade", g(r, "NM_PAIS_NACIONALIDADE_DISCENTE")), ("ano_matricula", data_iso(g(r, "DT_MATRICULA_DISCENTE"))[:4]),
                      ("regiao_programa", g(r, "NM_REGIAO")), ("uf_programa", g(r, "SG_UF_PROGRAMA"))):
         perfil[(*chave, dim, vazio(val))].add(pid)
     if r["NM_SITUACAO_DISCENTE"] == "TITULADO":
@@ -157,7 +167,7 @@ cur = {}
 for r in ler("cursos", "SG_ENTIDADE_ENSINO"):
     cur[(r["AN_BASE"], r["CD_PROGRAMA_IES"], g(r, "CD_CURSO_PPG"))] = [
         r["AN_BASE"], r["CD_PROGRAMA_IES"], r["NM_PROGRAMA_IES"], g(r, "CD_CURSO_PPG"), g(r, "NM_CURSO"), g(r, "NM_GRAU_CURSO"),
-        g(r, "CD_CONCEITO_CURSO"), g(r, "DS_SITUACAO_CURSO"), g(r, "DT_SITUACAO_CURSO"), g(r, "AN_INICIO_PREVISTO"), g(r, "NM_AREA_AVALIACAO"),
+        g(r, "CD_CONCEITO_CURSO"), g(r, "DS_SITUACAO_CURSO"), data_iso(g(r, "DT_SITUACAO_CURSO")), g(r, "AN_INICIO_PREVISTO"), g(r, "NM_AREA_AVALIACAO"),
         g(r, "NM_AREA_CONHECIMENTO"), g(r, "NM_SUBAREA_CONHECIMENTO"), g(r, "NM_ESPECIALIDADE")]
 gravar("cursos.csv", ["ano", "codigo_programa", "programa", "codigo_curso", "curso", "grau", "conceito", "situacao", "data_situacao", "ano_inicio_previsto",
                       "area_avaliacao", "area_conhecimento", "subarea", "especialidade"], [v for _, v in sorted(cur.items())])
@@ -167,7 +177,7 @@ gravar("programas_extra.csv", ["ano", "codigo_programa", "area_avaliacao", "area
                                "sigla_rede", "dependencia", "organizacao_academica", "regiao", "uf", "ano_inicio_curso", "data_situacao", "nome_ingles"],
        sorted([r["AN_BASE"], r["CD_PROGRAMA_IES"], g(r, "NM_AREA_AVALIACAO"), g(r, "NM_AREA_CONHECIMENTO"), g(r, "NM_AREA_BASICA"), g(r, "NM_SUBAREA_CONHECIMENTO"),
                g(r, "NM_ESPECIALIDADE"), g(r, "IN_REDE"), g(r, "SG_ENTIDADE_ENSINO_REDE"), g(r, "DS_DEPENDENCIA_ADMINISTRATIVA"), g(r, "DS_ORGANIZACAO_ACADEMICA"),
-               g(r, "NM_REGIAO"), g(r, "SG_UF_PROGRAMA"), g(r, "AN_INICIO_CURSO"), g(r, "DT_SITUACAO_PROGRAMA"), g(r, "NM_PROGRAMA_IDIOMA")]
+               g(r, "NM_REGIAO"), g(r, "SG_UF_PROGRAMA"), g(r, "AN_INICIO_CURSO"), data_iso(g(r, "DT_SITUACAO_PROGRAMA")), g(r, "NM_PROGRAMA_IDIOMA")]
               for r in ler("programas", "SG_ENTIDADE_ENSINO")))
 
 # Concessão de bolsas: com área e tipo do programa
