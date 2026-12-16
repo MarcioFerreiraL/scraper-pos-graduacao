@@ -41,3 +41,5 @@ Limites: contagens de `capes.json` por programa não somam pessoas distintas (qu
 
 ## Só gente da UPE
 `pessoas.json`, `pessoas_extra.json` e `anual.json` contam só quem tem vínculo próprio com a UPE (docente, discente, egresso ou pós-doc, `idIes` 5133). Participantes externos, que são de outras instituições, não entram em nenhuma contagem, e `participantes_externos` e `participantes_externos_origem_por_ano` deixaram de ser gravados.
+
+`pessoas.json` → `distribuicao_producoes_por_pessoa` conta só as produções registradas na UPE (siglas `UPE` e `FESP/UPE`). O perfil de cada pessoa traz também as produções de outras instituições, que não entram.

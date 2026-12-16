@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16 14:25",
+ "gerado_em": "2026-12-16 14:30",
  "comparacoes_com_capes": [
   {
    "ano": 2021,
@@ -121,13 +121,8 @@
   "Registros que a API não devolveu (erro 500) ficam de fora das listas; os totais de teses diferem de 1 a 3 registros da CAPES.",
   "Dados do Observatório são autodeclarados pelas IES na coleta CAPES e podem ser revistos."
  ],
- "anos_recalculados_nesta_execucao": [
-  2021,
-  2022,
-  2023,
-  2024
- ],
- "pessoas_json": "refeito só na coleta completa",
+ "anos_recalculados_nesta_execucao": "todos",
+ "pessoas_json": "refeito nesta execução",
  "fontes": [
   "Observatório da Pós-Graduação (Sucupira): https://sucupira.capes.gov.br/observatorio",
   "CAPES Dados Abertos (05-upe-totais)",

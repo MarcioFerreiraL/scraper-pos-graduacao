@@ -20,6 +20,7 @@ _anos_dados += [int(a) for a in (C_ANUAL or {}).get('series', {})] + ALVO + [202
 ANOS = list(range(2013, max(_anos_dados) + 1))
 TIPOS = {'Docente': 'docentes', 'Discente': 'discentes', 'Egresso': 'egressos', 'Pós-doc': 'posdoc'}
 
+SIGLAS_UPE = {'UPE', 'FESP/UPE'}
 PROPRIOS = {'Docente', 'Discente', 'Egresso', 'Pós-doc'}   # vínculos de gente da UPE; participante externo é de outra instituição e fica de fora
 
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').upper()) if unicodedata.category(c) != 'Mn').strip()
@@ -52,7 +53,8 @@ for f in glob.glob(str(P6 / 'detalhes' / '*.json')):
     sig = d.get('siglaIesTitulacao') or d.get('nomeIesTitulacao'); ies_tit[sig] += 1
     area_tit[d.get('nomeAreaTitulacao')] += 1; ano_tit[d.get('anoTitulacao')] += 1
     if 'UPE' in (d.get('siglaIesTitulacao') or '') or 'UNIVERSIDADE DE PERNAMBUCO' in (d.get('nomeIesTitulacao') or '').upper(): tit_upe += 1
-    prod_pessoa[min(len(d.get('producoes') or []), 100)] += 1
+    # O perfil traz as produções da pessoa em qualquer instituição; aqui contam só as registradas na UPE (siglas UPE e FESP/UPE).
+    prod_pessoa[min(sum(1 for x in (d.get('producoes') or []) if (x.get('siglaIes') or '') in SIGLAS_UPE), 100)] += 1
     for a, vs in d['vinculos_por_ano'].items():
         a = int(a)
         for x in vs or []:
